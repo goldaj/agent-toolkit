@@ -1,18 +1,10 @@
 ---
 name: research-protocol
-description: "Concevoir une expérience. Utiliser lorsque la mission correspond à cet objectif."
+description: "Préenregistrer un protocole. Utiliser pour les missions scientifiques correspondantes."
 ---
-# Concevoir une expérience
-
-## Préconditions
-Lire AGENTS.md commun et local, vérifier le périmètre autorisé et les accès. Ne pas modifier un dépôt en lecture seule.
-
+# Préenregistrer un protocole
+Lire AGENTS.md commun et local, puis standards/scientific-methodology.md, evidence-levels.md et statistical-validation.md selon pertinence. Respecter les autorisations et protocoles locaux.
 ## Procédure
-1. Définir hypothèses, témoins, métriques, données, budgets et règles d'arrêt avant exécution
-2. protéger réserves et partitions.
-
+Définir question, H0/H1, falsification, témoins, partitions, métrique primaire, taille, budgets et arrêt. Figer SHA et empreinte avant confirmation. Amendements datés ; aucune exécution implicite.
 ## Livrable
-Protocole versionnable.
-
-## Contrôle final
-Citer les preuves, signaler les vérifications non exécutées et les décisions autonomes. Respecter les règles locales et la confidentialité.
+Rapport sourcé, preuves, limites, décisions et vérifications non exécutées. Utiliser les modèles GOLD-R&D adaptés. Aucun lancement d'expérience sans autorisation.

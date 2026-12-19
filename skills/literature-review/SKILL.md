@@ -1,20 +1,10 @@
 ---
 name: literature-review
-description: "Analyser la littérature. Utiliser lorsque la mission correspond à cet objectif."
+description: "Analyser la littérature. Utiliser pour les missions scientifiques correspondantes."
 ---
 # Analyser la littérature
-
-## Préconditions
-Lire AGENTS.md commun et local, vérifier le périmètre autorisé et les accès. Ne pas modifier un dépôt en lecture seule.
-
+Lire AGENTS.md commun et local, puis standards/scientific-methodology.md, evidence-levels.md et statistical-validation.md selon pertinence. Respecter les autorisations et protocoles locaux.
 ## Procédure
-1. Définir question
-2. rechercher sources primaires
-3. vérifier références
-4. distinguer résultats et interprétations.
-
+Définir question et critères de recherche, conserver requêtes et dates, privilégier sources primaires, vérifier références, distinguer preuves et interprétations, documenter contradictions et lacunes.
 ## Livrable
-Synthèse sourcée avec lacunes.
-
-## Contrôle final
-Citer les preuves, signaler les vérifications non exécutées et les décisions autonomes. Respecter les règles locales et la confidentialité.
+Rapport sourcé, preuves, limites, décisions et vérifications non exécutées. Utiliser les modèles GOLD-R&D adaptés. Aucun lancement d'expérience sans autorisation.

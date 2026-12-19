@@ -1,20 +1,10 @@
 ---
 name: benchmarking
-description: "Comparer équitablement. Utiliser lorsque la mission correspond à cet objectif."
+description: "Comparer équitablement. Utiliser pour les missions scientifiques correspondantes."
 ---
 # Comparer équitablement
-
-## Préconditions
-Lire AGENTS.md commun et local, vérifier le périmètre autorisé et les accès. Ne pas modifier un dépôt en lecture seule.
-
+Lire AGENTS.md commun et local, puis standards/scientific-methodology.md, evidence-levels.md et statistical-validation.md selon pertinence. Respecter les autorisations et protocoles locaux.
 ## Procédure
-1. Fixer matériel, versions, budgets et métriques
-2. répéter mesures
-3. publier dispersion et limites
-4. ne pas inventer de mesures.
-
+Fixer matériel, versions, charges, budgets, préchauffage et ordre. Répéter par blocs indépendants, mesurer coûts complets, dispersion et effet apparié. Vérifier fidélité et limites.
 ## Livrable
-Comparatif reproductible.
-
-## Contrôle final
-Citer les preuves, signaler les vérifications non exécutées et les décisions autonomes. Respecter les règles locales et la confidentialité.
+Rapport sourcé, preuves, limites, décisions et vérifications non exécutées. Utiliser les modèles GOLD-R&D adaptés. Aucun lancement d'expérience sans autorisation.

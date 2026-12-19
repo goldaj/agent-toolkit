@@ -1,0 +1,12 @@
+# Protocole préenregistré
+- ID, projet, auteurs, date UTC, commit, empreinte du protocole :
+- Question, H0/H1, falsification :
+- Type de preuve, phase :
+- Variables, témoins, facteurs de confusion :
+- Sources, versions, empreintes, partitions et accès :
+- Unité indépendante, taille justifiée, graines, randomisation :
+- Métrique primaire, secondaires, effet minimal, incertitude, multiplicité :
+- Environnement, commandes, budgets, sûreté :
+- Critères succès/échec/non concluant, arrêt, exclusions :
+- Tolérance de reproduction, plan de revue indépendante :
+- Limites, autorisations, amendements datés :

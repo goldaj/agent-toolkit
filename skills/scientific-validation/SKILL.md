@@ -1,19 +1,10 @@
 ---
 name: scientific-validation
-description: "Évaluer des résultats. Utiliser lorsque la mission correspond à cet objectif."
+description: "Évaluer les preuves. Utiliser pour les missions scientifiques correspondantes."
 ---
-# Évaluer des résultats
-
-## Préconditions
-Lire AGENTS.md commun et local, vérifier le périmètre autorisé et les accès. Ne pas modifier un dépôt en lecture seule.
-
+# Évaluer les preuves
+Lire AGENTS.md commun et local, puis standards/scientific-methodology.md, evidence-levels.md et statistical-validation.md selon pertinence. Respecter les autorisations et protocoles locaux.
 ## Procédure
-1. Vérifier provenance, reproductibilité, témoins, incertitude et contamination
-2. conserver négatifs
-3. distinguer preuve formelle et observation.
-
+Vérifier protocole, provenance, contamination, témoins, incertitude, multiplicité et écarts. Distinguer N/R et type de preuve. Conserver négatifs et verdict non concluant.
 ## Livrable
-Verdict limité aux preuves.
-
-## Contrôle final
-Citer les preuves, signaler les vérifications non exécutées et les décisions autonomes. Respecter les règles locales et la confidentialité.
+Rapport sourcé, preuves, limites, décisions et vérifications non exécutées. Utiliser les modèles GOLD-R&D adaptés. Aucun lancement d'expérience sans autorisation.

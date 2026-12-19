@@ -1,5 +1,5 @@
 # Agent Toolkit
-Référentiel privé Goldaj, v0.1.0. 24 skills pour ChatGPT, Codex et autres agents.
+Référentiel privé Goldaj, v0.2.0. 28 skills pour ChatGPT, Codex et autres agents.
 
 Lire [AGENTS.md](AGENTS.md), puis [guide d'intégration](docs/INTEGRATION.md). Les règles locales restent applicables. Aucun dépôt existant n'est modifié par cette initialisation.
 
@@ -34,3 +34,12 @@ Lire [AGENTS.md](AGENTS.md), puis [guide d'intégration](docs/INTEGRATION.md). L
 - [Coordination](docs/COORDINATION.md)
 - [Convention historique](docs/CONTEXT_POLICY.md)
 - [Pilotes](docs/PILOTS.md)
+
+## GOLD-R&D
+[Cadre scientifique](standards/scientific-methodology.md) · [Niveaux de preuve](standards/evidence-levels.md) · [Statistiques](standards/statistical-validation.md)
+- [statistical-analysis](skills/statistical-analysis/SKILL.md) — Analyser les résultats statistiques
+- [independent-replication](skills/independent-replication/SKILL.md) — Reproduire indépendamment
+- [formal-proof-review](skills/formal-proof-review/SKILL.md) — Vérifier une preuve formelle
+- [data-provenance-audit](skills/data-provenance-audit/SKILL.md) — Auditer la provenance des données
+
+Validation structurelle : installer requirements-research.txt puis `python scripts/validate-experiment.py manifeste.json`. Ne lance aucune expérience.

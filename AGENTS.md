@@ -29,3 +29,6 @@ Français avec le propriétaire sauf demande contraire ; respecter les conventio
 
 ## Fin de mission
 Vérifier les critères d'acceptation. Identifier tests non exécutés et validations différées. Une mission en lecture seule ne crée aucune modification distante.
+
+## GOLD-R&D
+Pour les missions scientifiques, appliquer standards/scientific-methodology.md et les standards associés, sans remplacer les protocoles locaux ni autoriser de nouvelles expériences.
