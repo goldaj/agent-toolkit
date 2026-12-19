@@ -1,0 +1,2 @@
+# Coordination parallèle
+Avant travail, consulter issues, branches, PR et passations actives. Identifier tâche, agent, SHA de base, périmètre de fichiers et dépendances. Une branche par tâche lorsque la politique locale le permet. Les réservations externes officielles priment ; un fichier de suivi n'est pas un verrou atomique. Si conflit ou réservation ambiguë, suspendre le périmètre concerné et arbitrer. Ne jamais force-push une branche partagée. Revoir les changements concurrents avant intégration. Libérer la tâche après passation et validation selon les règles locales.

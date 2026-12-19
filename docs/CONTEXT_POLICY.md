@@ -1,0 +1,3 @@
+# Continuité ChatGPT / Codex
+Adaptation de la [convention du 24 octobre 2026](https://github.com/goldaj/projects-incubator/blob/main/docs/GITHUB_CODEX_CONTEXT_POLICY.md).
+Lire AGENTS et historique existants. Préserver les fichiers. En intervention autorisée, maintenir docs/CHATGPT_PROJECT_HISTORY.md ou équivalent, avec rôles, dates attestées, verbatim seulement si exact, sinon résumé reconstruit non verbatim. Signaler les lacunes, demander un export fidèle si nécessaire. Conserver décisions et historique versionnés, expurger secrets et contenus privés. Vérifier fichiers et liens sur la branche cible. Aucun accès automatique aux historiques n'est garanti.
