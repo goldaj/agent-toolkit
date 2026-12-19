@@ -8,3 +8,6 @@ Central framework commit 17c40758e0b6ea90427a99ca33c1cbca95ceea7d. Adapted AGENT
 - VTube Physics Lab: c80b037725d5b25048687da10499041139796762
 - Crypto ML archive: f094f5f99b8143a4b1c219e42bfd374b16098c5a
 Prompt Engineering Lab remains an incubated idea, no repository created. No experiments, reserved data access or external submissions initiated. Central files spot-checked remotely; validator runtime and independent scientific efficacy not tested. Existing local skill installer preserves installed versions; updating existing skills requires separate controlled synchronization.
+
+## RETRO-LAB correction
+Added recherche-anciens-brevets, commit 64d9a345a226c0b089079ae7e7f00b6ad298c93c. Remote AGENTS.md verified. Local evidence levels, open-ended discovery and physical experiment deferral preserved. Total: eight research repositories adapted. No research or experiments initiated.
