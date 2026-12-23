@@ -32,7 +32,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: goldaj/novel-writing-toolkit
-          ref: 44500d443f333291cd869608aa695f38dc56f86b
+          ref: 91a4cf91f6738fc6d67cfa87d568a305a479c660
           path: .source-novel-writing
           persist-credentials: false
           lfs: false
@@ -40,5 +40,5 @@ jobs:
       - name: Verify provider identity and run historical offline test suite
         working-directory: .source-novel-writing
         run: |
-          test "$(git rev-parse HEAD)" = "44500d443f333291cd869608aa695f38dc56f86b"
+          test "$(git rev-parse HEAD)" = "91a4cf91f6738fc6d67cfa87d568a305a479c660"
           python -m unittest discover -s tests -p 'test_*.py' -v

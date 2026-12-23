@@ -121,13 +121,13 @@
       "id": "manuscript-tooling",
       "domain": "writing",
       "status": "external",
-      "description": "Workflow générique local de préparation, assemblage, qualité et export EPUB 3 ; fournisseur autonome Novel Writing Toolkit.",
+      "description": "Workflow local de préparation, assemblage, QA par profil et export EPUB 3 ; fournisseur autonome.",
       "documentation": "docs/providers/novel-writing-toolkit.md",
       "skill": "skills/narrative-review/SKILL.md",
       "source": {
         "repository": "goldaj/novel-writing-toolkit",
         "branch": "main",
-        "sha": "44500d443f333291cd869608aa695f38dc56f86b"
+        "sha": "91a4cf91f6738fc6d67cfa87d568a305a479c660"
       }
     },
     {
@@ -140,7 +140,7 @@
       "source": {
         "repository": "goldaj/novel-writing-toolkit",
         "branch": "main",
-        "sha": "44500d443f333291cd869608aa695f38dc56f86b"
+        "sha": "91a4cf91f6738fc6d67cfa87d568a305a479c660"
       }
     },
     {
@@ -153,7 +153,7 @@
       "source": {
         "repository": "goldaj/novel-writing-toolkit",
         "branch": "main",
-        "sha": "44500d443f333291cd869608aa695f38dc56f86b"
+        "sha": "91a4cf91f6738fc6d67cfa87d568a305a479c660"
       }
     },
     {
@@ -166,7 +166,46 @@
       "source": {
         "repository": "goldaj/novel-writing-toolkit",
         "branch": "main",
-        "sha": "44500d443f333291cd869608aa695f38dc56f86b"
+        "sha": "91a4cf91f6738fc6d67cfa87d568a305a479c660"
+      }
+    },
+    {
+      "id": "editorial-text-analysis",
+      "domain": "writing",
+      "status": "external",
+      "description": "Métriques et profil stylistique paramétrables, reflow de paragraphes et conversion DOCX locale.",
+      "documentation": "docs/providers/novel-writing-toolkit.md",
+      "skill": "skills/narrative-review/SKILL.md",
+      "source": {
+        "repository": "goldaj/novel-writing-toolkit",
+        "branch": "main",
+        "sha": "91a4cf91f6738fc6d67cfa87d568a305a479c660"
+      }
+    },
+    {
+      "id": "local-audiobook-production",
+      "domain": "writing",
+      "status": "external",
+      "description": "Découpage fidèle, génération Kokoro locale et assemblage MP3/M4B chapitré ; vrai modèle à recetter.",
+      "documentation": "docs/providers/novel-writing-toolkit.md",
+      "skill": "skills/narrative-review/SKILL.md",
+      "source": {
+        "repository": "goldaj/novel-writing-toolkit",
+        "branch": "main",
+        "sha": "91a4cf91f6738fc6d67cfa87d568a305a479c660"
+      }
+    },
+    {
+      "id": "pdf-print-qa",
+      "domain": "writing",
+      "status": "external",
+      "description": "Rendu local PDF : pages, doubles-pages explicites et planches contacts pour contrôle humain.",
+      "documentation": "docs/providers/novel-writing-toolkit.md",
+      "skill": "skills/narrative-review/SKILL.md",
+      "source": {
+        "repository": "goldaj/novel-writing-toolkit",
+        "branch": "main",
+        "sha": "91a4cf91f6738fc6d67cfa87d568a305a479c660"
       }
     }
   ]

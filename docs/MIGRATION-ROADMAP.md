@@ -39,13 +39,13 @@ Sources : [moonrail-narrative-deckbuilder (main)](https://github.com/goldaj/moon
 
 ## P1-C — Production littéraire
 
-**Statut : cartographie et référencement réalisés ; fournisseur autonome Novel Writing Toolkit.** Décision du propriétaire : comme VTube Physics Lab, conserver son code, documentation détaillée, tests et exemples dans son propre dépôt. [Fiche fournisseur et accès local](providers/novel-writing-toolkit.md) · [Cartographie de toutes les œuvres identifiées et backlog](P1-C-LITERARY-AUDIT.md).
+**Statut : cartographie, référencement et généralisation P1-C.2 réalisés ; fournisseur autonome Novel Writing Toolkit.** Décision du propriétaire : comme VTube Physics Lab, conserver son code, documentation détaillée, tests et exemples dans son propre dépôt. [Fiche fournisseur et accès local](providers/novel-writing-toolkit.md) · [Cartographie de toutes les œuvres identifiées et backlog](P1-C-LITERARY-AUDIT.md).
 
-Les quatre capacités génériques déjà existantes sont indexées comme externes : production/EPUB, impact de révisions, mémoire sourcée et annotation par modèle local avec validation humaine. Huit scripts homonymes ont été comparés par blobs ; les anciennes variantes restent dans leurs dépôts. Ne pas déplacer Novel Writing Toolkit dans tools/writing/.
+Sept capacités sont indexées comme externes : production/EPUB, impact de révisions, mémoire sourcée, annotation par modèle local avec validation humaine, métriques/édition, livre audio local et QA PDF. Huit scripts homonymes ont été comparés par blobs ; les anciennes variantes restent dans leurs dépôts. Ne pas déplacer Novel Writing Toolkit dans tools/writing/.
 
-Prochaines adaptations dans le fournisseur canonique, sans création d'outil neuf : qualifier et généraliser les utilitaires historiques, puis évaluer les outils existants audio de Résurrectés et PDF du Garçon et la libellule. Les manuscrits, bibliothèques privées, énigmes, textes et règles spécifiques restent dans leurs projets. Aucune suppression, migration consommateur, invocation IA réelle ou publication d'œuvre implicite.
+P1-C.2 a généralisé les sept scripts historiques, la chaîne audio de Résurrectés et le rendu PDF du Garçon et la libellule dans le fournisseur canonique. [Tests, limites et provenance](https://github.com/goldaj/novel-writing-toolkit/blob/91a4cf91f6738fc6d67cfa87d568a305a479c660/docs/LOCAL_EDITORIAL_MEDIA.md). Prochaines recettes : modèle Kokoro réel, prépresse et consommateurs autorisés ; les outils métier spécifiques demeurent locaux. Les manuscrits, bibliothèques privées, énigmes, textes et règles spécifiques restent dans leurs projets. Aucune suppression, migration consommateur, invocation IA réelle ou publication d'œuvre implicite.
 
-**Critères de sortie :** références vérifiées, workflow courant testé sur fixtures neutres, aucun doublon ni fuite de données, limites et opérations restantes documentées. Validation des outils candidats et adoption par consommateur séparées.
+**Critères de sortie :** références vérifiées, workflow courant testé sur fixtures neutres, aucun doublon ni fuite de données, limites et opérations restantes documentées. Validation des usages réels et adoption par consommateur séparées.
 
 ## P2 — après recette des P1
 

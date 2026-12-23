@@ -32,7 +32,7 @@ Jeux — complément de couverture : [contrôle source Python](tools/game-develo
 
 [VTube Physics Lab](https://github.com/goldaj/vtube-physics-lab/tree/3b809a09092aa3f20094a37583977233569b8b96) — atelier spécialisé Live2D, patrons, rigging, simulations et recherche. Le Lab reste dans son propre dépôt ; on référence ses outils et on extrait seulement des composants réellement génériques, autorisés et indépendants, lorsque leur qualité peut être préservée. La documentation de parité des cinq bundles déjà extraits reste la référence. Aucun modèle, asset privé, configuration ou SDK n'est importé par ce catalogue.
 
-[Novel Writing Toolkit](docs/providers/novel-writing-toolkit.md) — fournisseur littéraire autonome, 4 capacités externes : workflow/EPUB, impact des révisions, mémoire narrative et annotation locale avec validation humaine. Le code reste dans son dépôt ; la fiche donne les commandes, la révision, les preuves et limites et les utilitaires historiques non généralisés. [Cartographie des écrits](docs/P1-C-LITERARY-AUDIT.md).
+[Novel Writing Toolkit](docs/providers/novel-writing-toolkit.md) — fournisseur littéraire autonome, 7 capacités externes : workflow/EPUB, impact des révisions, mémoire narrative, annotation locale avec validation humaine, métriques/édition, livre audio et QA PDF. Le code reste dans son dépôt ; la fiche donne les commandes, la révision, les preuves et limites et les modes historiques et limites de portabilité. [Cartographie des écrits](docs/P1-C-LITERARY-AUDIT.md).
 
 ## Chantiers P1 à venir
 
@@ -40,9 +40,9 @@ Jeux — complément de couverture : [contrôle source Python](tools/game-develo
 |---|---|---|
 | live2d-generic-tooling | `tools/graphics-animation/live2d/` | **Deux outils existants généralisés** ; les nouvelles idées restent au backlog |
 | game-balance-tooling | `tools/game-development/balancing/` | **Trois outils existants généralisés** ; moteurs de jeu laissés locaux |
-| manuscript-tooling | Novel Writing Toolkit (externe) | Fournisseur référencé ; généralisation des utilitaires historiques à poursuivre dans le dépôt dédié |
+| manuscript-tooling | Novel Writing Toolkit (externe) | Fournisseur référencé et outils historiques/audio/PDF généralisés ; recettes réelles séparées |
 
-Voir [les étapes, sources et critères de validation](docs/MIGRATION-ROADMAP.md). Les quatre capacités littéraires génériques sont disponibles chez le fournisseur, pas sous tools/ ; les candidats complémentaires audio et PDF restent au backlog.
+Voir [les étapes, sources et critères de validation](docs/MIGRATION-ROADMAP.md). Les sept capacités littéraires sont disponibles chez le fournisseur, pas sous tools/ ; les tests synthétiques audio/PDF sont réalisés, modèle réel et prépresse à recetter.
 
 ## Trouver, utiliser, contribuer
 

@@ -1,5 +1,5 @@
 # Agent Toolkit
-Référentiel privé Goldaj, v0.7.0. Point d’entrée commun de l’écosystème Goldaj : 34 skills, outils exécutables, prompts et standards pour ChatGPT, Codex et autres agents.
+Référentiel privé Goldaj, v0.7.1. Point d’entrée commun de l’écosystème Goldaj : 34 skills, outils exécutables, prompts et standards pour ChatGPT, Codex et autres agents.
 
 Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.md). Les règles locales restent applicables.
 
@@ -61,7 +61,7 @@ Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.m
 
 ## Production littéraire
 
-- [Novel Writing Toolkit — fournisseur externe](docs/providers/novel-writing-toolkit.md) : assemblage, QA, EPUB 3, impact, mémoire narrative et assistance locale à validation humaine. [Cartographie des écrits et outils](docs/P1-C-LITERARY-AUDIT.md) · [Skill narrative-review](skills/narrative-review/SKILL.md).
+- [Novel Writing Toolkit — fournisseur externe](docs/providers/novel-writing-toolkit.md) : assemblage, QA, EPUB 3, impact, mémoire narrative, assistance locale à validation humaine, édition, livre audio et QA PDF. [Cartographie des écrits et outils](docs/P1-C-LITERARY-AUDIT.md) · [Skill narrative-review](skills/narrative-review/SKILL.md).
 
 ## Références
 - [Passation](templates/HANDOFF.md)

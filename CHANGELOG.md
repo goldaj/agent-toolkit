@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.1 — 2026-12-23
+
+P1-C.2 : référence Novel Writing Toolkit actualisée après généralisation des sept scripts éditoriaux, reprise des outils audio et PDF existants. Trois capacités externes supplémentaires, 94 tests du fournisseur dont intégration native synthétique ; modèle Kokoro réel et recette visuelle non testés. Aucun nouvel outil dupliqué dans Agent Toolkit, aucun dépôt consommateur modifié.
+
 ## 0.7.0 — 2026-12-23
 
 P1-C : décision du propriétaire, Novel Writing Toolkit reste autonome à l'instar de VTube Physics Lab ; quatre capacités génériques indexées en externe, une fiche de prise en main, cartographie des œuvres et backlog de généralisation des outils existants (historiques, audio et PDF). Aucune duplication de code ou transfert de textes, aucun changement des consommateurs. Skill narrative-review enrichi, gouvernance des fournisseurs canoniques précisée.
