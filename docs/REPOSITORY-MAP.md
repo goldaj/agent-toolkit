@@ -66,6 +66,7 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 - Jeux : [inventaire par sous-projet, jeux regroupés et idées](P1-B-GAME-COVERAGE.md) ; Moonrail, Bestiaire, Chess, Game Prototypes, Programming Experiments et futurs consommateurs.
 - Littérature : [cartographie par œuvre et fournisseur](P1-C-LITERARY-AUDIT.md) : Résurrectés, Novel Writing Toolkit (autonome), Le garçon et la libellule, Le Président utile, Le Dernier Train et idées documentaires.
 - Recherche : GOLD-R&D, TRAME, RETRO-LAB, Prompt Engineering Lab, P vs NP (validation non opérationnelle).
+- Mobile : [inventaire natif Android, PWA et sous-projets](P2-A-MOBILE-QA-AUDIT.md) ; Luciole, AR Pet, Jade, Fishinggame, Tuto Android, dashboard Hyperliquid et Mini LLM Local.
 - IA : Mini LLM, Inference Optimisation Lab, Jade.
 - Données et mesures : Market Data Library, BTC Historical Data et consommateurs de recherche.
 

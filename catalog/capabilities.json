@@ -207,6 +207,50 @@
         "branch": "main",
         "sha": "91a4cf91f6738fc6d67cfa87d568a305a479c660"
       }
+    },
+    {
+      "id": "mobile-apk-release-qa",
+      "domain": "mobile-qa",
+      "status": "available",
+      "description": "Contrôles en lecture seule de l’APK local : métadonnées, signature vérifiée, alignement, ZIP, digests et compatibilité de mise à jour.",
+      "documentation": "tools/mobile-qa/android/README.md",
+      "skill": "skills/release-management/SKILL.md",
+      "entrypoints": [
+        "tools/mobile-qa/android/apk_release_check.py"
+      ]
+    },
+    {
+      "id": "android-source-qa",
+      "domain": "mobile-qa",
+      "status": "available",
+      "description": "Contrôles des fragments Gradle/manifeste et compte d'occurrences explicites.",
+      "documentation": "tools/mobile-qa/android/README.md",
+      "skill": "skills/regression-testing/SKILL.md",
+      "entrypoints": [
+        "tools/mobile-qa/android/android_source_check.py"
+      ]
+    },
+    {
+      "id": "mobile-webview-qa",
+      "domain": "mobile-qa",
+      "status": "available",
+      "description": "Ordre et syntaxe JavaScript des modules WebView, présence des références SVG/OGG littérales.",
+      "documentation": "tools/mobile-qa/android/README.md",
+      "skill": "skills/regression-testing/SKILL.md",
+      "entrypoints": [
+        "tools/mobile-qa/android/webview_qa.py"
+      ]
+    },
+    {
+      "id": "mobile-pwa-embedded-js-qa",
+      "domain": "mobile-qa",
+      "status": "available",
+      "description": "Validation syntaxique du JavaScript inline et du service worker littéraux sans exécuter Python ou JavaScript.",
+      "documentation": "tools/mobile-qa/android/README.md",
+      "skill": "skills/regression-testing/SKILL.md",
+      "entrypoints": [
+        "tools/mobile-qa/android/embedded_js_check.py"
+      ]
     }
   ]
 }

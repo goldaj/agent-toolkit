@@ -28,6 +28,8 @@ Jeux : [game-balance-tooling](tools/game-development/balancing/README.md) — au
 
 Jeux — complément de couverture : [contrôle source Python](tools/game-development/source-qa/README.md) et [audit de récits à embranchements](tools/game-development/branching-story/README.md). [Inventaire de tous les sous-projets et idées identifiés](docs/P1-B-GAME-COVERAGE.md).
 
+Mobile : [quatre contrôles statiques locaux](tools/mobile-qa/android/README.md) issus de Luciole de poche, AR Pet, Jade et Mini LLM Local : QA APK, Gradle/manifeste, WebView et scripts PWA. [Cartographie P2-A](docs/P2-A-MOBILE-QA-AUDIT.md). Pas de contrôle SDK réel, d'installation ou de publication implicite.
+
 ## Fournisseurs autonomes
 
 [VTube Physics Lab](https://github.com/goldaj/vtube-physics-lab/tree/3b809a09092aa3f20094a37583977233569b8b96) — atelier spécialisé Live2D, patrons, rigging, simulations et recherche. Le Lab reste dans son propre dépôt ; on référence ses outils et on extrait seulement des composants réellement génériques, autorisés et indépendants, lorsque leur qualité peut être préservée. La documentation de parité des cinq bundles déjà extraits reste la référence. Aucun modèle, asset privé, configuration ou SDK n'est importé par ce catalogue.

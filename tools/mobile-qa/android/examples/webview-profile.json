@@ -1,0 +1,17 @@
+{
+  "index": "index.html",
+  "scripts": [
+    "js/app.js",
+    "js/ui.js"
+  ],
+  "forbid_disabled_zoom": true,
+  "media_dirs": {
+    "svg": [
+      "img"
+    ],
+    "ogg": [
+      "audio",
+      "audio/sfx"
+    ]
+  }
+}

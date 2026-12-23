@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0 — 2026-12-23
+
+P2-A : inventaire détaillé Android/mobile et quatre contrôles existants généralisés dans tools/mobile-qa/android. Vérification statique APK, fragments Gradle/manifeste, modules WebView et AST PWA. Fixtures ZIP/Node, SDK simulé et comparaison metadata source AR Pet. Aucune compilation ou recette réelle, aucun changement des consommateurs et aucun mécanisme de modification d'APK ou publication.
+
 ## 0.7.1 — 2026-12-23
 
 P1-C.2 : référence Novel Writing Toolkit actualisée après généralisation des sept scripts éditoriaux, reprise des outils audio et PDF existants. Trois capacités externes supplémentaires, 94 tests du fournisseur dont intégration native synthétique ; modèle Kokoro réel et recette visuelle non testés. Aucun nouvel outil dupliqué dans Agent Toolkit, aucun dépôt consommateur modifié.

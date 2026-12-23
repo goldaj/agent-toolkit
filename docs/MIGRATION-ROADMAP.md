@@ -51,9 +51,9 @@ P1-C.2 a généralisé les sept scripts historiques, la chaîne audio de Résurr
 
 | Chantier | Orientation |
 |---|---|
-| QA mobile et Android | Validation des builds et recettes locales ; Luciole de poche, Fishinggame, AR Pet et tutos |
-| AR et mesure | Rejeu, simulation, métriques reproductibles ; AR Pet, Japan Architecture AR |
-| Evaluation de modèles IA | Métriques, fixtures, benchmarks ; Inference Optimisation Lab, Mini LLM, Prompt Engineering Lab, Jade |
+| P2-A — QA mobile et Android | **Contrôles statiques existants généralisés**. [Cartographie, code, tests et limites](P2-A-MOBILE-QA-AUDIT.md) ; recettes Android réelles et adoption distinctes. |
+| P2-B — AR et mesure | Rejeu, simulation, métriques reproductibles ; AR Pet, Japan Architecture AR |
+| P2-C — Evaluation de modèles IA | Métriques, fixtures, benchmarks ; Inference Optimisation Lab, Mini LLM, Prompt Engineering Lab, Jade |
 
 ## P3 — après consolidation
 

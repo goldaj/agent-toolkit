@@ -1,0 +1,22 @@
+{
+  "package": "org.example.fixture",
+  "version_code": 2,
+  "version_name": "2.0",
+  "launchers": [
+    "org.example.fixture.MainActivity"
+  ],
+  "required_permissions": [
+    "android.permission.INTERNET"
+  ],
+  "forbidden_permissions": [
+    "android.permission.RECORD_AUDIO"
+  ],
+  "require_non_debuggable": true,
+  "required_files": [
+    "assets/fixture.txt"
+  ],
+  "forbidden_globs": [
+    "assets/test-data/*"
+  ],
+  "sha256": {}
+}

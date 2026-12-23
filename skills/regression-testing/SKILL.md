@@ -18,3 +18,7 @@ Rapport de tests réellement exécutés.
 
 ## Contrôle final
 Citer les preuves, signaler les vérifications non exécutées et les décisions autonomes. Respecter les règles locales et la confidentialité.
+
+## QA mobile
+
+Consulter [les contrôles statiques P2-A](../../tools/mobile-qa/android/README.md) avant de redévelopper les contrôles de source Gradle/manifeste, de WebView ou de JavaScript embarqué. Ils ne remplacent ni recette d'interface ni tests SDK/appareil. Utiliser des profils du projet et des fixtures locales autorisées ; ne pas déclencher une installation, connexion, publication ou action métier.

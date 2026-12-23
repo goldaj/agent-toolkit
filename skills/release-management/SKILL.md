@@ -17,3 +17,7 @@ Checklist et preuves de livraison ou blocage.
 
 ## Contrôle final
 Citer les preuves, signaler les vérifications non exécutées et les décisions autonomes. Respecter les règles locales et la confidentialité.
+
+## Artefacts Android
+
+[Contrôle statique d'APK](../../tools/mobile-qa/android/README.md) : sélectionner les métadonnées et règles du projet, SDK de confiance, vérifier configuration, signature et intégrité en lecture seule ; documenter les tests non exécutés. Ce contrôle n'autorise ni signature, modification, installation ni publication, ni changement de production. Les tests du lot P2-A utilisent des sorties SDK simulées.
