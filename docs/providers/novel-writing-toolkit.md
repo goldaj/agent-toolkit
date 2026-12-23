@@ -70,6 +70,8 @@ Le fournisseur compte **19 scripts Python** (10 du workflow et de la mémoire/as
 
 Contrôles remontés par GitHub au SHA de référence : [Generic manuscript toolkit](https://github.com/goldaj/novel-writing-toolkit/actions/runs/50511764051) et [Novel toolkit checks](https://github.com/goldaj/novel-writing-toolkit/actions/runs/50511764079), succès constatés. Agent Toolkit vérifie l'index et réexécute les tests du fournisseur figé sur ses fixtures historiques ; pas de modèle réel, de manuscrit privé ou de service externe. Ne pas confondre un test synthétique avec une recette éditoriale réelle.
 
+Preuve d'intégration Agent Toolkit du 23 décembre 2026 : [workflow Literary provider reference](https://github.com/goldaj/agent-toolkit/actions/runs/51335406380), commit `8478f14c3d02d765275485c690ca310865ed9553` : catalogue de 14 capacités validé, **82 tests du fournisseur réussis** sur Python 3.11. Les quatre workflows historiques (bundles, Live2D, équilibrage, couverture jeux) ont également réussi. Aucun appel Ollama ni OpenAI réel et aucun manuscrit privé utilisés.
+
 Quand une évolution générique est utile, proposer la modification et les tests **dans Novel Writing Toolkit**, puis remonter révision, interface, limites et preuve dans Agent Toolkit. Les améliorations d'un skill/prompt transversal restent dans Agent Toolkit. Le fournisseur n'est pas une dépendance vendored ; un consommateur choisit et fige sa révision. N'effectuer aucune migration de projet ni suppression de copie historique sans recette et autorisation.
 
 [Cartographie littéraire et backlog](../P1-C-LITERARY-AUDIT.md) · [Skill narrative-review](../../skills/narrative-review/SKILL.md) · [Catalogue](../../TOOLING.md).
