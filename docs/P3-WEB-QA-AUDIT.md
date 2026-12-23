@@ -57,3 +57,9 @@ Le workflow P3 exécute les 41 tests sur fixtures et 59 comparaisons sur cinq bl
 - Profils d'adoption site statique, jeux et PWA, tests de non-régression et mécanisme de remontée des améliorations.
 
 Le lot se limite à Agent Toolkit. L'intégration progressive aux repositories consommateurs est l'étape suivante, distincte ; tester le contrat local, conserver les protections, convenir de la révision centrale, autoriser remplacement des copies uniquement après recette, pas de publication implicite.
+
+## Preuves CI du 23 décembre 2026
+
+- Révision testée : `3e574df96f96b350b5d52b6bf291be8e3fa85749`.
+- [Web QA extraction](https://github.com/goldaj/agent-toolkit/actions/runs/51347946167) : succès ; 43 capacités validées, 34 tests Node + 7 tests Python, 59 comparaisons publiques confirmées dans les logs.
+- Les huit autres workflows (Portable skills, Live2D, Game balancing, Game coverage, Literary provider reference, Mobile QA, AR and simulation, AI evaluation) ont également réussi pour cette révision. Aucun changement dans les dépôts sources et aucun déploiement.
