@@ -1,5 +1,5 @@
 # Agent Toolkit
-Référentiel privé Goldaj, v0.5.0. Point d’entrée commun de l’écosystème Goldaj : 34 skills, outils exécutables, prompts et standards pour ChatGPT, Codex et autres agents.
+Référentiel privé Goldaj, v0.6.0. Point d’entrée commun de l’écosystème Goldaj : 34 skills, outils exécutables, prompts et standards pour ChatGPT, Codex et autres agents.
 
 Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.md). Les règles locales restent applicables.
 
@@ -52,6 +52,10 @@ Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.m
 ## Outils Live2D généralisés
 
 - [live2d-runtime-tooling](skills/live2d-runtime-tooling/SKILL.md) — Réutiliser le convertisseur de mouvements et le contrôle de livraison généralisés depuis Jade. [Outils](tools/graphics-animation/live2d/README.md) · [Cartographie et backlog P1-A](docs/P1-A-LIVE2D-AUDIT.md).
+
+## Outils d'équilibrage généralisés
+
+- [game-balancing](skills/game-balancing/SKILL.md) — [Trois outils locaux](tools/game-development/balancing/README.md) issus de Moonrail, Chess, Bestiaire et Idle Clicker. [Cartographie et backlog P1-B](docs/P1-B-GAME-BALANCING-AUDIT.md).
 
 ## Références
 - [Passation](templates/HANDOFF.md)

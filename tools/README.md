@@ -22,6 +22,8 @@ Les domaines sont des cibles de rangement, non des répertoires déjà peuplés.
 
 - [graphics-animation/live2d](graphics-animation/live2d/README.md) : deux scripts existants généralisés depuis Jade, sans modèle ni SDK, avec provenance et parité synthétique.
 
+- [game-development/balancing](game-development/balancing/README.md) : audit statique de cartes/decks, observations de parties et économie incrémentale. Trois outils issus de quatre jeux, sans moteur embarqué.
+
 ## Contrat minimal
 
 - But, utilisateurs, entrées, sorties, erreurs, versions supportées, dépendances et coût externe éventuel explicites.

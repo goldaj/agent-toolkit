@@ -85,11 +85,15 @@
     {
       "id": "game-balance-tooling",
       "domain": "game-development",
-      "status": "planned",
-      "description": "Contrat de simulation et d’équilibrage avec adaptateurs multi-jeux.",
-      "documentation": "docs/MIGRATION-ROADMAP.md",
-      "planned_path": "tools/game-development/balancing",
-      "skill": "skills/game-balancing/SKILL.md"
+      "status": "available",
+      "description": "Outils existants de quatre jeux généralisés : audit statique de cartes et decks, agrégation de parties locales, économie incrémentale.",
+      "documentation": "tools/game-development/balancing/README.md",
+      "skill": "skills/game-balancing/SKILL.md",
+      "entrypoints": [
+        "tools/game-development/balancing/card_audit.py",
+        "tools/game-development/balancing/session_summary.py",
+        "tools/game-development/balancing/idle_economy.py"
+      ]
     },
     {
       "id": "manuscript-tooling",

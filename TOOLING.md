@@ -24,6 +24,8 @@ Les cinq bundles restent autoportants dans `skills/` pour préserver leur distri
 
 Graphisme / Live2D : [live2d-generic-tooling](tools/graphics-animation/live2d/README.md) — deux outils existants de Jade généralisés (export motion3 + validation structurelle modèle3), code Python autonome et profil neutre. [Skill](skills/live2d-runtime-tooling/SKILL.md) · [Provenance](tools/graphics-animation/live2d/PROVENANCE.md) · [cartographie et idées à valider ultérieurement](docs/P1-A-LIVE2D-AUDIT.md).
 
+Jeux : [game-balance-tooling](tools/game-development/balancing/README.md) — audit de cartes et decks, agrégation de parties et économie incrémentale, généralisés à partir de quatre jeux. [Skill](skills/game-balancing/SKILL.md) · [Provenance](tools/game-development/balancing/PROVENANCE.md) · [cartographie et backlog P1-B](docs/P1-B-GAME-BALANCING-AUDIT.md).
+
 ## Fournisseur autonome
 
 [VTube Physics Lab](https://github.com/goldaj/vtube-physics-lab/tree/3b809a09092aa3f20094a37583977233569b8b96) — atelier spécialisé Live2D, patrons, rigging, simulations et recherche. Le Lab reste dans son propre dépôt ; on référence ses outils et on extrait seulement des composants réellement génériques, autorisés et indépendants, lorsque leur qualité peut être préservée. La documentation de parité des cinq bundles déjà extraits reste la référence. Aucun modèle, asset privé, configuration ou SDK n'est importé par ce catalogue.
@@ -33,10 +35,10 @@ Graphisme / Live2D : [live2d-generic-tooling](tools/graphics-animation/live2d/RE
 | Identifiant | Cible prévue | Situation |
 |---|---|---|
 | live2d-generic-tooling | `tools/graphics-animation/live2d/` | **Deux outils existants généralisés** ; les nouvelles idées restent au backlog |
-| game-balance-tooling | `tools/game-development/balancing/` | Cadrage : un contrat et des adaptateurs pour jeux différents |
+| game-balance-tooling | `tools/game-development/balancing/` | **Trois outils existants généralisés** ; moteurs de jeu laissés locaux |
 | manuscript-tooling | `tools/writing/manuscript/` | Cadrage : comparer les 8 scripts homonymes, préserver leurs comportements |
 
-Voir [les étapes, sources et critères de validation](docs/MIGRATION-ROADMAP.md). Les chemins P1-B et P1-C restent des candidats ; leurs outils ne sont pas disponibles.
+Voir [les étapes, sources et critères de validation](docs/MIGRATION-ROADMAP.md). Le chemin P1-C reste un candidat ; ses outils ne sont pas disponibles.
 
 ## Trouver, utiliser, contribuer
 

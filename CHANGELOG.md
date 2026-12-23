@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0 — 2026-12-23
+
+P1-B : trois outils existants généralisés depuis quatre projets (Moonrail, Bestiaire : audit cartes/decks et budget ; Chess : agrégation des rencontres ; Idle Clicker : économie pure). Profils explicites, fixtures et tests de parité source, skill game-balancing enrichi, une entrée de catalogue passée à disponible. Moteurs et simulateurs spécifiques maintenus dans les projets ; aucun moteur neuf, aucune modification des jeux ou sauvegardes. Backlog séparé des idées nouvelles.
+
 ## 0.5.0 — 2026-12-23
 
 P1-A : généralisation ciblée des deux scripts existants de Jade (export de clés motion3 et contrôle de package modèle3) dans tools/graphics-animation/live2d, avec profil générique, tests synthétiques, comparaison des fonctions sources à un SHA figé et skill live2d-runtime-tooling (34 skills). Cartographie de VTube Physics Lab fournisseur autonome, backlog séparé des nouvelles capacités proposées, aucune nouvelle fonctionnalité de modélisation développée. Aucun dépôt métier, asset ou livraison modifié.

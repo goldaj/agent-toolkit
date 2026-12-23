@@ -1,0 +1,24 @@
+{
+  "encounters": [
+    {
+      "area": 1,
+      "route": "a",
+      "result": "win"
+    },
+    {
+      "area": 1,
+      "route": "a",
+      "result": "loss"
+    },
+    {
+      "area": 2,
+      "route": "b",
+      "result": "win"
+    },
+    {
+      "area": 99,
+      "route": "a",
+      "result": "win"
+    }
+  ]
+}

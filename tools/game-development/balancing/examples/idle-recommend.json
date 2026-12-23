@@ -1,0 +1,22 @@
+{
+  "upgrades": [
+    [
+      "generator",
+      10,
+      1.15,
+      1
+    ],
+    [
+      "engine",
+      50,
+      1.2,
+      6
+    ]
+  ],
+  "owned": {
+    "generator": 1
+  },
+  "gold": 20,
+  "cps": 2,
+  "prestige_multiplier": 1
+}

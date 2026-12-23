@@ -1,0 +1,47 @@
+{
+  "cards": [
+    {
+      "id": "a",
+      "name": "A",
+      "attack": 2,
+      "health": 3,
+      "speed": 1,
+      "cost": 1,
+      "rarity": "common",
+      "keywords": [
+        "guard"
+      ]
+    },
+    {
+      "id": "b",
+      "attack": 7,
+      "health": 6,
+      "speed": 2,
+      "cost": 2,
+      "rarity": "rare",
+      "keywords": []
+    }
+  ],
+  "profile": {
+    "stat_weights": {
+      "attack": 1,
+      "health": 0.8,
+      "speed": 0.5
+    },
+    "stat_offsets": {
+      "speed": -1
+    },
+    "modifier_field": "keywords",
+    "modifier_weights": {
+      "guard": 0.5
+    },
+    "unknown_modifier_weight": 0.5,
+    "cost_penalty": 0.5,
+    "budgets": {
+      "common": 5,
+      "rare": 9
+    },
+    "default_budget": 5,
+    "tolerance": 1
+  }
+}

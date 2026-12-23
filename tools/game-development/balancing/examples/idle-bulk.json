@@ -1,0 +1,7 @@
+{
+  "base_cost": 10,
+  "growth": 1.15,
+  "owned": 2,
+  "gold": 100,
+  "max_units": 100
+}

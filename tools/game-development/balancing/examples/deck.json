@@ -1,0 +1,72 @@
+{
+  "cards": [
+    {
+      "id": "a",
+      "name": "A",
+      "attack": 1,
+      "health": 2,
+      "cost": 1,
+      "rarity": "common",
+      "sigils": [
+        "guard"
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B",
+      "attack": 2,
+      "health": 1,
+      "cost": 1,
+      "rarity": "common",
+      "sigils": []
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "attack": 5,
+      "health": 2,
+      "cost": 1,
+      "rarity": "common",
+      "sigils": []
+    },
+    {
+      "id": "d",
+      "name": "D",
+      "attack": 0,
+      "health": 1,
+      "cost": 0,
+      "rarity": "common",
+      "role": "wound",
+      "sigils": []
+    }
+  ],
+  "pools": {
+    "starter": [
+      "a",
+      "b",
+      "a"
+    ],
+    "alternate": [
+      "c",
+      "d",
+      "b"
+    ]
+  },
+  "profile": {
+    "stat_weights": {
+      "attack": 1.55,
+      "health": 0.72
+    },
+    "modifier_field": "sigils",
+    "modifier_weights": {
+      "guard": 0.5
+    },
+    "unknown_modifier_weight": 0,
+    "spread_limit": 0.75,
+    "outlier_threshold": 1.8,
+    "min_bucket_size": 3,
+    "excluded_roles": [
+      "wound"
+    ]
+  }
+}

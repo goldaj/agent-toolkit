@@ -26,13 +26,13 @@ Sources : [vtube-physics-lab (main)](https://github.com/goldaj/vtube-physics-lab
 
 ## P1-B — Équilibrage des jeux
 
-**Statut : cadré ; le skill méthodologique `game-balancing` existe, le noyau mutualisé n'est pas livré.**
+**Statut : lot d'extraction P1-B implémenté ; trois outils généralisés depuis quatre jeux, skill game-balancing enrichi.** [Cartographie, provenance et backlog](P1-B-GAME-BALANCING-AUDIT.md). Pas de création de moteur commun ou simulation nouvelle ; adaptation des consommateurs à valider séparément.
 
 Sources : [moonrail-narrative-deckbuilder (main)](https://github.com/goldaj/moonrail-narrative-deckbuilder/tree/8973c9df0b96973d19445eac2bf7fecf46050c27), [chess-roguelite (develop)](https://github.com/goldaj/chess-roguelite/tree/ca0bdf3f432a42c5b9178f7be59975611203e597), [roguelite-bestiary-deckbuilder (develop)](https://github.com/goldaj/roguelite-bestiary-deckbuilder/tree/86f82726752b0d81ebbcf4b4546e884e201a2603), [game-prototypes (main)](https://github.com/goldaj/game-prototypes/tree/d75504e47953871ae1871d6ec227d524d8719977). Futurs consommateurs à étudier : [evertrail-exploration-roguelite (develop)](https://github.com/goldaj/evertrail-exploration-roguelite/tree/eeded402fb7c380730ada31b4d8952b738162012), [fishinggame (main)](https://github.com/goldaj/fishinggame/tree/8b2b3a991bbd9315f673ecd191402c6e84910fed) et autres jeux de la cartographie.
 
 1. Comparer les simulateurs et métriques existants, les formats, les graines, le coût d'exécution et les tests.
-2. Définir un contrat commun : scénarios, états, actions légales, graines, distributions, métriques, horizons, résultats JSON/CSV et erreurs. Ne pas remplacer les moteurs métier par une règle unique.
-3. Extraire un noyau d'analyse et de comparaison local, sous `tools/game-development/balancing/` ; développer des adaptateurs testés pour au moins deux jeux distincts, sans importer d'assets ni modifier leur comportement.
+2. Extraire uniquement les capacités déjà existantes à interface portable : cartes/decks, agrégation de parties, économie incrémentale. Définir les profils explicites et la normalisation minimale nécessaires ; les simulateurs spécifiques restent locaux.
+3. [Centraliser les trois outils](../tools/game-development/balancing/README.md), sans importer d'assets ni modifier les jeux. Les nouvelles idées, dont un moteur commun, sont documentées et restent en attente d'une décision.
 4. Enrichir le skill existant et les fixtures. Comparer les sorties aux scripts originaux, conserver les cas défavorables, distinguer simulation et playtest.
 
 **Critères de sortie :** résultats déterministes lorsque possible, métriques comparables et limites explicites, parité sur fixtures représentatives d'au moins deux jeux, tests et documentation de l'ajout d'un adaptateur tiers.

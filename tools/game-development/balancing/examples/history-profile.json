@@ -1,0 +1,16 @@
+{
+  "history_key": "encounters",
+  "group_fields": {
+    "area": [
+      1,
+      2
+    ],
+    "route": [
+      "a",
+      "b"
+    ]
+  },
+  "result_field": "result",
+  "victory": "win",
+  "defeat": "loss"
+}
