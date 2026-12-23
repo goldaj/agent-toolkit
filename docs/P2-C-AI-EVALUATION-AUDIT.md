@@ -55,3 +55,9 @@ Python 3.12.16, NumPy 2.3.5 : 51 tests unitaires réussis (corpus 8, forecast 11
 - Évaluations réelles des fournisseurs autonomes et projets consommateurs lors de l'adoption séparée. Préserver leurs tests et contraintes.
 
 Aucune modification de dépôt source, ni suppression de copie, ni déploiement. Règle : évolution générique remonte au référentiel, recette consommateur et retour arrière avant remplacement.
+
+## Preuves CI du 23 décembre 2026
+
+- Commit contrôlé : [99faa18](https://github.com/goldaj/agent-toolkit/commit/99faa188ccdaa4f10607235403d45a1f1876b78f).
+- [AI evaluation extraction](https://github.com/goldaj/agent-toolkit/actions/runs/51345593660) : Python 3.11, NumPy 2.3.5, catalogue validé (36 capacités), 51 tests réussis, douze blobs sources vérifiés, sept scripts de comparaison des sorties réussis. Même périmètre synthétique que les contrôles locaux ; aucun modèle, campagne, données historiques ou API réels.
+- Les sept pipelines préexistants (AR and simulation, Mobile QA, Live2D, Portable skills, Literary provider reference, Game balancing, Game coverage) ont réussi sur ce commit.
