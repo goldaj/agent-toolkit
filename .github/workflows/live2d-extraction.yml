@@ -1,0 +1,52 @@
+name: Live2D extraction
+on:
+  push:
+    branches: [main, develop]
+    paths:
+      - 'tools/graphics-animation/live2d/**'
+      - 'skills/live2d-runtime-tooling/**'
+      - 'catalog/**'
+      - '.github/workflows/live2d-extraction.yml'
+  pull_request:
+    paths:
+      - 'tools/graphics-animation/live2d/**'
+      - 'skills/live2d-runtime-tooling/**'
+      - 'catalog/**'
+      - '.github/workflows/live2d-extraction.yml'
+permissions:
+  contents: read
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate central capability catalog
+        run: python scripts/validate-tool-catalog.py
+      - name: Synthetic local tests
+        run: python -m unittest discover -s tools/graphics-animation/live2d/tests -p "test_*.py" -v
+      - name: Checkout only the pinned public reference scripts
+        uses: actions/checkout@v4
+        with:
+          repository: goldaj/jade-vtuber
+          ref: 37350073a1a786cb55c83d3b510af178ea65eda7
+          path: .source-jade
+          sparse-checkout: |
+            jade-modeling/tools/export_r21_intent_motions.py
+            jade-modeling/tools/validate_jade_vts_package.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+          lfs: false
+          fetch-depth: 1
+      - name: Verify the two pinned source blobs
+        run: |
+          test "$(git -C .source-jade rev-parse HEAD)" = "37350073a1a786cb55c83d3b510af178ea65eda7"
+          test "$(git -C .source-jade hash-object jade-modeling/tools/export_r21_intent_motions.py)" = "3a18c6a4b69734f4ac697fc65ff1547f22bf30fa"
+          test "$(git -C .source-jade hash-object jade-modeling/tools/validate_jade_vts_package.py)" = "493986b97680f4f938c245188dc02a7b9262b9d9"
+      - name: Compare original and generalized tools on synthetic fixtures
+        run: python tools/graphics-animation/live2d/tests/compare_source.py --jade-root .source-jade

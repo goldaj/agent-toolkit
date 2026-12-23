@@ -1,0 +1,39 @@
+[
+  {
+    "id": "neutral-demo",
+    "duration": 2,
+    "fps": 30,
+    "fade_in": 0.1,
+    "fade_out": 0.2,
+    "loop": false,
+    "curves": [
+      {
+        "parameter": "ParamDemo",
+        "keys": [
+          {
+            "time": 0,
+            "value": 0,
+            "interpolation": "BEZIER",
+            "out": [
+              0.3333333333333333,
+              0.2
+            ]
+          },
+          {
+            "time": 1,
+            "value": 0.5,
+            "in": [
+              0.3333333333333333,
+              -0.1
+            ],
+            "interpolation": "LINEAR"
+          },
+          {
+            "time": 2,
+            "value": 0
+          }
+        ]
+      }
+    ]
+  }
+]

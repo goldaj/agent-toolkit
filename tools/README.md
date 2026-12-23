@@ -18,6 +18,10 @@ tools/
 
 Les domaines sont des cibles de rangement, non des répertoires déjà peuplés. Créer un dossier seulement avec un outil identifié et utile. Forme recommandée : `tools/<domaine>/<id>/`, avec README, licence/provenance, code, dépendances reproductibles, exemples synthétiques, tests et interface documentée. Ne pas inclure les modèles de production, secrets, jeux de données privés ou caches. Les prompts restent dans [prompts/](../prompts/README.md), les procedures dans [skills/](../README.md), les règles dans `standards/`.
 
+## Capacités rangées
+
+- [graphics-animation/live2d](graphics-animation/live2d/README.md) : deux scripts existants généralisés depuis Jade, sans modèle ni SDK, avec provenance et parité synthétique.
+
 ## Contrat minimal
 
 - But, utilisateurs, entrées, sorties, erreurs, versions supportées, dépendances et coût externe éventuel explicites.

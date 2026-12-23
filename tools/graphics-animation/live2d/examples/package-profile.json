@@ -1,0 +1,13 @@
+{
+  "require_physics": true,
+  "require_expressions": true,
+  "require_display_info": true,
+  "required_groups": {
+    "EyeBlink": [
+      "ParamDemoBlink"
+    ]
+  },
+  "required_cdi_parameters": [
+    "ParamDemoBlink"
+  ]
+}

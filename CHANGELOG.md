@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.0 — 2026-12-23
+
+P1-A : généralisation ciblée des deux scripts existants de Jade (export de clés motion3 et contrôle de package modèle3) dans tools/graphics-animation/live2d, avec profil générique, tests synthétiques, comparaison des fonctions sources à un SHA figé et skill live2d-runtime-tooling (34 skills). Cartographie de VTube Physics Lab fournisseur autonome, backlog séparé des nouvelles capacités proposées, aucune nouvelle fonctionnalité de modélisation développée. Aucun dépôt métier, asset ou livraison modifié.
+
 ## 0.4.0 — 2026-12-23
 
 Décision du propriétaire : Agent Toolkit devient le point d’entrée central des projets Goldaj. Ajout du catalogue des capacités, de la cartographie de 44 dépôts (audit structurel), de la feuille de route P1–P3, des conventions de rangement, de contribution et des contrôles de cohérence du catalogue. Les cinq skills portables existants et GOLD-R&D sont préservés. VTube Physics Lab reste autonome. Aucun outil P1 nouveau extrait, aucun dépôt métier modifié et aucune expérience lancée pendant cette phase de cadrage.

@@ -1,5 +1,5 @@
 # Agent Toolkit
-Référentiel privé Goldaj, v0.4.0. Point d’entrée commun de l’écosystème Goldaj : 33 skills, outils exécutables, prompts et standards pour ChatGPT, Codex et autres agents.
+Référentiel privé Goldaj, v0.5.0. Point d’entrée commun de l’écosystème Goldaj : 34 skills, outils exécutables, prompts et standards pour ChatGPT, Codex et autres agents.
 
 Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.md). Les règles locales restent applicables.
 
@@ -48,6 +48,10 @@ Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.m
 - [2d-physics-simulation](skills/2d-physics-simulation/SKILL.md) — Rejouer le suivi de points 2D avec inertie et amortissement
 - [animation-quality-testing](skills/animation-quality-testing/SKILL.md) — Comparer des mouvements synchronisés et contrôler un maillage
 - [ai-production-benchmark](skills/ai-production-benchmark/SKILL.md) — Mesurer un lot, le cache et son coût estimé à qualité comparable
+
+## Outils Live2D généralisés
+
+- [live2d-runtime-tooling](skills/live2d-runtime-tooling/SKILL.md) — Réutiliser le convertisseur de mouvements et le contrôle de livraison généralisés depuis Jade. [Outils](tools/graphics-animation/live2d/README.md) · [Cartographie et backlog P1-A](docs/P1-A-LIVE2D-AUDIT.md).
 
 ## Références
 - [Passation](templates/HANDOFF.md)

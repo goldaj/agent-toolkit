@@ -73,10 +73,14 @@
     {
       "id": "live2d-generic-tooling",
       "domain": "graphics-animation",
-      "status": "planned",
-      "description": "Inventorier les composants Live2D manquants et mutualiser les fonctions vraiment indépendantes.",
-      "documentation": "docs/MIGRATION-ROADMAP.md",
-      "planned_path": "tools/graphics-animation/live2d"
+      "status": "available",
+      "description": "Deux outils existants de Jade généralisés : export de clés motion3 et validation structurelle de package avec profil.",
+      "documentation": "tools/graphics-animation/live2d/README.md",
+      "skill": "skills/live2d-runtime-tooling/SKILL.md",
+      "entrypoints": [
+        "tools/graphics-animation/live2d/motion.py",
+        "tools/graphics-animation/live2d/package_audit.py"
+      ]
     },
     {
       "id": "game-balance-tooling",

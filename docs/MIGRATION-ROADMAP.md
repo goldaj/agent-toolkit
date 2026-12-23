@@ -11,13 +11,13 @@ Plan validé le 23 décembre 2026. Référentiel cible : Agent Toolkit. Cette ph
 
 ## P1-A — Graphisme / Live2D
 
-**Statut : cadré ; cinq composants génériques existants à préserver.**
+**Statut : lot d'extraction P1-A implémenté ; deux outils existants généralisés, cinq bundles préservés.** [Cartographie, provenance et backlog des propositions non engagées](P1-A-LIVE2D-AUDIT.md). Les autres fonctions restent dans les projets sources ; aucune nouvelle fonctionnalité de modélisation développée. Adoption consommateur à valider séparément.
 
 Sources : [vtube-physics-lab (main)](https://github.com/goldaj/vtube-physics-lab/tree/3b809a09092aa3f20094a37583977233569b8b96) (main et develop étaient au même SHA), [jade-vtuber (main)](https://github.com/goldaj/jade-vtuber/tree/37350073a1a786cb55c83d3b510af178ea65eda7). Le Lab reste un projet R&D autonome ; ne pas déplacer son atelier ni ses expériences spécifiques. Jade reste un consommateur métier ; aucun changement de production implicite.
 
 1. Cartographier les fonctions communes déjà couvertes (découpe, PSD, simulation, QA animation, mesure de production) et leurs preuves de parité [existantes](PORTABLE-SKILLS.md).
 2. Inventorier les composants Live2D supplémentaires et distinguer noyaux portables, adaptateurs d'atelier, dépendance à Cubism/VTS, modèles/ressources, historique et contraintes de licence.
-3. Extraire uniquement les fonctions réellement génériques manquantes vers `tools/graphics-animation/live2d/` si justifié ; ne pas dupliquer les bundles déjà disponibles. Créer des fixtures neutres et comparer les sorties au témoin. Une recette visuelle/native reste nécessaire lorsqu'elle est pertinente.
+3. Extraction ciblée : [export motion3 et contrôle modèle3](../tools/graphics-animation/live2d/README.md), à partir des outils Jade existants, sans inventer d'autres outils dans ce lot. Fixtures synthétiques et contrôle croisé source. Les idées nouvelles sont documentées et en attente d'une décision du propriétaire. Une recette visuelle/native reste distincte.
 4. Relier les skills et le fournisseur autonome au catalogue ; documenter les incompatibilités. La modification éventuelle de Jade et du Lab fera l'objet d'une intégration séparée.
 
 **Critères de sortie :** aucun écart de qualité non expliqué, tests de parité et suites actuelles préservées, source et licence vérifiées, outils indépendants des avatars et ressources privées, documentation d'usage local et limites.
