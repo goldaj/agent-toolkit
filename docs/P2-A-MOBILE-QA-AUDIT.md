@@ -29,3 +29,9 @@ Vérifications : tests positifs/négatifs sur ZIP, sources, profils et syntaxe N
 - Tests visuels et accessibilité complète (P3), benchmarks AR (P2-B).
 
 Adoption des outils par les consommateurs et retrait des copies uniquement après tests de leur contrat et autorisation. Aucune modification des dépôts sources.
+
+## Preuves CI du 23 décembre 2026
+
+- Commit contrôlé : [143f43a](https://github.com/goldaj/agent-toolkit/commit/143f43a50c0b46b6ee6cf0a7d7a4551d5da509ad).
+- [Mobile QA extraction](https://github.com/goldaj/agent-toolkit/actions/runs/51340227281) : 12 tests unitaires réussis, Node exécuté réellement, ZIP synthétiques et 3 cas de parité de métadonnées AR Pet. Sorties des outils SDK simulées ; pas de recette native réelle.
+- Catalogue : 21 capacités, validation des métadonnées réussie. Les cinq pipelines existants (Live2D, Portable skills, Literary provider reference, Game balancing, Game coverage) ont aussi réussi sur le même commit.
