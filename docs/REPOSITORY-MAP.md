@@ -63,7 +63,7 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 ## Cibles de mutualisation
 
 - Graphisme et animation : VTube Physics Lab (fournisseur externe), Jade, AR Pet.
-- Jeux : Moonrail, Bestiaire, Chess, Game Prototypes et futurs consommateurs.
+- Jeux : [inventaire par sous-projet, jeux regroupés et idées](P1-B-GAME-COVERAGE.md) ; Moonrail, Bestiaire, Chess, Game Prototypes, Programming Experiments et futurs consommateurs.
 - Littérature : Résurrectés, Novel Writing Toolkit, Le garçon et la libellule (outils neutres).
 - Recherche : GOLD-R&D, TRAME, RETRO-LAB, Prompt Engineering Lab, P vs NP (validation non opérationnelle).
 - IA : Mini LLM, Inference Optimisation Lab, Jade.

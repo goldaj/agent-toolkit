@@ -24,6 +24,9 @@ Les domaines sont des cibles de rangement, non des répertoires déjà peuplés.
 
 - [game-development/balancing](game-development/balancing/README.md) : audit statique de cartes/decks, observations de parties et économie incrémentale. Trois outils issus de quatre jeux, sans moteur embarqué.
 
+- [game-development/source-qa](game-development/source-qa/README.md) : contrôle syntaxique issu de Game Prototypes.
+- [game-development/branching-story](game-development/branching-story/README.md) : audit des fins accessibles issu de Programming Experiments.
+
 ## Contrat minimal
 
 - But, utilisateurs, entrées, sorties, erreurs, versions supportées, dépendances et coût externe éventuel explicites.

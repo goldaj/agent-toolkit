@@ -1,0 +1,31 @@
+name: Game coverage extraction
+on:
+  push:
+    branches: [main, develop]
+    paths:
+      - 'tools/game-development/**'
+      - 'catalog/**'
+      - '.github/workflows/game-coverage-extraction.yml'
+  pull_request:
+    paths:
+      - 'tools/game-development/**'
+      - 'catalog/**'
+      - '.github/workflows/game-coverage-extraction.yml'
+permissions:
+  contents: read
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Catalog and synthetic tests
+        run: |
+          python scripts/validate-tool-catalog.py
+          python -m unittest discover -s tools/game-development/tests -v
+      - name: Verify unchanged original story engine
+        run: test "$(git hash-object tools/game-development/branching-story/story_engine.py)" = "8f3ec94a9ce6d6ba4fd631d4a522686deaa4f16c"

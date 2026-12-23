@@ -38,3 +38,7 @@ Les nouveaux outils sont vérifiés sur fixtures synthétiques. Le workflow déd
 ### Preuves du 23 décembre 2026
 
 Révision testée : [001c62b](https://github.com/goldaj/agent-toolkit/commit/001c62b9aa35bf767228951fc4ed332d44a28949). Le [workflow dédié](https://github.com/goldaj/agent-toolkit/actions/runs/51332260084) a réussi 18 tests synthétiques, vérifié les quatre blobs Git d'origine et obtenu les comparaisons suivantes : Moonrail, 5 valeurs de cartes, 2 agrégats de decks, écart et anomalies ; Chess, 54 agrégats avec Wilson et historique vide ; Bestiaire, 18 cas de budgets théoriques sur classe isolée ; Idle Clicker, 13 cas exacts de coût, conseil et lot. Le [workflow Live2D](https://github.com/goldaj/agent-toolkit/actions/runs/51332259841) a réussi ses 15 tests, 16 exports comparés et 9 verdicts ; le [workflow Portable skills](https://github.com/goldaj/agent-toolkit/actions/runs/51332259860) a réussi 50 tests existants, catalogue de 34 skills et 9 entrées de capacités. Aucune partie réelle, moteur complet ni sauvegarde personnelle n'a été exécuté ou transféré.
+
+## Complément de couverture
+
+[Inventaire par jeu, dépôts regroupés et idées](P1-B-GAME-COVERAGE.md). Deux usages existants supplémentaires ont été centralisés hors calculs d'équilibrage : contrôle source Python et audit des fins narratives.

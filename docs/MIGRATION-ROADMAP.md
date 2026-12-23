@@ -26,7 +26,7 @@ Sources : [vtube-physics-lab (main)](https://github.com/goldaj/vtube-physics-lab
 
 ## P1-B — Équilibrage des jeux
 
-**Statut : lot d'extraction P1-B implémenté ; trois outils généralisés depuis quatre jeux, skill game-balancing enrichi.** [Cartographie, provenance et backlog](P1-B-GAME-BALANCING-AUDIT.md). Pas de création de moteur commun ou simulation nouvelle ; adaptation des consommateurs à valider séparément.
+**Statut : lot d'extraction P1-B implémenté ; trois outils généralisés depuis quatre jeux, skill game-balancing enrichi.** [Cartographie, provenance et backlog](P1-B-GAME-BALANCING-AUDIT.md). Complément : [inventaire des jeux regroupés et idées](P1-B-GAME-COVERAGE.md), contrôle syntaxique et audit des fins narratives extraits. Pas de création de moteur commun ou simulation nouvelle ; adaptation des consommateurs à valider séparément.
 
 Sources : [moonrail-narrative-deckbuilder (main)](https://github.com/goldaj/moonrail-narrative-deckbuilder/tree/8973c9df0b96973d19445eac2bf7fecf46050c27), [chess-roguelite (develop)](https://github.com/goldaj/chess-roguelite/tree/ca0bdf3f432a42c5b9178f7be59975611203e597), [roguelite-bestiary-deckbuilder (develop)](https://github.com/goldaj/roguelite-bestiary-deckbuilder/tree/86f82726752b0d81ebbcf4b4546e884e201a2603), [game-prototypes (main)](https://github.com/goldaj/game-prototypes/tree/d75504e47953871ae1871d6ec227d524d8719977). Futurs consommateurs à étudier : [evertrail-exploration-roguelite (develop)](https://github.com/goldaj/evertrail-exploration-roguelite/tree/eeded402fb7c380730ada31b4d8952b738162012), [fishinggame (main)](https://github.com/goldaj/fishinggame/tree/8b2b3a991bbd9315f673ecd191402c6e84910fed) et autres jeux de la cartographie.
 

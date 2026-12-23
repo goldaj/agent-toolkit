@@ -96,6 +96,28 @@
       ]
     },
     {
+      "id": "python-game-source-qa",
+      "domain": "game-development",
+      "status": "available",
+      "description": "Contrôle syntaxique Python sans importer les jeux, extrait de Game Prototypes.",
+      "documentation": "tools/game-development/source-qa/README.md",
+      "skill": "skills/regression-testing/SKILL.md",
+      "entrypoints": [
+        "tools/game-development/source-qa/validate_source.py"
+      ]
+    },
+    {
+      "id": "branching-story-audit",
+      "domain": "game-development",
+      "status": "available",
+      "description": "Moteur existant et audit des fins accessibles des récits à embranchements.",
+      "documentation": "tools/game-development/branching-story/README.md",
+      "skill": "skills/narrative-review/SKILL.md",
+      "entrypoints": [
+        "tools/game-development/branching-story/audit_story.py"
+      ]
+    },
+    {
       "id": "manuscript-tooling",
       "domain": "writing",
       "status": "planned",

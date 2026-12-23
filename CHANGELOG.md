@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.1 — 2026-12-23
+
+P1-B complément : inventaire détaillé des jeux regroupés, des dépôts autonomes et des idées ; extraction du contrôle syntaxique et du moteur/audit de récits à embranchements existants. Aucun nouveau jeu ni nouveau moteur ; sources intactes.
+
 ## 0.6.0 — 2026-12-23
 
 P1-B : trois outils existants généralisés depuis quatre projets (Moonrail, Bestiaire : audit cartes/decks et budget ; Chess : agrégation des rencontres ; Idle Clicker : économie pure). Profils explicites, fixtures et tests de parité source, skill game-balancing enrichi, une entrée de catalogue passée à disponible. Moteurs et simulateurs spécifiques maintenus dans les projets ; aucun moteur neuf, aucune modification des jeux ou sauvegardes. Backlog séparé des idées nouvelles.
