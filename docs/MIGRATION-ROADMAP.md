@@ -53,7 +53,7 @@ P1-C.2 a généralisé les sept scripts historiques, la chaîne audio de Résurr
 |---|---|
 | P2-A — QA mobile et Android | **Contrôles statiques existants généralisés**. [Cartographie, code, tests et limites](P2-A-MOBILE-QA-AUDIT.md) ; recettes Android réelles et adoption distinctes. |
 | P2-B — AR et mesure | **Six capacités existantes généralisées** : fixtures AR Jade, mesures AR Pet, suivi 2D/télémétrie Japan Architecture AR, comparaison CSV RETRO-LAB. [Cartographie, code, tests et limites](P2-B-AR-SIMULATION-AUDIT.md). Aucun moteur nouveau ni expérience ; recette native et intégration distinctes. |
-| P2-C — Evaluation de modèles IA | Métriques, fixtures, benchmarks ; Inference Optimisation Lab, Mini LLM, Prompt Engineering Lab, Jade |
+| P2-C — Evaluation de modèles IA | **Neuf capacités existantes généralisées** : Jade, tutoriel Mini LLM, Prompt Engineering Lab, Inference Optimisation Lab, AR Pet et TRAME. [Cartographie, code, tests et limites](P2-C-AI-EVALUATION-AUDIT.md). Mini LLM Local et autres projets consommateurs à intégrer séparément. Aucun modèle, expérience ou campagne déclenchés. |
 
 ## P3 — après consolidation
 

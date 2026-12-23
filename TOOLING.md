@@ -32,6 +32,8 @@ Mobile : [quatre contrôles statiques locaux](tools/mobile-qa/android/README.md)
 
 AR et simulation : [mesures et fixtures](tools/data-measurement/ar/README.md) — Jade, AR Pet et Japan Architecture AR : caméra synthétique, suivi de bloc, télémétrie et mesures optiques/retard. [Comparaison CSV](tools/scientific-research/reproducibility/README.md) depuis RETRO-LAB, sans nouvelle simulation. [Inventaire P2-B](docs/P2-B-AR-SIMULATION-AUDIT.md). Les moteurs et traces métier restent locaux.
 
+IA / évaluation : [neuf capacités d'évaluation hors ligne](tools/ai/README.md) — Jade (latence/usage, retrieval), Prompt Engineering Lab (exact-match), Inference Optimisation Lab (latence/préfixes), tutoriel Mini LLM (notation et corpus), AR Pet et TRAME (scores probabilistes). [Cartographie P2-C](docs/P2-C-AI-EVALUATION-AUDIT.md). Le bundle ai-production-benchmark existant est conservé sans duplication.
+
 ## Fournisseurs autonomes
 
 [VTube Physics Lab](https://github.com/goldaj/vtube-physics-lab/tree/3b809a09092aa3f20094a37583977233569b8b96) — atelier spécialisé Live2D, patrons, rigging, simulations et recherche. Le Lab reste dans son propre dépôt ; on référence ses outils et on extrait seulement des composants réellement génériques, autorisés et indépendants, lorsque leur qualité peut être préservée. La documentation de parité des cinq bundles déjà extraits reste la référence. Aucun modèle, asset privé, configuration ou SDK n'est importé par ce catalogue.

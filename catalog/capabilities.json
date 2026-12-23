@@ -318,6 +318,105 @@
       "entrypoints": [
         "tools/scientific-research/reproducibility/compare_csv.py"
       ]
+    },
+    {
+      "id": "ai-turn-latency-usage",
+      "domain": "ai",
+      "status": "available",
+      "description": "Latence des étapes d'un tour et usage de tokens réellement observé, agrégation Jade hors ligne.",
+      "documentation": "tools/ai/turn-measurement/README.md",
+      "skill": "skills/benchmarking/SKILL.md",
+      "entrypoints": [
+        "tools/ai/turn-measurement/turn_metrics.py"
+      ]
+    },
+    {
+      "id": "ai-retrieval-evaluation",
+      "domain": "ai",
+      "status": "available",
+      "description": "Mesure du rappel top-k, résultats supplémentaires et négatifs, tailles et durées, extraite de Jade.",
+      "documentation": "tools/ai/retrieval-evaluation/README.md",
+      "skill": "skills/benchmarking/SKILL.md",
+      "entrypoints": [
+        "tools/ai/retrieval-evaluation/retrieval_metrics.py"
+      ]
+    },
+    {
+      "id": "paired-exact-match-evaluation",
+      "domain": "ai",
+      "status": "available",
+      "description": "Exactitude de réponses enregistrées, complétude, discordance et comparaison appariée, Prompt Engineering Lab.",
+      "documentation": "tools/ai/paired-evaluation/README.md",
+      "skill": "skills/benchmarking/SKILL.md",
+      "entrypoints": [
+        "tools/ai/paired-evaluation/paired_evaluate.py"
+      ]
+    },
+    {
+      "id": "stored-inference-evidence",
+      "domain": "ai",
+      "status": "available",
+      "description": "Percentiles de latence et cohérence de préfixes enregistrés, Inference Optimisation Lab.",
+      "documentation": "tools/ai/inference-evidence/README.md",
+      "skill": "skills/scientific-validation/SKILL.md",
+      "entrypoints": [
+        "tools/ai/inference-evidence/evidence_metrics.py"
+      ]
+    },
+    {
+      "id": "ai-paired-human-review",
+      "domain": "ai",
+      "status": "available",
+      "description": "Notations humaines préexistantes, grille et appariement vérifié, tutoriel Mini LLM.",
+      "documentation": "tools/ai/human-review/README.md",
+      "skill": "skills/benchmarking/SKILL.md",
+      "entrypoints": [
+        "tools/ai/human-review/human_review.py"
+      ]
+    },
+    {
+      "id": "ai-corpus-contamination-audit",
+      "domain": "ai",
+      "status": "available",
+      "description": "Contrôle de petites partitions de corpus, doublons, licences déclarées, familles et Jaccard, tutoriel Mini LLM.",
+      "documentation": "tools/ai/corpus-audit/README.md",
+      "skill": "skills/data-provenance-audit/SKILL.md",
+      "entrypoints": [
+        "tools/ai/corpus-audit/corpus_audit.py"
+      ]
+    },
+    {
+      "id": "ai-binary-probability-scores",
+      "domain": "ai",
+      "status": "available",
+      "description": "Brier et ROC-AUC sur probabilités enregistrées, issu d'AR Pet sans entraînement.",
+      "documentation": "tools/ai/forecast-evaluation/README.md",
+      "skill": "skills/statistical-analysis/SKILL.md",
+      "entrypoints": [
+        "tools/ai/forecast-evaluation/binary_scores.py"
+      ]
+    },
+    {
+      "id": "ai-ensemble-calibration",
+      "domain": "ai",
+      "status": "available",
+      "description": "CRPS empirique, quantiles et couverture d'ensembles positifs déjà calculés, issu de TRAME.",
+      "documentation": "tools/ai/forecast-evaluation/README.md",
+      "skill": "skills/statistical-analysis/SKILL.md",
+      "entrypoints": [
+        "tools/ai/forecast-evaluation/ensemble_scores.py"
+      ]
+    },
+    {
+      "id": "ai-paired-block-uncertainty",
+      "domain": "ai",
+      "status": "available",
+      "description": "Intervalle exploratoire de gains appariés par bootstrap en blocs, issu de TRAME.",
+      "documentation": "tools/ai/forecast-evaluation/README.md",
+      "skill": "skills/statistical-analysis/SKILL.md",
+      "entrypoints": [
+        "tools/ai/forecast-evaluation/paired_block.py"
+      ]
     }
   ]
 }

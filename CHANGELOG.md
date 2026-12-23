@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.0 — 2026-12-23
+
+P2-C : neuf capacités d'évaluation existantes généralisées sous tools/ai ; sources Jade, tutoriel Mini LLM, Prompt Engineering Lab, Inference Optimisation Lab, TRAME et AR Pet. 51 tests locaux et comparaison des résultats synthétiques sur 12 fichiers sources figés ; documentation des limites et backlog, bundle de production IA préservé. Aucun modèle entraîné ou exécuté, campagne, données de production, API ni dépôt consommateur modifié.
+
 ## 0.9.0 — 2026-12-23
 
 P2-B : six capacités existantes généralisées dans data-measurement/ar et scientific-research/reproducibility, depuis Jade AR Lite, AR Pet, Japan Architecture AR et RETRO-LAB. 20 tests locaux et comparaison ciblée des sorties sur sept sources épinglées ; cartographie élargie à TRAME et simulations adjacentes. Aucun nouveau moteur, trace réelle, SDK ou expérience ; aucun consommateur modifié.

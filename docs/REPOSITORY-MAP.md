@@ -17,14 +17,14 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 |---|---|---|
 | agent-toolkit | A | Point d'entrée canonique : 33 skills, 5 bundles exécutables, GOLD-R&D |
 | vtube-physics-lab | A | Fournisseur autonome : atelier Live2D, simulation, QA ; P1-A, conserver son dépôt |
-| jade-vtuber | A | Modèles, animations, expressions, packaging ; P1-A, mode AR Lite et fixtures P2-B, préserver la production |
-| arpet | A | Rejeu, simulation spatiale, mesure, tests ; P2 AR/mobile, mesures retard/optique extraites |
+| jade-vtuber | A | Modèles, animations, expressions, packaging ; P1-A, mode AR Lite et fixtures P2-B, métriques IA P2-C, préserver la production |
+| arpet | A | Rejeu, simulation spatiale, mesure, tests ; P2 AR/mobile, mesures retard/optique et Brier/AUC extraites |
 | novel-writing-toolkit | A | [Fournisseur littéraire autonome](providers/novel-writing-toolkit.md) : workflow, contrôle éditorial, mémoire, EPUB ; P1-C |
 | resurrectes | A | Assemblage, métriques, qualité, audiobook ; P1-C |
 | market-data-library | A | Collecte, conversion, normalisation et validation de données ; préserver provenance |
-| trame-chartist-research | A | Recherche expérimentale, simulations, traçabilité, tests ; GOLD-R&D |
+| trame-chartist-research | A | Recherche expérimentale, simulations, traçabilité, tests, calibration/bootstrap P2-C ; GOLD-R&D |
 | hyperliquid-btc-pilot | A | Tests et recherche hors ligne, diagnostics ; production exclue des migrations implicites |
-| tuto-mini-llm-from-scratch | A | Entraînement, benchmark et recette ; P2 IA |
+| tuto-mini-llm-from-scratch | A | Entraînement, benchmark et recette ; notation humaine et corpus extraits P2-C |
 | moonrail-narrative-deckbuilder | B | Équilibrage et tests visuels ; P1-B |
 | chess-roguelite | B | Équilibrage et simulation ; P1-B |
 | roguelite-bestiary-deckbuilder | B | Génération d'assets et équilibrage ; P1-B |
@@ -32,8 +32,8 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 | object-inspector | B | Génération et export de rendus ; P3 web / graphisme |
 | luciole-de-poche | B | QA mobile et compilation ; P2 mobile |
 | japan-architecture-ar | B | Mesures vidéo, diagnostics, navigateur ; P2 AR, suivi 2D et télémétrie extraits |
-| inference-optimisation-lab | B | Observation et validation expérimentale ; P2 IA, moteur actif non démontré |
-| prompt-engineering-lab | B | Évaluateur hors ligne ; P2 IA |
+| inference-optimisation-lab | B | Observation et validation expérimentale ; mesures de latence/préfixes P2-C, moteur actif non démontré |
+| prompt-engineering-lab | B | Évaluateur hors ligne ; exact-match apparié P2-C |
 | recherche-anciens-brevets | B | Contrôles de résultats, comparateur CSV P2-B ; GOLD-R&D |
 | p-vs-np | B | Contrôles mathématiques hors ligne ; GOLD-R&D, pas de nouvelle expérience |
 | btc-historical-data | B | Fabrication et vérification de jeux de données ; rapprochement Market Data Library |
@@ -68,7 +68,7 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 - Recherche : GOLD-R&D, TRAME, RETRO-LAB, Prompt Engineering Lab, P vs NP (validation non opérationnelle).
 - Mobile : [inventaire natif Android, PWA et sous-projets](P2-A-MOBILE-QA-AUDIT.md) ; Luciole, AR Pet, Jade, Fishinggame, Tuto Android, dashboard Hyperliquid et Mini LLM Local.
 - AR/simulation : [cartographie P2-B](P2-B-AR-SIMULATION-AUDIT.md), Jade AR Lite, AR Pet, Japan Architecture AR, RETRO-LAB, VTube Physics Lab et projets de recherche adjacents.
-- IA : Mini LLM, Inference Optimisation Lab, Jade.
+- IA : [cartographie P2-C](P2-C-AI-EVALUATION-AUDIT.md), Jade, tutoriel Mini LLM, Mini LLM Local, Inference Optimisation Lab, Prompt Engineering Lab, AR Pet, TRAME et projets adjacents.
 - Données et mesures : Market Data Library, BTC Historical Data et consommateurs de recherche.
 
 Voir [le plan priorisé](MIGRATION-ROADMAP.md). Les modifications autorisées au cadrage se limitent à Agent Toolkit.

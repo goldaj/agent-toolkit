@@ -32,6 +32,8 @@ Les domaines sont des cibles de rangement, non des répertoires déjà peuplés.
 - [data-measurement/ar](data-measurement/ar/README.md) : fixtures de caméra Jade, suivi et mesures vidéo Japan Architecture AR, retard et optique AR Pet, sans SDK.
 - [scientific-research/reproducibility](scientific-research/reproducibility/README.md) : comparaison CSV sémantique depuis RETRO-LAB, sans relancer d'expérience.
 
+- [ai](ai/README.md) : neuf capacités d'évaluation offline existantes (latence/tokens, retrieval, exact-match, traces d'inférence, notation humaine, corpus, Brier/AUC, CRPS et bootstrap), aucun modèle ou service appelé.
+
 ## Fournisseurs autonomes
 
 [VTube Physics Lab](../TOOLING.md) et [Novel Writing Toolkit](../docs/providers/novel-writing-toolkit.md) sont maintenus dans leurs dépôts dédiés. Ne pas dupliquer les outils littéraires sous writing/ ; consulter le fournisseur canonique et fixer sa révision. Les outils audio et PDF généralisés sont disponibles chez Novel Writing Toolkit ; pas de copie locale dans Agent Toolkit.

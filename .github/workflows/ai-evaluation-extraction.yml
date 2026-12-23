@@ -1,0 +1,121 @@
+name: AI evaluation extraction
+on:
+  push:
+    branches: [main, develop]
+    paths:
+      - 'tools/ai/**'
+      - 'catalog/**'
+      - '.github/workflows/ai-evaluation-extraction.yml'
+  pull_request:
+    paths:
+      - 'tools/ai/**'
+      - 'catalog/**'
+      - '.github/workflows/ai-evaluation-extraction.yml'
+permissions:
+  contents: read
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install pinned numerical dependency (no models)
+        run: python -m pip install -r tools/ai/forecast-evaluation/requirements.txt
+      - name: Catalog and synthetic unit tests
+        run: |
+          python scripts/validate-tool-catalog.py
+          for dir in tools/ai/*/tests; do
+            python -B -m unittest discover -s "$dir" -p 'test_*.py' -v
+          done
+      - name: Pinned jade reference
+        uses: actions/checkout@v4
+        with:
+          repository: goldaj/jade-vtuber
+          ref: 37350073a1a786cb55c83d3b510af178ea65eda7
+          path: .p2c-source/jade
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            src/jade_runtime/turn_metrics.py
+            tools/jade_context_benchmark.py
+      - name: Pinned prompt reference
+        uses: actions/checkout@v4
+        with:
+          repository: goldaj/prompt-engineering-lab
+          ref: b200b1a994ec183aea024cd6df666e7045a67377
+          path: .p2c-source/prompt
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            tools/evaluate.py
+      - name: Pinned inference reference
+        uses: actions/checkout@v4
+        with:
+          repository: goldaj/inference-optimisation-lab
+          ref: 73d7c2d9c0533637f5c0c270a68d12393bf28694
+          path: .p2c-source/inference
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            lab/scripts/verify_run.py
+            lab/scripts/audit_experiment.py
+      - name: Pinned tutorial reference
+        uses: actions/checkout@v4
+        with:
+          repository: goldaj/tuto-mini-llm-from-scratch
+          ref: 9681e96cc4329a78a41a4d52b982d8ec1630bb4f
+          path: .p2c-source/tutorial
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            mini_llm/corpus.py
+            mini_llm/evaluation.py
+            pretrained_llm/assessment.py
+      - name: Pinned trame reference
+        uses: actions/checkout@v4
+        with:
+          repository: goldaj/trame-chartist-research
+          ref: 7be7eb18b2fa09dc27b5c53e66841c8c040f215a
+          path: .p2c-source/trame
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            research/benchmark_synthetic/bootstrap.py
+            research/p1b0_numerics/calibration.py
+            research/p1b0_numerics/rollout.py
+      - name: Pinned arpet reference
+        uses: actions/checkout@v4
+        with:
+          repository: goldaj/arpet
+          ref: 28cdce01f837a0b5ef5c11ad6e0e07ed6ab05e27
+          path: .p2c-source/arpet
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            tools/train-forecast.py
+      - name: Verify source blobs and compare synthetic outputs
+        run: |
+          test "$(git hash-object '.p2c-source/jade/src/jade_runtime/turn_metrics.py')" = 'b1599230be1e00c38e9d74229be2801a984a4eea'
+          test "$(git hash-object '.p2c-source/jade/tools/jade_context_benchmark.py')" = 'c0bccf0690aac96aef525b92eb68ade505680482'
+          test "$(git hash-object '.p2c-source/prompt/tools/evaluate.py')" = '14fa007816d084b975ef290345a95978c3b7531a'
+          test "$(git hash-object '.p2c-source/inference/lab/scripts/verify_run.py')" = 'df8e5dc49a0ae17d40262762de863f0ed8d222e4'
+          test "$(git hash-object '.p2c-source/inference/lab/scripts/audit_experiment.py')" = '37c4bb7942d2b5ccd304172897bd9dd91694bbf6'
+          test "$(git hash-object '.p2c-source/tutorial/mini_llm/corpus.py')" = '39ab65d2b1c102f180b8fd6512030c3319ffb020'
+          test "$(git hash-object '.p2c-source/tutorial/mini_llm/evaluation.py')" = '7d6ff56659a3c69c8ada40f769cea576d5952ebf'
+          test "$(git hash-object '.p2c-source/tutorial/pretrained_llm/assessment.py')" = 'b7b5e9c1ecc5536ea5d19b95df8a5e8acbb3a0ac'
+          test "$(git hash-object '.p2c-source/trame/research/benchmark_synthetic/bootstrap.py')" = 'a3c803eab60d09cfc7f8112cbdb10f23dce49203'
+          test "$(git hash-object '.p2c-source/trame/research/p1b0_numerics/calibration.py')" = '80257c4317abac950556e1b5c08ee916a74adffe'
+          test "$(git hash-object '.p2c-source/trame/research/p1b0_numerics/rollout.py')" = 'a6a239b427385f964b803422b571b43e09e95548'
+          test "$(git hash-object '.p2c-source/arpet/tools/train-forecast.py')" = '17a9e1a459e17606998705b56dc9a5e2993ea8e9'
+          python -B tools/ai/forecast-evaluation/tests/compare_source.py .p2c-source
+          python -B tools/ai/turn-measurement/tests/compare_source.py .p2c-source/jade/src/jade_runtime/turn_metrics.py
+          python -B tools/ai/retrieval-evaluation/tests/compare_source.py .p2c-source/jade/tools/jade_context_benchmark.py
+          python -B tools/ai/paired-evaluation/tests/compare_source.py .p2c-source/prompt/tools/evaluate.py
+          python -B tools/ai/inference-evidence/tests/compare_source.py .p2c-source/inference/lab/scripts/verify_run.py .p2c-source/inference/lab/scripts/audit_experiment.py
+          python -B tools/ai/human-review/tests/compare_source.py .p2c-source/tutorial
+          python -B tools/ai/corpus-audit/tests/compare_source.py .p2c-source/tutorial
