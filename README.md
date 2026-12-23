@@ -7,6 +7,7 @@ Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.m
 - [TOOLING.md — choisir une capacité](TOOLING.md) : outils réellement disponibles, fournisseurs externes et chantiers proposés.
 - [Catalogue exploitable par machine](catalog/capabilities.json) : identifiants stables, états, entrées déclarées et provenance.
 - [Cartographie des 44 repositories](docs/REPOSITORY-MAP.md) : photographie du 23 décembre 2026, niveau d’outillage et priorités.
+- **[Passation Codex — reprise de l'adoption](docs/HANDOFF-CENTRALIZATION.md)** : lots livrés, preuves, ordre proposé des pilotes, critères de recette et suivi des consommateurs.
 - [Plan de généralisation P1–P3](docs/MIGRATION-ROADMAP.md) : chantiers validés, état réel et critères de migration.
 - [Contribution et maintenance](docs/CONTRIBUTING-TOOLKIT.md) : remontée des améliorations, compatibilité, branches, publication.
 - [Outils classés](tools/README.md) et [prompts réutilisables](prompts/README.md) : conventions des nouvelles capacités.

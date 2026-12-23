@@ -15,7 +15,7 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 
 | Repository | Classe | Capacités / évolution |
 |---|---|---|
-| agent-toolkit | A | Point d'entrée canonique : 33 skills, 5 bundles exécutables, GOLD-R&D |
+| agent-toolkit | A | Point d'entrée canonique : 34 skills, 43 capacités (35 disponibles, 8 externes), 5 bundles exécutables, GOLD-R&D |
 | vtube-physics-lab | A | Fournisseur autonome : atelier Live2D, simulation, QA ; P1-A, conserver son dépôt |
 | jade-vtuber | A | Modèles, animations, expressions, packaging ; P1-A, mode AR Lite et fixtures P2-B, métriques IA P2-C, inventaire et manifeste PWA P3, préserver la production |
 | arpet | A | Rejeu, simulation spatiale, mesure, tests ; P2 AR/mobile, mesures retard/optique et Brier/AUC extraites |
@@ -72,4 +72,4 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 - Web : [cartographie P3](P3-WEB-QA-AUDIT.md) : Site Laurent, Moonrail, Fishinggame, Jade, Twitch Streamer Dashboard ; Quai 13, Glitch Runner, PWA et autres consommateurs potentiels.
 - Données et mesures : Market Data Library, BTC Historical Data et consommateurs de recherche.
 
-Voir [le plan priorisé](MIGRATION-ROADMAP.md). Les modifications autorisées au cadrage se limitent à Agent Toolkit.
+Voir [le plan priorisé](MIGRATION-ROADMAP.md) et [la passation Codex et le suivi d'adoption](HANDOFF-CENTRALIZATION.md). Les modifications autorisées au cadrage se limitent à Agent Toolkit.

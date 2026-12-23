@@ -1,12 +1,12 @@
 # Feuille de route de généralisation — P1 à P3
 
-Plan validé le 23 décembre 2026. Référentiel cible : Agent Toolkit. Cette phase 0 fixe la gouvernance, l'inventaire, les contrats et la trajectoire ; elle ne prétend pas livrer les nouveaux outils P1.
+Plan validé le 23 décembre 2026. Référentiel cible : Agent Toolkit. La phase 0 a fixé la gouvernance, l'inventaire et les contrats ; les lots d'extraction P1–P3 ci-dessous sont livrés. L'adoption consommateur est le prochain chantier.
 
 **Précision du propriétaire (23 décembre 2026) :** avant les créations nouvelles, centraliser et généraliser les outils déjà disponibles. Effectuer uniquement les adaptations et tests nécessaires à la portabilité et à la non-régression. Toute idée de nouvelle capacité reste documentée dans un backlog distinct jusqu'à validation explicite.
 
 ## État de référence
 
-- 33 skills, dont 5 bundles exécutables déjà portables ; conserver leurs chemins, tests et contrôles de qualité.
+- Baseline initiale : 33 skills, dont 5 bundles exécutables déjà portables. État post-P3 (v0.11.0) : 34 skills, 43 capacités (35 locales, 8 externes) ; préserver les cinq bundles, leurs chemins, tests et contrôles de qualité.
 - [Cartographie structurelle](REPOSITORY-MAP.md) de 44 dépôts : 26 dotés de composants d'outillage identifiés, 8 applicatifs classiques, 4 documentaires, 1 archivé, 5 non qualifiés en profondeur.
 - Les sources P1 ci-dessous sont épinglées à leur SHA constaté le 23 décembre 2026 ; vérifier à nouveau les branches autorisées et les licences avant extraction. Elles ne constituent pas une autorisation de modifier les dépôts consommateurs ni leurs livraisons.
 - Statuts de suivi : cadré → inventorié sur source figée → prototype → testé localement (source + cible) → intégré develop → publié main → adoption consommateur validée. Les cinq bundles disponibles ne sont pas de nouveaux chantiers.
@@ -61,7 +61,7 @@ P1-C.2 a généralisé les sept scripts historiques, la chaîne audio de Résurr
 
 ## Intégration progressive aux repositories consommateurs — phase suivante
 
-Lots P1–P3 de centralisation livrés ; l'étape d'adoption reste séparée et non commencée. Choisir et épingler une révision validée d'Agent Toolkit ou du fournisseur canonique, recenser le contrat et tests historiques du consommateur, préparer un adaptateur local/profil explicite, comparer la parité et les effets, intégrer via develop puis main selon les protections et autorisations locales. Ne pas toucher une application livrée ni supprimer un doublon avant validation. Maintenir les références et la remontée des évolutions génériques dans Agent Toolkit, en suivant CONTRIBUTING-TOOLKIT.md.
+Lots P1–P3 de centralisation livrés ; l'étape d'adoption de ces capacités reste séparée et non commencée. **[Passation Codex et plan opérationnel de reprise](HANDOFF-CENTRALIZATION.md)** : preuves, vagues proposées, pilote recommandé, critères de sortie et suivi. Choisir et épingler une révision validée d'Agent Toolkit ou du fournisseur canonique, recenser le contrat et tests historiques du consommateur, préparer un adaptateur local/profil explicite, comparer la parité et les effets, intégrer via develop puis main selon les protections et autorisations locales. Ne pas toucher une application livrée ni supprimer un doublon avant validation. Maintenir les références et la remontée des évolutions génériques dans Agent Toolkit, en suivant CONTRIBUTING-TOOLKIT.md.
 
 ## Règle de livraison de chaque lot
 

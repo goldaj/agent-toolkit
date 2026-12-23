@@ -1,5 +1,7 @@
 # Intégrer Agent Toolkit dans un projet
 
+Pour reprendre la migration P1–P3, lire d'abord la [passation Codex et le plan de reprise](HANDOFF-CENTRALIZATION.md). Les lots sont livrés au niveau du référentiel ; l'adoption des capacités par chaque projet est à vérifier séparément.
+
 ## Choisir une capacité
 
 1. Identifier le besoin et vérifier les consignes locales, la confidentialité et les accès.

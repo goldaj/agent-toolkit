@@ -1,5 +1,9 @@
 # Changelog
 
+## Documentation de passation — 2026-12-23
+
+Passation Codex post-P3 : synthèse des lots et preuves des neuf pipelines sur main, suivi d'adoption par vagues couvrant les 44 dépôts, pilote hors ligne recommandé, procédure de parité, rollback, protection des productions, remontée des évolutions et liens depuis AGENTS.md, README, feuille de route et guide d'intégration. Aucun nouvel outil, aucune modification des consommateurs, aucune hausse de version des capacités.
+
 ## 0.11.0 — 2026-12-23
 
 P3 : sept capacités web existantes généralisées sous tools/web-qa ; sources Site Laurent, Moonrail, Fishinggame, Jade et Twitch Streamer Dashboard. 41 tests locaux, 72 comparaisons sur sept sources épinglées (13 parités privées Site Laurent locales ; 59 parités publiques en CI). Inventaire complet par marqueurs, documentation et suivi adoption. Aucun navigateur, site visité, nouvelle expérience, ressource métier, compte ou déploiement ; aucun consommateur modifié.
