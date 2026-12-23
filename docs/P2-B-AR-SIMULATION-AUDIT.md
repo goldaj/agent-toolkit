@@ -39,3 +39,9 @@ Contrôles locaux (Python 3.12.16 et Node 24.24.0) : 11 tests Node, 5 tests Pyth
 - Comparaison de tolérances et résultats de simulation entre RETRO-LAB et autres recherches : plan d'adoption local, unités, protocole, pas d'expérience lancée.
 
 L'intégration et le remplacement des copies dans les projets consommateurs sont distincts et nécessitent recette et autorisation. Aucun projet source modifié.
+
+## Preuves CI du 23 décembre 2026
+
+- Commit contrôlé : [7ac9ec9](https://github.com/goldaj/agent-toolkit/commit/7ac9ec9be1bb916194576199d3adbdc68cbf5811).
+- [AR and simulation extraction](https://github.com/goldaj/agent-toolkit/actions/runs/51343305201) : Python 3.11, Node 22, catalogue validé (27 capacités), 20 tests réussis, sept blobs sources vérifiés, parité JS/Python réussie. Même périmètre synthétique que les contrôles locaux ; aucun appareil, capteur, modèle ou expérience réelle.
+- Les six pipelines préexistants (Mobile QA, Live2D, Portable skills, Literary provider reference, Game balancing, Game coverage) ont réussi sur ce commit.
