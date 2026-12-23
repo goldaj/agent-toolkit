@@ -41,7 +41,7 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 | le-garcon-et-la-libellule | B | Contrôles éditoriaux ; P1-C, données privées exclues |
 | twitch-pokemon-chat-bot | B | Simulation de votes ; interactions communautaires |
 | site_laurent | B | Contrôles de contenu, SEO, smoke tests ; P3 SEO/contenu extraits |
-| fishinggame | C | Simuler économie et progression ; P1-B futur consommateur, P2 mobile, manifeste WebP P3 |
+| fishinggame | C | Simuler économie et progression ; P1-B futur consommateur, P2 mobile, [contrôle WebP P3 intégré](https://github.com/goldaj/fishinggame/pull/35) |
 | evertrail-exploration-roguelite | C | Simuler exploration/combat ; P1-B futur consommateur |
 | glitch-runner | C | Validation automatique de niveaux ; futur consommateur jeux |
 | mini-llm-local | C | Évaluation de réponses et recette clients ; P2 IA |

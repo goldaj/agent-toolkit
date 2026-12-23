@@ -1,6 +1,6 @@
 # Feuille de route de généralisation — P1 à P3
 
-Plan validé le 23 décembre 2026. Référentiel cible : Agent Toolkit. La phase 0 a fixé la gouvernance, l'inventaire et les contrats ; les lots d'extraction P1–P3 ci-dessous sont livrés. L’adoption a commencé avec le pilote hors ligne de Prompt Engineering Lab.
+Plan validé le 23 décembre 2026. Référentiel cible : Agent Toolkit. La phase 0 a fixé la gouvernance, l'inventaire et les contrats ; les lots d'extraction P1–P3 ci-dessous sont livrés. L’adoption a commencé avec Prompt Engineering Lab et Fishinggame.
 
 **Précision du propriétaire (23 décembre 2026) :** avant les créations nouvelles, centraliser et généraliser les outils déjà disponibles. Effectuer uniquement les adaptations et tests nécessaires à la portabilité et à la non-régression. Toute idée de nouvelle capacité reste documentée dans un backlog distinct jusqu'à validation explicite.
 
@@ -61,7 +61,7 @@ P1-C.2 a généralisé les sept scripts historiques, la chaîne audio de Résurr
 
 ## Intégration progressive aux repositories consommateurs — phase en cours
 
-Lots P1–P3 de centralisation livrés ; le pilote exact-match est [intégré sur main](https://github.com/goldaj/prompt-engineering-lab/pull/1) avec l’évaluateur historique conservé. **[Passation Codex et plan opérationnel de reprise](HANDOFF-CENTRALIZATION.md)** : preuves, vagues proposées, résultats du pilote, critères de sortie et suivi. Choisir et épingler une révision validée d'Agent Toolkit ou du fournisseur canonique, recenser le contrat et tests historiques du consommateur, préparer un adaptateur local/profil explicite, comparer la parité et les effets, intégrer via develop puis main selon les protections et autorisations locales. Ne pas toucher une application livrée ni supprimer un doublon avant validation. Maintenir les références et la remontée des évolutions génériques dans Agent Toolkit, en suivant CONTRIBUTING-TOOLKIT.md.
+Lots P1–P3 de centralisation livrés ; le pilote exact-match est [intégré sur main](https://github.com/goldaj/prompt-engineering-lab/pull/1) avec l’évaluateur historique conservé. Fishinggame a ensuite [intégré le contrôle de manifeste WebP](https://github.com/goldaj/fishinggame/pull/35). **[Passation Codex et plan opérationnel de reprise](HANDOFF-CENTRALIZATION.md)** : preuves, vagues proposées, résultats du pilote, critères de sortie et suivi. Choisir et épingler une révision validée d'Agent Toolkit ou du fournisseur canonique, recenser le contrat et tests historiques du consommateur, préparer un adaptateur local/profil explicite, comparer la parité et les effets, intégrer via develop puis main selon les protections et autorisations locales. Ne pas toucher une application livrée ni supprimer un doublon avant validation. Maintenir les références et la remontée des évolutions génériques dans Agent Toolkit, en suivant CONTRIBUTING-TOOLKIT.md.
 
 ## Règle de livraison de chaque lot
 

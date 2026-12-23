@@ -21,6 +21,13 @@ Pour reprendre la migration P1–P3, lire d'abord la [passation Codex et le plan
 
 Le modèle [PROJECT_TOOLKIT.md](../templates/PROJECT_TOOLKIT.md) permet au projet de consigner son SHA épinglé, ses capacités, ses adaptations et ses tests. Ce fichier est un modèle, pas une modification automatique des projets. Passer par une PR de consommation après validation centrale ; ne suivre ni une branche mouvante ni une commande distante non vérifiée.
 
+## Premiers exemples intégrés
+
+- [Prompt Engineering Lab](https://github.com/goldaj/prompt-engineering-lab/blob/dc3d44b2792c2b5b5ea1590742328a0d4b8ed7c5/PROJECT_TOOLKIT.md) lit les fichiers de la révision épinglée directement dans le clone local. La comparaison porte sur les rapports JSON entiers.
+- [Fishinggame](https://github.com/goldaj/fishinggame/blob/d3509a5a7d1edc1c9d573ccb24cfad4c8d3e2d12/PROJECT_TOOLKIT.md) vérifie que le module local correspond à la révision épinglée avant de le charger. Le profil de contrôle WebP garde les règles du jeu dans le dépôt consommateur.
+
+Les deux projets gardent la commande historique et n’exigent aucun jeton de CI inter-dépôts. Relire les déclencheurs avant même d’ouvrir une PR. Dans Fishinggame, cette action construit un APK, ce qui a fait l’objet d’un accord limité à ce lot.
+
 ## Remonter les améliorations
 
 Pour tout changement de portée générique dans un projet, ouvrir une contribution centrale suivant [CONTRIBUTING-TOOLKIT.md](CONTRIBUTING-TOOLKIT.md) : source et SHA, licence, interfaces, tests de compatibilité, documentation, changelog, catalogue, preuve et stratégie d'adoption. Attendre la publication validée puis mettre à jour le SHA dans le consommateur avec son accord. Les changements métier propres au projet restent locaux.

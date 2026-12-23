@@ -2,7 +2,7 @@
 
 ## Adoption des consommateurs — 2026-12-23
 
-[Suivi des adoptions](docs/HANDOFF-CENTRALIZATION.md#suivi-et-critères-de-fin). Prompt Engineering Lab a intégré le pilote hors ligne de la v0.11.1, avec neuf comparaisons synthétiques identiques et conservation de l’évaluateur original.
+[Suivi des adoptions](docs/HANDOFF-CENTRALIZATION.md#suivi-et-critères-de-fin). Prompt Engineering Lab a intégré le pilote hors ligne de la v0.11.1, avec neuf comparaisons synthétiques identiques et conservation de l’évaluateur original. Fishinggame a intégré le contrôle WebP facultatif. Les deux commandes concordent sur 504 cartes. Les deux builds de candidat non signé ont réussi.
 
 ## 0.11.1 — 2026-12-23
 
