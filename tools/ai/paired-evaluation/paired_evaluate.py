@@ -20,7 +20,7 @@ def validate_manifest(cases, answers):
         raise ValueError("cases must be a nonempty case-ID mapping")
     if not isinstance(answers, dict):
         raise ValueError("answers must be a task-ID to exact answer mapping")
-    seen = set()
+    variants_by_task = defaultdict(set)
     for case_id, case in cases.items():
         _label(case_id, "case ID")
         if not isinstance(case, dict) or not {"task_id", "variant"} <= set(case):
@@ -29,11 +29,14 @@ def validate_manifest(cases, answers):
         variant = _label(case["variant"], "variant")
         if " vs " in variant:
             raise ValueError("variant labels must not contain ' vs '")
-        if (task, variant) in seen:
+        if variant in variants_by_task[task]:
             raise ValueError("duplicate task/variant")
-        seen.add((task, variant))
+        variants_by_task[task].add(variant)
         if task not in answers or not isinstance(answers[task], str):
             raise ValueError("missing or non-string reference answer")
+    expected = next(iter(variants_by_task.values()))
+    if any(variants != expected for variants in variants_by_task.values()):
+        raise ValueError("all tasks must declare the same variants")
     if any(not isinstance(key, str) or not isinstance(value, str)
            for key, value in answers.items()):
         raise ValueError("answers must map strings to strings")

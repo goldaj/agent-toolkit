@@ -345,7 +345,7 @@
       "id": "paired-exact-match-evaluation",
       "domain": "ai",
       "status": "available",
-      "description": "Exactitude de réponses enregistrées, complétude, discordance et comparaison appariée, Prompt Engineering Lab.",
+      "description": "Exactitude et discordance de réponses enregistrées sur une grille commune de variantes, avec mesure de complétude (Prompt Engineering Lab).",
       "documentation": "tools/ai/paired-evaluation/README.md",
       "skill": "skills/benchmarking/SKILL.md",
       "entrypoints": [

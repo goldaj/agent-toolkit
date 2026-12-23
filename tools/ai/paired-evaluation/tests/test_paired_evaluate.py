@@ -70,6 +70,22 @@ class PairedEvaluation(unittest.TestCase):
         with self.assertRaises(ValueError):
             evaluate(rows, {}, answers)
 
+    def test_manifest_requires_same_variants_even_without_rows(self):
+        _, cases, answers = fixture()
+        del cases["threeb"]
+        with self.assertRaisesRegex(ValueError, "same variants"):
+            evaluate([], cases, answers)
+
+    def test_optimized_parity_rejects_unpinned_source(self):
+        script = Path(__file__).with_name("compare_source.py")
+        with tempfile.TemporaryDirectory() as tmp:
+            source = Path(tmp) / "evaluate.py"
+            source.write_text("def evaluate(*args): return []", encoding="utf-8")
+            result = subprocess.run([sys.executable, "-O", str(script), str(source)],
+                                    capture_output=True, text=True)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("source blob", result.stderr)
+
     def test_cli_and_duplicate_json_key(self):
         rows, cases, answers = fixture()
         root = Path(__file__).resolve().parents[1]
