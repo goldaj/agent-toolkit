@@ -18,3 +18,9 @@ Rapport éditorial ciblé.
 
 ## Contrôle final
 Citer les preuves, signaler les vérifications non exécutées et les décisions autonomes. Respecter les règles locales et la confidentialité.
+
+## Outils locaux existants — fournisseur autonome
+
+Avant toute création d'outil de rédaction, lire la [fiche Novel Writing Toolkit](../../docs/providers/novel-writing-toolkit.md) et le [catalogue](../../TOOLING.md) ; sélectionner et noter la révision du fournisseur. Le code reste dans ce dépôt dédié. Utiliser le pipeline configurable pour assemblage et QA/EPUB ; narrative_impact pour comparer des révisions, narrative_intelligence pour les connaissances/causalités annotées, narrative_curator pour des décisions explicites. Le modèle local est facultatif, loopback approuvé uniquement ; n'envoyer aucun texte à une API distante sans autorisation spécifique. Une annotation suggérée ne devient jamais un fait sans validation de l'auteur. Les scripts historiques contiennent des conventions propres et ne sont pas des profils universels.
+
+Pour auditer un récit à choix, l'[audit de fins accessibles](../../tools/game-development/branching-story/README.md) existe déjà dans Agent Toolkit. Le [périmètre littéraire GitHub](../../docs/P1-C-LITERARY-AUDIT.md) recense les œuvres et les pistes d'évolution ; ne pas confondre état de l'outil et état du manuscrit.

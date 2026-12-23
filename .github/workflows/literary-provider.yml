@@ -1,0 +1,44 @@
+name: Literary provider reference
+on:
+  push:
+    branches: [main, develop]
+    paths:
+      - 'catalog/**'
+      - 'docs/providers/novel-writing-toolkit.md'
+      - 'skills/narrative-review/**'
+      - '.github/workflows/literary-provider.yml'
+  pull_request:
+    paths:
+      - 'catalog/**'
+      - 'docs/providers/novel-writing-toolkit.md'
+      - 'skills/narrative-review/**'
+      - '.github/workflows/literary-provider.yml'
+permissions:
+  contents: read
+jobs:
+  provider-contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate central catalog
+        run: python scripts/validate-tool-catalog.py
+      - name: Checkout pinned public supplier (synthetic fixtures only)
+        uses: actions/checkout@v4
+        with:
+          repository: goldaj/novel-writing-toolkit
+          ref: 44500d443f333291cd869608aa695f38dc56f86b
+          path: .source-novel-writing
+          persist-credentials: false
+          lfs: false
+          fetch-depth: 1
+      - name: Verify provider identity and run historical offline test suite
+        working-directory: .source-novel-writing
+        run: |
+          test "$(git rev-parse HEAD)" = "44500d443f333291cd869608aa695f38dc56f86b"
+          python -m unittest discover -s tests -p 'test_*.py' -v

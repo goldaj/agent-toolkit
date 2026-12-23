@@ -120,11 +120,54 @@
     {
       "id": "manuscript-tooling",
       "domain": "writing",
-      "status": "planned",
-      "description": "Comparer les variantes de scripts éditoriaux avant extraction d’un pipeline canonique.",
-      "documentation": "docs/MIGRATION-ROADMAP.md",
-      "planned_path": "tools/writing/manuscript",
-      "skill": "skills/narrative-review/SKILL.md"
+      "status": "external",
+      "description": "Workflow générique local de préparation, assemblage, qualité et export EPUB 3 ; fournisseur autonome Novel Writing Toolkit.",
+      "documentation": "docs/providers/novel-writing-toolkit.md",
+      "skill": "skills/narrative-review/SKILL.md",
+      "source": {
+        "repository": "goldaj/novel-writing-toolkit",
+        "branch": "main",
+        "sha": "44500d443f333291cd869608aa695f38dc56f86b"
+      }
+    },
+    {
+      "id": "narrative-impact-analysis",
+      "domain": "writing",
+      "status": "external",
+      "description": "Comparaison de révisions et impact narratif sur dossier causal explicite ; fournisseur autonome.",
+      "documentation": "docs/providers/novel-writing-toolkit.md",
+      "skill": "skills/narrative-review/SKILL.md",
+      "source": {
+        "repository": "goldaj/novel-writing-toolkit",
+        "branch": "main",
+        "sha": "44500d443f333291cd869608aa695f38dc56f86b"
+      }
+    },
+    {
+      "id": "narrative-memory-tooling",
+      "domain": "writing",
+      "status": "external",
+      "description": "Mémoire narrative sourcée, chronologie, connaissances, causalité, import et revue humaine ; fournisseur autonome.",
+      "documentation": "docs/providers/novel-writing-toolkit.md",
+      "skill": "skills/narrative-review/SKILL.md",
+      "source": {
+        "repository": "goldaj/novel-writing-toolkit",
+        "branch": "main",
+        "sha": "44500d443f333291cd869608aa695f38dc56f86b"
+      }
+    },
+    {
+      "id": "local-narrative-assistance",
+      "domain": "writing",
+      "status": "external",
+      "description": "Propositions d’annotations par Ollama local explicitement autorisé et curation humaine ; fournisseur autonome, modèle réel non certifié.",
+      "documentation": "docs/providers/novel-writing-toolkit.md",
+      "skill": "skills/narrative-review/SKILL.md",
+      "source": {
+        "repository": "goldaj/novel-writing-toolkit",
+        "branch": "main",
+        "sha": "44500d443f333291cd869608aa695f38dc56f86b"
+      }
     }
   ]
 }

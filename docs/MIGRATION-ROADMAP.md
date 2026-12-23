@@ -39,18 +39,13 @@ Sources : [moonrail-narrative-deckbuilder (main)](https://github.com/goldaj/moon
 
 ## P1-C — Production littéraire
 
-**Statut : cadré ; Novel Writing Toolkit est un fournisseur historique à inventorier, pas encore migré.**
+**Statut : cartographie et référencement réalisés ; fournisseur autonome Novel Writing Toolkit.** Décision du propriétaire : comme VTube Physics Lab, conserver son code, documentation détaillée, tests et exemples dans son propre dépôt. [Fiche fournisseur et accès local](providers/novel-writing-toolkit.md) · [Cartographie de toutes les œuvres identifiées et backlog](P1-C-LITERARY-AUDIT.md).
 
-Sources : [resurrectes (main)](https://github.com/goldaj/resurrectes/tree/2ddc81b71e8e8298dc4c478d4cbd31704350db07), [novel-writing-toolkit (main)](https://github.com/goldaj/novel-writing-toolkit/tree/44500d443f333291cd869608aa695f38dc56f86b), puis [le-garcon-et-la-libellule (main)](https://github.com/goldaj/le-garcon-et-la-libellule/tree/f3a0fde51bce3324b8264407800fadf50ae9d002) pour les seuls contrôles éditoriaux admissibles, sans données privées.
+Les quatre capacités génériques déjà existantes sont indexées comme externes : production/EPUB, impact de révisions, mémoire sourcée et annotation par modèle local avec validation humaine. Huit scripts homonymes ont été comparés par blobs ; les anciennes variantes restent dans leurs dépôts. Ne pas déplacer Novel Writing Toolkit dans tools/writing/.
 
-L'audit a relevé huit noms de scripts communs à Résurrectés et Novel Writing Toolkit : assemble_manuscript.py, extract_chatgpt_shares.py, extract_docx_corpus.py, final_manuscript_qa.py, manuscript_metrics.py, prepare_manuscript_sections.py, prose_style_metrics.py, reflow_narrative_paragraphs.py. Homonymie ne signifie pas identité du code ni équivalence des sorties.
+Prochaines adaptations dans le fournisseur canonique, sans création d'outil neuf : qualifier et généraliser les utilitaires historiques, puis évaluer les outils existants audio de Résurrectés et PDF du Garçon et la libellule. Les manuscrits, bibliothèques privées, énigmes, textes et règles spécifiques restent dans leurs projets. Aucune suppression, migration consommateur, invocation IA réelle ou publication d'œuvre implicite.
 
-1. Comparer les variantes, interfaces, dépendances et licences ; inventorier les fonctions génériques, les formats et les conventions spécifiques (chemins de l'auteur, données et sources confidentielles).
-2. Extraire une implémentation canonique de chaque capacité utile sous `tools/writing/manuscript/` : assemblage, qualité, métriques, mémoire/chronologie, import/export selon validation. Ne jamais transférer de manuscrit ou données privées ; tests avec textes synthétiques.
-3. Préserver les comportements et vérifier les divergences par tests d'or. Documenter les incompatibilités et enrichir `narrative-review` ou le skill pertinent.
-4. Référencer les anciennes implémentations et les adaptateurs ; ne supprimer aucune copie source avant recette et autorisation. Planifier l'adoption progressive des projets.
-
-**Critères de sortie :** aucune fuite de données, parité fonctionnelle démontrée sur textes neutres, pipeline reproductible, sorties et erreurs documentées, usages spécifiques conservés.
+**Critères de sortie :** références vérifiées, workflow courant testé sur fixtures neutres, aucun doublon ni fuite de données, limites et opérations restantes documentées. Validation des outils candidats et adoption par consommateur séparées.
 
 ## P2 — après recette des P1
 

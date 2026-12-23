@@ -27,6 +27,10 @@ Les domaines sont des cibles de rangement, non des répertoires déjà peuplés.
 - [game-development/source-qa](game-development/source-qa/README.md) : contrôle syntaxique issu de Game Prototypes.
 - [game-development/branching-story](game-development/branching-story/README.md) : audit des fins accessibles issu de Programming Experiments.
 
+## Fournisseurs autonomes
+
+[VTube Physics Lab](../TOOLING.md) et [Novel Writing Toolkit](../docs/providers/novel-writing-toolkit.md) sont maintenus dans leurs dépôts dédiés. Ne pas dupliquer les outils littéraires sous writing/ ; consulter le fournisseur canonique et fixer sa révision. Les candidats PDF/audio non encore migrés ne constituent pas des outils disponibles dans Agent Toolkit.
+
 ## Contrat minimal
 
 - But, utilisateurs, entrées, sorties, erreurs, versions supportées, dépendances et coût externe éventuel explicites.

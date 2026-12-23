@@ -1,5 +1,5 @@
 # Agent Toolkit
-Référentiel privé Goldaj, v0.6.1. Point d’entrée commun de l’écosystème Goldaj : 34 skills, outils exécutables, prompts et standards pour ChatGPT, Codex et autres agents.
+Référentiel privé Goldaj, v0.7.0. Point d’entrée commun de l’écosystème Goldaj : 34 skills, outils exécutables, prompts et standards pour ChatGPT, Codex et autres agents.
 
 Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.md). Les règles locales restent applicables.
 
@@ -11,7 +11,7 @@ Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.m
 - [Contribution et maintenance](docs/CONTRIBUTING-TOOLKIT.md) : remontée des améliorations, compatibilité, branches, publication.
 - [Outils classés](tools/README.md) et [prompts réutilisables](prompts/README.md) : conventions des nouvelles capacités.
 
-`main` est la référence validée ; `develop` reçoit les travaux intégrés avant validation et publication. VTube Physics Lab reste un laboratoire autonome référencé, non absorbé. Aucune réécriture automatique des projets consommateurs.
+`main` est la référence validée ; `develop` reçoit les travaux intégrés avant validation et publication. VTube Physics Lab et Novel Writing Toolkit restent des fournisseurs autonomes référencés, non absorbés. Aucune réécriture automatique des projets consommateurs.
 
 ## Catalogue
 - [context-bootstrap](skills/context-bootstrap/SKILL.md) — Charger le contexte pertinent
@@ -58,6 +58,10 @@ Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.m
 - [game-balancing](skills/game-balancing/SKILL.md) — [Trois outils locaux](tools/game-development/balancing/README.md) issus de Moonrail, Chess, Bestiaire et Idle Clicker. [Cartographie et backlog P1-B](docs/P1-B-GAME-BALANCING-AUDIT.md).
 
 - [Inventaire détaillé jeux, prototypes et idées](docs/P1-B-GAME-COVERAGE.md) — contrôle syntaxique Python et audit des fins accessibles en complément.
+
+## Production littéraire
+
+- [Novel Writing Toolkit — fournisseur externe](docs/providers/novel-writing-toolkit.md) : assemblage, QA, EPUB 3, impact, mémoire narrative et assistance locale à validation humaine. [Cartographie des écrits et outils](docs/P1-C-LITERARY-AUDIT.md) · [Skill narrative-review](skills/narrative-review/SKILL.md).
 
 ## Références
 - [Passation](templates/HANDOFF.md)

@@ -19,7 +19,7 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 | vtube-physics-lab | A | Fournisseur autonome : atelier Live2D, simulation, QA ; P1-A, conserver son dépôt |
 | jade-vtuber | A | Modèles, animations, expressions, packaging ; P1-A, préserver la production |
 | arpet | A | Rejeu, simulation spatiale, mesure, tests ; P2 AR/mobile |
-| novel-writing-toolkit | A | Production, contrôle éditorial, mémoire, EPUB ; P1-C |
+| novel-writing-toolkit | A | [Fournisseur littéraire autonome](providers/novel-writing-toolkit.md) : workflow, contrôle éditorial, mémoire, EPUB ; P1-C |
 | resurrectes | A | Assemblage, métriques, qualité, audiobook ; P1-C |
 | market-data-library | A | Collecte, conversion, normalisation et validation de données ; préserver provenance |
 | trame-chartist-research | A | Recherche expérimentale, simulations, traçabilité, tests ; GOLD-R&D |
@@ -64,7 +64,7 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 
 - Graphisme et animation : VTube Physics Lab (fournisseur externe), Jade, AR Pet.
 - Jeux : [inventaire par sous-projet, jeux regroupés et idées](P1-B-GAME-COVERAGE.md) ; Moonrail, Bestiaire, Chess, Game Prototypes, Programming Experiments et futurs consommateurs.
-- Littérature : Résurrectés, Novel Writing Toolkit, Le garçon et la libellule (outils neutres).
+- Littérature : [cartographie par œuvre et fournisseur](P1-C-LITERARY-AUDIT.md) : Résurrectés, Novel Writing Toolkit (autonome), Le garçon et la libellule, Le Président utile, Le Dernier Train et idées documentaires.
 - Recherche : GOLD-R&D, TRAME, RETRO-LAB, Prompt Engineering Lab, P vs NP (validation non opérationnelle).
 - IA : Mini LLM, Inference Optimisation Lab, Jade.
 - Données et mesures : Market Data Library, BTC Historical Data et consommateurs de recherche.

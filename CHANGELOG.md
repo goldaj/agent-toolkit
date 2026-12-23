@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.0 — 2026-12-23
+
+P1-C : décision du propriétaire, Novel Writing Toolkit reste autonome à l'instar de VTube Physics Lab ; quatre capacités génériques indexées en externe, une fiche de prise en main, cartographie des œuvres et backlog de généralisation des outils existants (historiques, audio et PDF). Aucune duplication de code ou transfert de textes, aucun changement des consommateurs. Skill narrative-review enrichi, gouvernance des fournisseurs canoniques précisée.
+
 ## 0.6.1 — 2026-12-23
 
 P1-B complément : inventaire détaillé des jeux regroupés, des dépôts autonomes et des idées ; extraction du contrôle syntaxique et du moteur/audit de récits à embranchements existants. Aucun nouveau jeu ni nouveau moteur ; sources intactes.
