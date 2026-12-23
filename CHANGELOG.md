@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.1 — 2026-12-23
+
+- L’évaluateur apparié rejette une grille de variantes incohérente. Les exécutions partielles sur grille complète restent valides et les formules ne changent pas. Le contrôle de provenance et les six comparaisons fonctionnent aussi en Python optimisé. [Preuves P2-C](docs/P2-C-AI-EVALUATION-AUDIT.md#contrôle-avant-adoption--0111).
+- Le test de contrat de pages utilise une jonction si Windows refuse le lien symbolique de fichier. Aucun changement de l’outil web.
+- Références P1 et [index des échanges](docs/CHATGPT_PROJECT_HISTORY.md) actualisés. Aucune capacité ajoutée.
+
 ## Documentation de passation — 2026-12-23
 
 Passation Codex post-P3 : synthèse des lots et preuves des neuf pipelines sur main, suivi d'adoption par vagues couvrant les 44 dépôts, pilote hors ligne recommandé, procédure de parité, rollback, protection des productions, remontée des évolutions et liens depuis AGENTS.md, README, feuille de route et guide d'intégration. Aucun nouvel outil, aucune modification des consommateurs, aucune hausse de version des capacités.

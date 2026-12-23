@@ -1,0 +1,13 @@
+# Index des échanges sur Agent Toolkit
+
+## Couverture
+
+L'index débute avec la reprise du 23 décembre 2026. La [passation P1–P3](HANDOFF-CENTRALIZATION.md), le [changelog](../CHANGELOG.md) et les commits antérieurs décrivent des décisions et des réalisations. Ils ne constituent pas une transcription. Aucun journal antérieur retrouvé dans les branches consultées, aucun export de conversation antérieure disponible ici. Les résumés distinguent les rôles et gardent les décisions successives. Dates de séance uniquement lorsque l'heure des messages manque. Secrets, identifiants privés, sorties brutes et données des projets exclus.
+
+Les consignes en vigueur se trouvent dans [AGENTS.md](../AGENTS.md). Le [suivi des adoptions](HANDOFF-CENTRALIZATION.md#suivi-et-critères-de-fin) relève de la passation opérationnelle.
+
+## 23 décembre 2026 — reprise de l'adoption
+
+- **Utilisateur** (résumé) — Lire AGENTS et la passation centrale. Faire d'abord une passe de qualité et corriger les écarts du toolkit, puis commencer l'intégration progressive selon les consignes documentées.
+- **Assistant** (résumé) — Vérification des branches, du catalogue, des fournisseurs et du contrat de l'évaluateur. Pilote retenu selon la passation, Prompt Engineering Lab sur données synthétiques avec conservation du témoin historique.
+- **Assistant** (résumé) — Deux défauts reproduits puis corrigés sur le contrat apparié et la parité sous Python optimisé. Vérification du test web rendue portable sous Windows. [Preuves](P2-C-AI-EVALUATION-AUDIT.md#contrôle-avant-adoption--0111).

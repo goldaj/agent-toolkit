@@ -40,6 +40,10 @@ Les tests ci-dessus ne s'additionnent pas comme un unique indicateur de couvertu
 | Game balancing extraction | [51348236658](https://github.com/goldaj/agent-toolkit/actions/runs/51348236658) | success |
 | AI evaluation extraction | [51348236518](https://github.com/goldaj/agent-toolkit/actions/runs/51348236518) | success |
 
+## Vérification préalable du 23 décembre 2026
+
+À la reprise, `main` et `develop` pointaient sur `38991ef630b15768c265343d2314bb670b9120f9`, avec sept fichiers documentaires modifiés depuis la baseline. Les deux fournisseurs restent accessibles aux SHA ci-dessus, identiques à leurs branches main et develop. Les 43 entrées et les 34 skills sont présents. La [correction 0.11.1](P2-C-AI-EVALUATION-AUDIT.md#contrôle-avant-adoption--0111) préserve les calculs historiques sur les six cas synthétiques. Le consommateur doit épingler une révision validée contenant le correctif.
+
 ## Étape suivante — feuille de route d'adoption
 
 Ordre **proposé** par l'agent de passation, à adapter aux priorités et autorisations de Jason. Les associations sont des pistes à vérifier au SHA actuel de chaque projet ; elles ne certifient pas une dépendance déjà migrée. Aucun déploiement ou changement de comportement métier implicite.

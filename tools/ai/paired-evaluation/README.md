@@ -4,7 +4,7 @@ Adaptation de l'évaluateur historique de Prompt Engineering Lab, sans corpus ni
 
 ## Contrat et utilisation
 
-Le fichier `cases.json` est une liste de cas : `id`, `task_id`, `variant` sont des chaînes non vides et chaque couple tâche/variante est unique. Une référence exacte (chaîne) par tâche dans `answers.json`. Les variantes forment un ensemble commun ; éviter le séparateur réservé " vs " dans leurs noms.
+Le fichier `cases.json` est une liste de cas : `id`, `task_id`, `variant` sont des chaînes non vides et chaque couple tâche/variante est unique. Une référence exacte (chaîne) par tâche dans `answers.json`. Chaque tâche doit déclarer exactement le même ensemble de variantes. Le séparateur " vs " est réservé et interdit dans leurs noms. Un manifeste incomplet rendrait certaines tâches impossibles à terminer et est rejeté. Les sorties partielles restent admises.
 
 Exemple neutre :
 
@@ -44,4 +44,4 @@ Aucune tâche complète : proportions à `null`, pas zéro. Un fichier de runs v
 
 [Prompt Engineering Lab, tools/evaluate.py](https://github.com/goldaj/prompt-engineering-lab/blob/b200b1a994ec183aea024cd6df666e7045a67377/tools/evaluate.py), blob `14fa007816d084b975ef290345a95978c3b7531a`. Noyau de calcul conservé ; choix explicite des fichiers au lieu d'un protocole PE02/PE03 codé en dur, et validation d'entrées renforcée. Les corpus, protocoles et expérimentations PE02/PE03 restent dans leur dépôt, sans copie. Pas de licence racine détectée ; réemploi interne autorisé par le propriétaire dans son référentiel privé, pas d'autorisation de redistribution déduite.
 
-Les tests vérifient les formules existantes, cas incomplets et erreurs, et le script `tests/compare_source.py` compare les sorties à la fonction d'origine sur 6 fixtures synthétiques après contrôle du blob. Pour cette parité, fournir en argument un exemplaire local exact de ce seul fichier source épinglé (obtenu via accès autorisé). Ni données métier ni code d'invocation de modèles nécessaires.
+Les tests vérifient les formules existantes, cas incomplets et erreurs, et le script `tests/compare_source.py` compare les sorties à la fonction d'origine sur 6 fixtures synthétiques après contrôle du blob. Pour cette parité, fournir en argument un exemplaire local exact de ce seul fichier source épinglé (obtenu via accès autorisé). Utiliser les octets Git originaux sans conversion LF/CRLF. Depuis la racine du toolkit, lancer `python -B tools/ai/paired-evaluation/tests/compare_source.py CHEMIN_EVALUATE_PY`. La vérification du blob et les six comparaisons restent actives sous `python -O`. Aucun besoin de données métier ou d'invocation de modèles.

@@ -45,6 +45,12 @@ Neuf capacités, sept familles de dossiers. Six scripts autonomes bibliothèque 
 
 Python 3.12.16, NumPy 2.3.5 : 51 tests unitaires réussis (corpus 8, forecast 11, human-review 9, inference-evidence 7, paired-evaluation 8, retrieval 4, turn 4). Parité sur douze blobs sources vérifiés, exclusivement fonctions revues et fixtures fictives : 3 intervalles, 3 couples CRPS/ensemble, 1 cas MC, 5 Brier/AUC ; 7 tours sur 3 fenêtres et 4 classements ; 6 cas prompt appariés et 4 latences + 5 préfixes ; 19 cas notation et 20 corpus. Modifications explicites sur les entrées invalides, champ CRPS générique et AUC indéfinie null ; pas de prétention à une recette des applications. La CI ajoute un workflow de vérification des blobs et suites de non-régression, sans copier les sources dans les commits, ni exécuter d'expérimentation.
 
+## Contrôle avant adoption — 0.11.1
+
+Le 23 décembre 2026, sur la base `38991ef630b15768c265343d2314bb670b9120f9`, deux tests ajoutés reproduisent deux erreurs. Une variante absente du manifeste rendait une tâche toujours incomplète. Sous `python -O`, la comparaison pouvait annoncer une réussite même pour un autre fichier source. Le correctif distingue grille invalide et sorties manquantes. Les contrôles du blob, de la fonction et des résultats restent actifs avec optimisation.
+
+Windows, Python 3.11.1, NumPy 2.3.5. Après correction, 53 tests IA réussis, dont 10 pour l’évaluateur. Pour chaque dossier `tools/ai/*/tests`, exécuter `python -B -m unittest discover -s DOSSIER -p 'test_*.py'`. Sur le blob Git `14fa007816d084b975ef290345a95978c3b7531a`, les six rapports synthétiques restent identiques au témoin avec `python -B tools/ai/paired-evaluation/tests/compare_source.py CHEMIN_EVALUATE_PY` et avec `-BO`. [Provenance et contrat](../tools/ai/paired-evaluation/README.md). Ni corpus privé ni exécution de modèle. Retour possible à la base précédente pour les entrées valides.
+
 ## Backlog — uniquement propositions
 
 - Cartographier un format d'évidence neutre (manifestes, versions, graines, hashes, latences et métriques) entre Jade, Mini LLM, Inference Lab et Prompt Lab. D'abord vérifier les formats existants et conserver les gates scientifiques locaux.
