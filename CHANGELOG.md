@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.0 — 2026-12-23
+
+P2-B : six capacités existantes généralisées dans data-measurement/ar et scientific-research/reproducibility, depuis Jade AR Lite, AR Pet, Japan Architecture AR et RETRO-LAB. 20 tests locaux et comparaison ciblée des sorties sur sept sources épinglées ; cartographie élargie à TRAME et simulations adjacentes. Aucun nouveau moteur, trace réelle, SDK ou expérience ; aucun consommateur modifié.
+
 ## 0.8.0 — 2026-12-23
 
 P2-A : inventaire détaillé Android/mobile et quatre contrôles existants généralisés dans tools/mobile-qa/android. Vérification statique APK, fragments Gradle/manifeste, modules WebView et AST PWA. Fixtures ZIP/Node, SDK simulé et comparaison metadata source AR Pet. Aucune compilation ou recette réelle, aucun changement des consommateurs et aucun mécanisme de modification d'APK ou publication.

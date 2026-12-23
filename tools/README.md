@@ -29,6 +29,9 @@ Les domaines sont des cibles de rangement, non des répertoires déjà peuplés.
 
 - [mobile-qa/android](mobile-qa/android/README.md) : quatre contrôles existants en lecture seule, extraits de quatre projets ; tests natifs et adoption à valider séparément.
 
+- [data-measurement/ar](data-measurement/ar/README.md) : fixtures de caméra Jade, suivi et mesures vidéo Japan Architecture AR, retard et optique AR Pet, sans SDK.
+- [scientific-research/reproducibility](scientific-research/reproducibility/README.md) : comparaison CSV sémantique depuis RETRO-LAB, sans relancer d'expérience.
+
 ## Fournisseurs autonomes
 
 [VTube Physics Lab](../TOOLING.md) et [Novel Writing Toolkit](../docs/providers/novel-writing-toolkit.md) sont maintenus dans leurs dépôts dédiés. Ne pas dupliquer les outils littéraires sous writing/ ; consulter le fournisseur canonique et fixer sa révision. Les outils audio et PDF généralisés sont disponibles chez Novel Writing Toolkit ; pas de copie locale dans Agent Toolkit.

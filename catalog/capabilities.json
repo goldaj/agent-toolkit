@@ -251,6 +251,73 @@
       "entrypoints": [
         "tools/mobile-qa/android/embedded_js_check.py"
       ]
+    },
+    {
+      "id": "ar-synthetic-camera",
+      "domain": "data-measurement",
+      "status": "available",
+      "description": "Fixtures caméra et pièce synthétiques de Jade AR Lite, positions de vérité terrain indépendantes.",
+      "documentation": "tools/data-measurement/ar/README.md",
+      "skill": "skills/regression-testing/SKILL.md",
+      "entrypoints": [
+        "tools/data-measurement/ar/synthetic-floor-camera.cjs",
+        "tools/data-measurement/ar/synthetic-room.cjs"
+      ]
+    },
+    {
+      "id": "ar-local-patch-tracking",
+      "domain": "data-measurement",
+      "status": "available",
+      "description": "Suivi 2D local par bloc historique de Japan Architecture AR, sans application ou acquisition.",
+      "documentation": "tools/data-measurement/ar/README.md",
+      "skill": "skills/regression-testing/SKILL.md",
+      "entrypoints": [
+        "tools/data-measurement/ar/patch-tracking.cjs"
+      ]
+    },
+    {
+      "id": "presentation-telemetry",
+      "domain": "data-measurement",
+      "status": "available",
+      "description": "Mesures de présentation vidéo et délais de dessin, télémétrie locale historique Japan Architecture AR.",
+      "documentation": "tools/data-measurement/ar/README.md",
+      "skill": "skills/benchmarking/SKILL.md",
+      "entrypoints": [
+        "tools/data-measurement/ar/presentation-telemetry.mjs"
+      ]
+    },
+    {
+      "id": "ar-pose-delay",
+      "domain": "data-measurement",
+      "status": "available",
+      "description": "Mouvement estimé sous un retard hypothétique, issu d'AR Pet.",
+      "documentation": "tools/data-measurement/ar/README.md",
+      "skill": "skills/benchmarking/SKILL.md",
+      "entrypoints": [
+        "tools/data-measurement/ar/pose_delay.py"
+      ]
+    },
+    {
+      "id": "ar-optical-metrics",
+      "domain": "data-measurement",
+      "status": "available",
+      "description": "Recouvrement et flou par rotation seule, noyaux existants AR Pet.",
+      "documentation": "tools/data-measurement/ar/README.md",
+      "skill": "skills/benchmarking/SKILL.md",
+      "entrypoints": [
+        "tools/data-measurement/ar/optical_metrics.py"
+      ]
+    },
+    {
+      "id": "scientific-csv-comparison",
+      "domain": "scientific-research",
+      "status": "available",
+      "description": "Comparaison sémantique de résultats CSV existants, issue de RETRO-LAB, sans relancer de modèle.",
+      "documentation": "tools/scientific-research/reproducibility/README.md",
+      "skill": "skills/scientific-validation/SKILL.md",
+      "entrypoints": [
+        "tools/scientific-research/reproducibility/compare_csv.py"
+      ]
     }
   ]
 }

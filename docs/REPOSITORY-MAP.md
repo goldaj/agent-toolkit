@@ -17,8 +17,8 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 |---|---|---|
 | agent-toolkit | A | Point d'entrée canonique : 33 skills, 5 bundles exécutables, GOLD-R&D |
 | vtube-physics-lab | A | Fournisseur autonome : atelier Live2D, simulation, QA ; P1-A, conserver son dépôt |
-| jade-vtuber | A | Modèles, animations, expressions, packaging ; P1-A, préserver la production |
-| arpet | A | Rejeu, simulation spatiale, mesure, tests ; P2 AR/mobile |
+| jade-vtuber | A | Modèles, animations, expressions, packaging ; P1-A, mode AR Lite et fixtures P2-B, préserver la production |
+| arpet | A | Rejeu, simulation spatiale, mesure, tests ; P2 AR/mobile, mesures retard/optique extraites |
 | novel-writing-toolkit | A | [Fournisseur littéraire autonome](providers/novel-writing-toolkit.md) : workflow, contrôle éditorial, mémoire, EPUB ; P1-C |
 | resurrectes | A | Assemblage, métriques, qualité, audiobook ; P1-C |
 | market-data-library | A | Collecte, conversion, normalisation et validation de données ; préserver provenance |
@@ -31,10 +31,10 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 | game-prototypes | B | Validation et équilibrage ; P1-B |
 | object-inspector | B | Génération et export de rendus ; P3 web / graphisme |
 | luciole-de-poche | B | QA mobile et compilation ; P2 mobile |
-| japan-architecture-ar | B | Mesures vidéo, diagnostics, navigateur ; P2 AR |
+| japan-architecture-ar | B | Mesures vidéo, diagnostics, navigateur ; P2 AR, suivi 2D et télémétrie extraits |
 | inference-optimisation-lab | B | Observation et validation expérimentale ; P2 IA, moteur actif non démontré |
 | prompt-engineering-lab | B | Évaluateur hors ligne ; P2 IA |
-| recherche-anciens-brevets | B | Contrôles de résultats ; GOLD-R&D |
+| recherche-anciens-brevets | B | Contrôles de résultats, comparateur CSV P2-B ; GOLD-R&D |
 | p-vs-np | B | Contrôles mathématiques hors ligne ; GOLD-R&D, pas de nouvelle expérience |
 | btc-historical-data | B | Fabrication et vérification de jeux de données ; rapprochement Market Data Library |
 | entrainement-ia-prediction-bourse-experiments | B | Recherche expérimentale historique ; valider avant réutilisation |
@@ -67,6 +67,7 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 - Littérature : [cartographie par œuvre et fournisseur](P1-C-LITERARY-AUDIT.md) : Résurrectés, Novel Writing Toolkit (autonome), Le garçon et la libellule, Le Président utile, Le Dernier Train et idées documentaires.
 - Recherche : GOLD-R&D, TRAME, RETRO-LAB, Prompt Engineering Lab, P vs NP (validation non opérationnelle).
 - Mobile : [inventaire natif Android, PWA et sous-projets](P2-A-MOBILE-QA-AUDIT.md) ; Luciole, AR Pet, Jade, Fishinggame, Tuto Android, dashboard Hyperliquid et Mini LLM Local.
+- AR/simulation : [cartographie P2-B](P2-B-AR-SIMULATION-AUDIT.md), Jade AR Lite, AR Pet, Japan Architecture AR, RETRO-LAB, VTube Physics Lab et projets de recherche adjacents.
 - IA : Mini LLM, Inference Optimisation Lab, Jade.
 - Données et mesures : Market Data Library, BTC Historical Data et consommateurs de recherche.
 

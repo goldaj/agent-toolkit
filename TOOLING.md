@@ -30,6 +30,8 @@ Jeux — complément de couverture : [contrôle source Python](tools/game-develo
 
 Mobile : [quatre contrôles statiques locaux](tools/mobile-qa/android/README.md) issus de Luciole de poche, AR Pet, Jade et Mini LLM Local : QA APK, Gradle/manifeste, WebView et scripts PWA. [Cartographie P2-A](docs/P2-A-MOBILE-QA-AUDIT.md). Pas de contrôle SDK réel, d'installation ou de publication implicite.
 
+AR et simulation : [mesures et fixtures](tools/data-measurement/ar/README.md) — Jade, AR Pet et Japan Architecture AR : caméra synthétique, suivi de bloc, télémétrie et mesures optiques/retard. [Comparaison CSV](tools/scientific-research/reproducibility/README.md) depuis RETRO-LAB, sans nouvelle simulation. [Inventaire P2-B](docs/P2-B-AR-SIMULATION-AUDIT.md). Les moteurs et traces métier restent locaux.
+
 ## Fournisseurs autonomes
 
 [VTube Physics Lab](https://github.com/goldaj/vtube-physics-lab/tree/3b809a09092aa3f20094a37583977233569b8b96) — atelier spécialisé Live2D, patrons, rigging, simulations et recherche. Le Lab reste dans son propre dépôt ; on référence ses outils et on extrait seulement des composants réellement génériques, autorisés et indépendants, lorsque leur qualité peut être préservée. La documentation de parité des cinq bundles déjà extraits reste la référence. Aucun modèle, asset privé, configuration ou SDK n'est importé par ce catalogue.

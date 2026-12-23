@@ -1,5 +1,5 @@
 # Agent Toolkit
-Référentiel privé Goldaj, v0.8.0. Point d’entrée commun de l’écosystème Goldaj : 34 skills, outils exécutables, prompts et standards pour ChatGPT, Codex et autres agents.
+Référentiel privé Goldaj, v0.9.0. Point d’entrée commun de l’écosystème Goldaj : 34 skills, outils exécutables, prompts et standards pour ChatGPT, Codex et autres agents.
 
 Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.md). Les règles locales restent applicables.
 
@@ -66,6 +66,11 @@ Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.m
 ## QA Android et mobile
 
 - [Contrôles locaux P2-A](tools/mobile-qa/android/README.md) : APK, configuration Gradle/manifeste, modules WebView et JS embarqué. [Cartographie des projets mobiles](docs/P2-A-MOBILE-QA-AUDIT.md).
+
+## AR, simulation et mesure
+
+- [Contrôles et fixtures P2-B](tools/data-measurement/ar/README.md) : caméra/room Jade, mesures AR Pet, suivi 2D et télémétrie Japan Architecture AR.
+- [Comparateur CSV de résultats scientifiques](tools/scientific-research/reproducibility/README.md) issu de RETRO-LAB. [Cartographie et limites P2-B](docs/P2-B-AR-SIMULATION-AUDIT.md).
 
 ## Références
 - [Passation](templates/HANDOFF.md)
