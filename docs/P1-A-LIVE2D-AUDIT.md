@@ -38,3 +38,7 @@ Ces propositions ne sont **pas livrées** et ne sont pas des obligations de migr
 ## Validation du lot
 
 Les suites utilisent exclusivement de petits fichiers et clés synthétiques ; le workflow dédié vérifie le catalogue, les tests locaux et compare les deux modules sources épinglés sur des cas choisis. Les cinq bundles préexistants restent vérifiés par la CI Portable skills. La parité de données synthétiques n'établit pas la compatibilité de tous les modèles ni la recette native ; une adoption par un projet consommateur fera l'objet d'une PR séparée.
+
+### Preuves du 23 décembre 2026
+
+Révision testée : [9b616dd](https://github.com/goldaj/agent-toolkit/commit/9b616ddbf47f6e0afd11c1f5b90891be29dc9c9c). Sur develop, le [workflow Live2D extraction](https://github.com/goldaj/agent-toolkit/actions/runs/51330194087) a réussi les 15 tests synthétiques, vérifié l'empreinte Git des deux scripts sources et obtenu 16 exports motion3 identiques ainsi que 9 verdicts de package concordants. Le [workflow Portable skills](https://github.com/goldaj/agent-toolkit/actions/runs/51330193855) a validé 34 skills, 5 interfaces portables préexistantes, 9 entrées de catalogue et 50 tests historiques de ces bundles. Les comparaisons portent sur des fixtures synthétiques, non sur des modèles réels. Pas de recette Cubism/VTS native ni de modification des dépôts sources.
