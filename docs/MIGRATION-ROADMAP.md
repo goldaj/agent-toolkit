@@ -57,7 +57,11 @@ P1-C.2 a généralisé les sept scripts historiques, la chaîne audio de Résurr
 
 ## P3 — après consolidation
 
-Contrôles qualité web réutilisables : contenu, SEO, smoke tests, validation de contrats, maintenance ; site Laurent, Quai 13 et autres applications web. Préserver les contraintes spécifiques.
+**Sept capacités existantes généralisées** : Site Laurent (SEO/contenu), Moonrail (géométrie locale), Fishinggame (manifeste WebP), Jade (inventaire et manifeste PWA), Twitch Streamer Dashboard (contrat de pages). [Cartographie, code, tests et limites P3](P3-WEB-QA-AUDIT.md). Le site privé a été testé en parité localement ; CI synthétique et parité des sources publiques. Quai 13, Glitch Runner et autres jeux/web ont été audités, tests métier conservés. Aucun navigateur ou déploiement nouveau ; recette réelle et adoption distinctes.
+
+## Intégration progressive aux repositories consommateurs — phase suivante
+
+Lots P1–P3 de centralisation livrés ; l'étape d'adoption reste séparée et non commencée. Choisir et épingler une révision validée d'Agent Toolkit ou du fournisseur canonique, recenser le contrat et tests historiques du consommateur, préparer un adaptateur local/profil explicite, comparer la parité et les effets, intégrer via develop puis main selon les protections et autorisations locales. Ne pas toucher une application livrée ni supprimer un doublon avant validation. Maintenir les références et la remontée des évolutions génériques dans Agent Toolkit, en suivant CONTRIBUTING-TOOLKIT.md.
 
 ## Règle de livraison de chaque lot
 

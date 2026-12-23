@@ -34,6 +34,8 @@ AR et simulation : [mesures et fixtures](tools/data-measurement/ar/README.md) �
 
 IA / évaluation : [neuf capacités d'évaluation hors ligne](tools/ai/README.md) — Jade (latence/usage, retrieval), Prompt Engineering Lab (exact-match), Inference Optimisation Lab (latence/préfixes), tutoriel Mini LLM (notation et corpus), AR Pet et TRAME (scores probabilistes). [Cartographie P2-C](docs/P2-C-AI-EVALUATION-AUDIT.md). Le bundle ai-production-benchmark existant est conservé sans duplication.
 
+Web : [sept contrôles existants de QA locale](tools/web-qa/README.md) — Site Laurent (SEO, contenu), Moonrail (géométrie), Fishinggame (manifestes WebP), Jade (inventaire assets, contrat PWA/PNG) et Twitch Streamer Dashboard (contrat statique multi-fichiers). [Cartographie P3](docs/P3-WEB-QA-AUDIT.md). Pas de crawler, navigateur, campagne ni déploiement ; réutiliser aussi le contrôle WebView P2-A.
+
 ## Fournisseurs autonomes
 
 [VTube Physics Lab](https://github.com/goldaj/vtube-physics-lab/tree/3b809a09092aa3f20094a37583977233569b8b96) — atelier spécialisé Live2D, patrons, rigging, simulations et recherche. Le Lab reste dans son propre dépôt ; on référence ses outils et on extrait seulement des composants réellement génériques, autorisés et indépendants, lorsque leur qualité peut être préservée. La documentation de parité des cinq bundles déjà extraits reste la référence. Aucun modèle, asset privé, configuration ou SDK n'est importé par ce catalogue.

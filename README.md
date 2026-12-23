@@ -1,5 +1,5 @@
 # Agent Toolkit
-Référentiel privé Goldaj, v0.10.0. Point d’entrée commun de l’écosystème Goldaj : 34 skills, outils exécutables, prompts et standards pour ChatGPT, Codex et autres agents.
+Référentiel privé Goldaj, v0.11.0. Point d’entrée commun de l’écosystème Goldaj : 34 skills, outils exécutables, prompts et standards pour ChatGPT, Codex et autres agents.
 
 Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.md). Les règles locales restent applicables.
 
@@ -75,6 +75,10 @@ Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.m
 ## Évaluation IA et benchmarks
 
 - [Outils d'évaluation IA locaux](tools/ai/README.md) : métriques de Jade et des laboratoires, notation et corpus Mini LLM, scores probabilistes TRAME et AR Pet. [Cartographie et limites P2-C](docs/P2-C-AI-EVALUATION-AUDIT.md). Aucun modèle exécuté.
+
+## Qualité des interfaces web
+
+- [Contrôles web locaux P3](tools/web-qa/README.md) : SEO/contenu, placement, assets, manifeste PWA et contrat statique multi-fichiers. [Cartographie et limites P3](docs/P3-WEB-QA-AUDIT.md). Recettes navigateur et consommateurs distincts.
 
 ## Références
 - [Passation](templates/HANDOFF.md)

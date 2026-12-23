@@ -34,6 +34,8 @@ Les domaines sont des cibles de rangement, non des répertoires déjà peuplés.
 
 - [ai](ai/README.md) : neuf capacités d'évaluation offline existantes (latence/tokens, retrieval, exact-match, traces d'inférence, notation humaine, corpus, Brier/AUC, CRPS et bootstrap), aucun modèle ou service appelé.
 
+- [web-qa](web-qa/README.md) : sept contrôles existants locaux de site/build, structure et placement d'interfaces, cohérence d'assets et PWA, aucune navigation ni publication.
+
 ## Fournisseurs autonomes
 
 [VTube Physics Lab](../TOOLING.md) et [Novel Writing Toolkit](../docs/providers/novel-writing-toolkit.md) sont maintenus dans leurs dépôts dédiés. Ne pas dupliquer les outils littéraires sous writing/ ; consulter le fournisseur canonique et fixer sa révision. Les outils audio et PDF généralisés sont disponibles chez Novel Writing Toolkit ; pas de copie locale dans Agent Toolkit.

@@ -417,6 +417,83 @@
       "entrypoints": [
         "tools/ai/forecast-evaluation/paired_block.py"
       ]
+    },
+    {
+      "id": "static-built-seo",
+      "domain": "web-qa",
+      "status": "available",
+      "description": "Contrôle SEO textuel de build local : robots, sitemap, canonical, indexabilité, issu de Site Laurent.",
+      "documentation": "tools/web-qa/static-seo/README.md",
+      "skill": "skills/regression-testing/SKILL.md",
+      "entrypoints": [
+        "tools/web-qa/static-seo/check-seo.mjs"
+      ]
+    },
+    {
+      "id": "structured-content-validation",
+      "domain": "web-qa",
+      "status": "available",
+      "description": "Contrôle déclaratif de contenu et ressources locales avant publication, de Site Laurent.",
+      "documentation": "tools/web-qa/content-validation/README.md",
+      "skill": "skills/regression-testing/SKILL.md",
+      "entrypoints": [
+        "tools/web-qa/content-validation/check-content.mjs"
+      ]
+    },
+    {
+      "id": "web-layout-snapshot-qa",
+      "domain": "web-qa",
+      "status": "available",
+      "description": "Contrôle de géométrie des zones visibles, overflow, intersection, viewport sur relevé local Moonrail.",
+      "documentation": "tools/web-qa/layout-snapshot/README.md",
+      "skill": "skills/acceptance-testing/SKILL.md",
+      "entrypoints": [
+        "tools/web-qa/layout-snapshot/layout_snapshot.cjs"
+      ]
+    },
+    {
+      "id": "webp-asset-manifest-qa",
+      "domain": "web-qa",
+      "status": "available",
+      "description": "Cohérence catalogue/manifeste/renderer/queue, en-têtes et métadonnées déclarées WebP, Fishinggame.",
+      "documentation": "tools/web-qa/asset-manifest/README.md",
+      "skill": "skills/asset-management/SKILL.md",
+      "entrypoints": [
+        "tools/web-qa/asset-manifest/webp_manifest.cjs"
+      ]
+    },
+    {
+      "id": "web-asset-duplicate-inventory",
+      "domain": "web-qa",
+      "status": "available",
+      "description": "Inventaire local des doublons exacts et noms similaires d'assets, extrait de Jade.",
+      "documentation": "tools/web-qa/asset-inventory/README.md",
+      "skill": "skills/asset-management/SKILL.md",
+      "entrypoints": [
+        "tools/web-qa/asset-inventory/asset_inventory.py"
+      ]
+    },
+    {
+      "id": "web-pwa-manifest-contract",
+      "domain": "web-qa",
+      "status": "available",
+      "description": "Contrôle de déclarations manifeste PWA et dimension minimale PNG, extrait de Jade.",
+      "documentation": "tools/web-qa/pwa-manifest/README.md",
+      "skill": "skills/regression-testing/SKILL.md",
+      "entrypoints": [
+        "tools/web-qa/pwa-manifest/pwa_manifest.py"
+      ]
+    },
+    {
+      "id": "web-static-page-contract",
+      "domain": "web-qa",
+      "status": "available",
+      "description": "Présence de fichiers et marqueurs HTML/JS sur artefacts locaux, issu de Twitch Streamer Dashboard.",
+      "documentation": "tools/web-qa/static-page-contract/README.md",
+      "skill": "skills/regression-testing/SKILL.md",
+      "entrypoints": [
+        "tools/web-qa/static-page-contract/check.mjs"
+      ]
     }
   ]
 }

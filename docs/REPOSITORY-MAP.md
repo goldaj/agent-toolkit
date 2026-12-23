@@ -17,7 +17,7 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 |---|---|---|
 | agent-toolkit | A | Point d'entrée canonique : 33 skills, 5 bundles exécutables, GOLD-R&D |
 | vtube-physics-lab | A | Fournisseur autonome : atelier Live2D, simulation, QA ; P1-A, conserver son dépôt |
-| jade-vtuber | A | Modèles, animations, expressions, packaging ; P1-A, mode AR Lite et fixtures P2-B, métriques IA P2-C, préserver la production |
+| jade-vtuber | A | Modèles, animations, expressions, packaging ; P1-A, mode AR Lite et fixtures P2-B, métriques IA P2-C, inventaire et manifeste PWA P3, préserver la production |
 | arpet | A | Rejeu, simulation spatiale, mesure, tests ; P2 AR/mobile, mesures retard/optique et Brier/AUC extraites |
 | novel-writing-toolkit | A | [Fournisseur littéraire autonome](providers/novel-writing-toolkit.md) : workflow, contrôle éditorial, mémoire, EPUB ; P1-C |
 | resurrectes | A | Assemblage, métriques, qualité, audiobook ; P1-C |
@@ -25,7 +25,7 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 | trame-chartist-research | A | Recherche expérimentale, simulations, traçabilité, tests, calibration/bootstrap P2-C ; GOLD-R&D |
 | hyperliquid-btc-pilot | A | Tests et recherche hors ligne, diagnostics ; production exclue des migrations implicites |
 | tuto-mini-llm-from-scratch | A | Entraînement, benchmark et recette ; notation humaine et corpus extraits P2-C |
-| moonrail-narrative-deckbuilder | B | Équilibrage et tests visuels ; P1-B |
+| moonrail-narrative-deckbuilder | B | Équilibrage et tests visuels ; P1-B et placement P3 |
 | chess-roguelite | B | Équilibrage et simulation ; P1-B |
 | roguelite-bestiary-deckbuilder | B | Génération d'assets et équilibrage ; P1-B |
 | game-prototypes | B | Validation et équilibrage ; P1-B |
@@ -40,12 +40,12 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 | entrainement-ia-prediction-bourse-experiments | B | Recherche expérimentale historique ; valider avant réutilisation |
 | le-garcon-et-la-libellule | B | Contrôles éditoriaux ; P1-C, données privées exclues |
 | twitch-pokemon-chat-bot | B | Simulation de votes ; interactions communautaires |
-| site_laurent | B | Contrôles de contenu, SEO, smoke tests ; P3 web |
-| fishinggame | C | Simuler économie et progression ; P1-B futur consommateur, P2 mobile |
+| site_laurent | B | Contrôles de contenu, SEO, smoke tests ; P3 SEO/contenu extraits |
+| fishinggame | C | Simuler économie et progression ; P1-B futur consommateur, P2 mobile, manifeste WebP P3 |
 | evertrail-exploration-roguelite | C | Simuler exploration/combat ; P1-B futur consommateur |
 | glitch-runner | C | Validation automatique de niveaux ; futur consommateur jeux |
 | mini-llm-local | C | Évaluation de réponses et recette clients ; P2 IA |
-| twitch-streamer-dashboard | C | Simulation et diagnostic audiovisuel |
+| twitch-streamer-dashboard | C | Simulation et diagnostic audiovisuel, contrat statique P3 |
 | tuto-android | C | Outils pédagogiques et recette ; P2 mobile |
 | tuto-angular | C | Outils pédagogiques et recette ; P3 web |
 | programming-experiments | C | Lanceur et évaluateur |
@@ -69,6 +69,7 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 - Mobile : [inventaire natif Android, PWA et sous-projets](P2-A-MOBILE-QA-AUDIT.md) ; Luciole, AR Pet, Jade, Fishinggame, Tuto Android, dashboard Hyperliquid et Mini LLM Local.
 - AR/simulation : [cartographie P2-B](P2-B-AR-SIMULATION-AUDIT.md), Jade AR Lite, AR Pet, Japan Architecture AR, RETRO-LAB, VTube Physics Lab et projets de recherche adjacents.
 - IA : [cartographie P2-C](P2-C-AI-EVALUATION-AUDIT.md), Jade, tutoriel Mini LLM, Mini LLM Local, Inference Optimisation Lab, Prompt Engineering Lab, AR Pet, TRAME et projets adjacents.
+- Web : [cartographie P3](P3-WEB-QA-AUDIT.md) : Site Laurent, Moonrail, Fishinggame, Jade, Twitch Streamer Dashboard ; Quai 13, Glitch Runner, PWA et autres consommateurs potentiels.
 - Données et mesures : Market Data Library, BTC Historical Data et consommateurs de recherche.
 
 Voir [le plan priorisé](MIGRATION-ROADMAP.md). Les modifications autorisées au cadrage se limitent à Agent Toolkit.

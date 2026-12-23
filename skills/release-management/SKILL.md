@@ -21,3 +21,6 @@ Citer les preuves, signaler les vérifications non exécutées et les décisions
 ## Artefacts Android
 
 [Contrôle statique d'APK](../../tools/mobile-qa/android/README.md) : sélectionner les métadonnées et règles du projet, SDK de confiance, vérifier configuration, signature et intégrité en lecture seule ; documenter les tests non exécutés. Ce contrôle n'autorise ni signature, modification, installation ni publication, ni changement de production. Les tests du lot P2-A utilisent des sorties SDK simulées.
+
+## Artefacts web avant publication
+Utiliser [SEO de build et contrôle de contenu](../../tools/web-qa/README.md) sur artefacts locaux et profil approuvé, compléter avec recette réelle et vérifications propres au site. Un succès statique ne justifie pas une publication sans validation du propriétaire et ne constitue pas un contrôle d'indexation ou de disponibilité.

@@ -1,0 +1,25 @@
+{
+  "required_files": [
+    "scripts/view.js",
+    "scripts/data.js"
+  ],
+  "files": [
+    {
+      "path": "index.html",
+      "required": [
+        "id=\"heading\"",
+        "src=\"scripts/view.js\"",
+        "src=\"scripts/data.js\""
+      ],
+      "required_regex": [
+        "<h1[^>]*>[^<]+</h1>"
+      ]
+    },
+    {
+      "path": "scripts/view.js",
+      "required": [
+        "function render"
+      ]
+    }
+  ]
+}

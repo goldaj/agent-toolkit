@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.11.0 — 2026-12-23
+
+P3 : sept capacités web existantes généralisées sous tools/web-qa ; sources Site Laurent, Moonrail, Fishinggame, Jade et Twitch Streamer Dashboard. 41 tests locaux, 72 comparaisons sur sept sources épinglées (13 parités privées Site Laurent locales ; 59 parités publiques en CI). Inventaire complet par marqueurs, documentation et suivi adoption. Aucun navigateur, site visité, nouvelle expérience, ressource métier, compte ou déploiement ; aucun consommateur modifié.
+
 ## 0.10.0 — 2026-12-23
 
 P2-C : neuf capacités d'évaluation existantes généralisées sous tools/ai ; sources Jade, tutoriel Mini LLM, Prompt Engineering Lab, Inference Optimisation Lab, TRAME et AR Pet. 51 tests locaux et comparaison des résultats synthétiques sur 12 fichiers sources figés ; documentation des limites et backlog, bundle de production IA préservé. Aucun modèle entraîné ou exécuté, campagne, données de production, API ni dépôt consommateur modifié.
