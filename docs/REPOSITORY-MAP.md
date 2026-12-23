@@ -1,0 +1,72 @@
+# Cartographie des repositories Goldaj — 23 décembre 2026
+
+Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la liste complète et de leur structure/documentation. Classement structurel, pas certification d'exécution ou de qualité. Les branches par défaut ont été utilisées, sauf précision. Les résultats restent à réactualiser à chaque migration. L'analyse n'a exécuté aucun outil ni expérimenté sur des données de production.
+
+| Classe | Nombre | Sens |
+|---|---:|---|
+| A | 10 | Outillage structuré et documenté, logiciel spécialisé et tests repérés |
+| B | 16 | Outillage spécialisé ou partiel repéré, potentiel de généralisation |
+| C | 8 | Application/test/build classique, outil métier autonome insuffisamment identifié |
+| D | 4 | Dépôt documentaire ; absence d'outil non problématique |
+| E | 1 | Archivé ; reprendre seulement si justifié |
+| F | 5 | Qualification limitée à la racine ou exclu (sauvegarde) |
+
+## Inventaire
+
+| Repository | Classe | Capacités / évolution |
+|---|---|---|
+| agent-toolkit | A | Point d'entrée canonique : 33 skills, 5 bundles exécutables, GOLD-R&D |
+| vtube-physics-lab | A | Fournisseur autonome : atelier Live2D, simulation, QA ; P1-A, conserver son dépôt |
+| jade-vtuber | A | Modèles, animations, expressions, packaging ; P1-A, préserver la production |
+| arpet | A | Rejeu, simulation spatiale, mesure, tests ; P2 AR/mobile |
+| novel-writing-toolkit | A | Production, contrôle éditorial, mémoire, EPUB ; P1-C |
+| resurrectes | A | Assemblage, métriques, qualité, audiobook ; P1-C |
+| market-data-library | A | Collecte, conversion, normalisation et validation de données ; préserver provenance |
+| trame-chartist-research | A | Recherche expérimentale, simulations, traçabilité, tests ; GOLD-R&D |
+| hyperliquid-btc-pilot | A | Tests et recherche hors ligne, diagnostics ; production exclue des migrations implicites |
+| tuto-mini-llm-from-scratch | A | Entraînement, benchmark et recette ; P2 IA |
+| moonrail-narrative-deckbuilder | B | Équilibrage et tests visuels ; P1-B |
+| chess-roguelite | B | Équilibrage et simulation ; P1-B |
+| roguelite-bestiary-deckbuilder | B | Génération d'assets et équilibrage ; P1-B |
+| game-prototypes | B | Validation et équilibrage ; P1-B |
+| object-inspector | B | Génération et export de rendus ; P3 web / graphisme |
+| luciole-de-poche | B | QA mobile et compilation ; P2 mobile |
+| japan-architecture-ar | B | Mesures vidéo, diagnostics, navigateur ; P2 AR |
+| inference-optimisation-lab | B | Observation et validation expérimentale ; P2 IA, moteur actif non démontré |
+| prompt-engineering-lab | B | Évaluateur hors ligne ; P2 IA |
+| recherche-anciens-brevets | B | Contrôles de résultats ; GOLD-R&D |
+| p-vs-np | B | Contrôles mathématiques hors ligne ; GOLD-R&D, pas de nouvelle expérience |
+| btc-historical-data | B | Fabrication et vérification de jeux de données ; rapprochement Market Data Library |
+| entrainement-ia-prediction-bourse-experiments | B | Recherche expérimentale historique ; valider avant réutilisation |
+| le-garcon-et-la-libellule | B | Contrôles éditoriaux ; P1-C, données privées exclues |
+| twitch-pokemon-chat-bot | B | Simulation de votes ; interactions communautaires |
+| site_laurent | B | Contrôles de contenu, SEO, smoke tests ; P3 web |
+| fishinggame | C | Simuler économie et progression ; P1-B futur consommateur, P2 mobile |
+| evertrail-exploration-roguelite | C | Simuler exploration/combat ; P1-B futur consommateur |
+| glitch-runner | C | Validation automatique de niveaux ; futur consommateur jeux |
+| mini-llm-local | C | Évaluation de réponses et recette clients ; P2 IA |
+| twitch-streamer-dashboard | C | Simulation et diagnostic audiovisuel |
+| tuto-android | C | Outils pédagogiques et recette ; P2 mobile |
+| tuto-angular | C | Outils pédagogiques et recette ; P3 web |
+| programming-experiments | C | Lanceur et évaluateur |
+| knowledge | D | Base de connaissances |
+| Notepad | D | Notes et revues |
+| projects-incubator | D | Incubateur de projets |
+| books-prototypes | D | Documentation et prototypes littéraires |
+| prototype-analyse-sentiment-marche | E | Archivé |
+| satoshi | F | Structure racine seulement, pas de qualification opérationnelle |
+| bitcoin-scan | F | Structure racine seulement, pas de qualification opérationnelle |
+| bitcoin-transaction-history | F | Structure racine seulement, pas de qualification opérationnelle |
+| wallet-autonome | F | Structure racine seulement, pas de qualification opérationnelle |
+| jade-secrets-backup | F | Exclu de l'inspection compte tenu de sa fonction |
+
+## Cibles de mutualisation
+
+- Graphisme et animation : VTube Physics Lab (fournisseur externe), Jade, AR Pet.
+- Jeux : Moonrail, Bestiaire, Chess, Game Prototypes et futurs consommateurs.
+- Littérature : Résurrectés, Novel Writing Toolkit, Le garçon et la libellule (outils neutres).
+- Recherche : GOLD-R&D, TRAME, RETRO-LAB, Prompt Engineering Lab, P vs NP (validation non opérationnelle).
+- IA : Mini LLM, Inference Optimisation Lab, Jade.
+- Données et mesures : Market Data Library, BTC Historical Data et consommateurs de recherche.
+
+Voir [le plan priorisé](MIGRATION-ROADMAP.md). Les modifications autorisées au cadrage se limitent à Agent Toolkit.

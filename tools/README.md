@@ -1,0 +1,29 @@
+# Outils génériques exécutables
+
+Nouvelle convention (23 décembre 2026). Un outil représente une capacité métier autonome et testable, distincte du skill qui explique quand et comment l'employer. Les cinq bundles portables existants restent à leur emplacement pour ne pas casser leur distribution. Ne pas en faire une deuxième copie ici.
+
+## Organisation
+
+```text
+tools/
+  graphics-animation/
+  game-development/
+  writing/
+  ai/
+  scientific-research/
+  data-measurement/
+  mobile-qa/
+  web-qa/
+```
+
+Les domaines sont des cibles de rangement, non des répertoires déjà peuplés. Créer un dossier seulement avec un outil identifié et utile. Forme recommandée : `tools/<domaine>/<id>/`, avec README, licence/provenance, code, dépendances reproductibles, exemples synthétiques, tests et interface documentée. Ne pas inclure les modèles de production, secrets, jeux de données privés ou caches. Les prompts restent dans [prompts/](../prompts/README.md), les procedures dans [skills/](../README.md), les règles dans `standards/`.
+
+## Contrat minimal
+
+- But, utilisateurs, entrées, sorties, erreurs, versions supportées, dépendances et coût externe éventuel explicites.
+- Par défaut, exécution locale isolée, sans appel réseau ou action externe cachée ; mode hors ligne/fixtures lorsqu'un service est nécessaire.
+- Options documentées, aide ou équivalent, résultats reproductibles avec paramètres/graines si pertinents, pas d'écrasement implicite de fichiers.
+- Tests historiques préservés, nouveaux tests représentatifs, comparaison des sorties et limites.
+- Entrée dans le [catalogue](../catalog/capabilities.json) seulement au statut correspondant à l'état réel. Skill associé et lien vers la documentation de l'outil ; jamais deux copies concurrentes d'une implémentation.
+
+Voir [le processus de contribution](../docs/CONTRIBUTING-TOOLKIT.md) et [la feuille de route](../docs/MIGRATION-ROADMAP.md).

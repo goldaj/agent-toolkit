@@ -1,7 +1,17 @@
 # Agent Toolkit
-Référentiel privé Goldaj, v0.3.0. 33 skills pour ChatGPT, Codex et autres agents.
+Référentiel privé Goldaj, v0.4.0. Point d’entrée commun de l’écosystème Goldaj : 33 skills, outils exécutables, prompts et standards pour ChatGPT, Codex et autres agents.
 
-Lire [AGENTS.md](AGENTS.md), puis [guide d'intégration](docs/INTEGRATION.md). Les règles locales restent applicables. Aucun dépôt existant n'est modifié par cette initialisation.
+Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.md). Les règles locales restent applicables.
+
+## Point d’entrée des projets
+- [TOOLING.md — choisir une capacité](TOOLING.md) : outils réellement disponibles, fournisseurs externes et chantiers proposés.
+- [Catalogue exploitable par machine](catalog/capabilities.json) : identifiants stables, états, entrées déclarées et provenance.
+- [Cartographie des 44 repositories](docs/REPOSITORY-MAP.md) : photographie du 23 décembre 2026, niveau d’outillage et priorités.
+- [Plan de généralisation P1–P3](docs/MIGRATION-ROADMAP.md) : chantiers validés, état réel et critères de migration.
+- [Contribution et maintenance](docs/CONTRIBUTING-TOOLKIT.md) : remontée des améliorations, compatibilité, branches, publication.
+- [Outils classés](tools/README.md) et [prompts réutilisables](prompts/README.md) : conventions des nouvelles capacités.
+
+`main` est la référence validée ; `develop` reçoit les travaux intégrés avant validation et publication. VTube Physics Lab reste un laboratoire autonome référencé, non absorbé. Aucune réécriture automatique des projets consommateurs.
 
 ## Catalogue
 - [context-bootstrap](skills/context-bootstrap/SKILL.md) — Charger le contexte pertinent

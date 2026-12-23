@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 — 2026-12-23
+
+Décision du propriétaire : Agent Toolkit devient le point d’entrée central des projets Goldaj. Ajout du catalogue des capacités, de la cartographie de 44 dépôts (audit structurel), de la feuille de route P1–P3, des conventions de rangement, de contribution et des contrôles de cohérence du catalogue. Les cinq skills portables existants et GOLD-R&D sont préservés. VTube Physics Lab reste autonome. Aucun outil P1 nouveau extrait, aucun dépôt métier modifié et aucune expérience lancée pendant cette phase de cadrage.
+
 ## 0.3.0 — 2026-12-23
 
 Demande du propriétaire résumée. Rendre génériques cinq usages de VTube Physics Lab, conserver la qualité des outils et appliquer GOLD-R&D sur la branche de travail du Lab.

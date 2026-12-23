@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-23",
+  "capabilities": [
+    {
+      "id": "image-layer-extraction",
+      "domain": "graphics-animation",
+      "status": "available",
+      "description": "Découper les régions visibles d’un PNG transparent.",
+      "documentation": "skills/image-layer-extraction/SKILL.md",
+      "skill": "skills/image-layer-extraction/SKILL.md",
+      "entrypoints": [
+        "skills/image-layer-extraction/scripts/extract.mjs"
+      ]
+    },
+    {
+      "id": "layered-psd-generation",
+      "domain": "graphics-animation",
+      "status": "available",
+      "description": "Créer et vérifier un PSD à calques pixels.",
+      "documentation": "skills/layered-psd-generation/SKILL.md",
+      "skill": "skills/layered-psd-generation/SKILL.md",
+      "entrypoints": [
+        "skills/layered-psd-generation/scripts/build.mjs"
+      ]
+    },
+    {
+      "id": "2d-physics-simulation",
+      "domain": "graphics-animation",
+      "status": "available",
+      "description": "Simuler un geste ou une trajectoire de suivi 2D et rejouer les traces.",
+      "documentation": "skills/2d-physics-simulation/SKILL.md",
+      "skill": "skills/2d-physics-simulation/SKILL.md",
+      "entrypoints": [
+        "skills/2d-physics-simulation/scripts/simulate.mjs",
+        "skills/2d-physics-simulation/scripts/replay.mjs"
+      ]
+    },
+    {
+      "id": "animation-quality-testing",
+      "domain": "graphics-animation",
+      "status": "available",
+      "description": "Comparer des mouvements synchronisés et contrôler un maillage.",
+      "documentation": "skills/animation-quality-testing/SKILL.md",
+      "skill": "skills/animation-quality-testing/SKILL.md",
+      "entrypoints": [
+        "skills/animation-quality-testing/scripts/inspect.mjs"
+      ]
+    },
+    {
+      "id": "ai-production-benchmark",
+      "domain": "ai",
+      "status": "available",
+      "description": "Mesurer le temps, les compteurs et le coût déclaré d’une production IA.",
+      "documentation": "skills/ai-production-benchmark/SKILL.md",
+      "skill": "skills/ai-production-benchmark/SKILL.md",
+      "entrypoints": [
+        "skills/ai-production-benchmark/scripts/benchmark.py"
+      ]
+    },
+    {
+      "id": "vtube-physics-lab",
+      "domain": "graphics-animation",
+      "status": "external",
+      "description": "Fournisseur autonome spécialisé dans l’atelier Live2D et la recherche en animation.",
+      "documentation": "docs/MIGRATION-ROADMAP.md",
+      "source": {
+        "repository": "goldaj/vtube-physics-lab",
+        "branch": "main",
+        "sha": "3b809a09092aa3f20094a37583977233569b8b96"
+      }
+    },
+    {
+      "id": "live2d-generic-tooling",
+      "domain": "graphics-animation",
+      "status": "planned",
+      "description": "Inventorier les composants Live2D manquants et mutualiser les fonctions vraiment indépendantes.",
+      "documentation": "docs/MIGRATION-ROADMAP.md",
+      "planned_path": "tools/graphics-animation/live2d"
+    },
+    {
+      "id": "game-balance-tooling",
+      "domain": "game-development",
+      "status": "planned",
+      "description": "Contrat de simulation et d’équilibrage avec adaptateurs multi-jeux.",
+      "documentation": "docs/MIGRATION-ROADMAP.md",
+      "planned_path": "tools/game-development/balancing",
+      "skill": "skills/game-balancing/SKILL.md"
+    },
+    {
+      "id": "manuscript-tooling",
+      "domain": "writing",
+      "status": "planned",
+      "description": "Comparer les variantes de scripts éditoriaux avant extraction d’un pipeline canonique.",
+      "documentation": "docs/MIGRATION-ROADMAP.md",
+      "planned_path": "tools/writing/manuscript",
+      "skill": "skills/narrative-review/SKILL.md"
+    }
+  ]
+}
