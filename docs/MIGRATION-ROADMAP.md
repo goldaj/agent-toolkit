@@ -2,6 +2,8 @@
 
 Plan validé le 23 décembre 2026. Référentiel cible : Agent Toolkit. Cette phase 0 fixe la gouvernance, l'inventaire, les contrats et la trajectoire ; elle ne prétend pas livrer les nouveaux outils P1.
 
+**Précision du propriétaire (23 décembre 2026) :** avant les créations nouvelles, centraliser et généraliser les outils déjà disponibles. Effectuer uniquement les adaptations et tests nécessaires à la portabilité et à la non-régression. Toute idée de nouvelle capacité reste documentée dans un backlog distinct jusqu'à validation explicite.
+
 ## État de référence
 
 - 33 skills, dont 5 bundles exécutables déjà portables ; conserver leurs chemins, tests et contrôles de qualité.

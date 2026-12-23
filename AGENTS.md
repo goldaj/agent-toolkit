@@ -41,3 +41,5 @@ Respecter docs/CONTRIBUTING-TOOLKIT.md. Pour chaque évolution générique d'un 
 
 ## Généralisation
 Suivre docs/MIGRATION-ROADMAP.md et les critères de compatibilité : baseline immuable, licence, tests historiques et nouveaux cas, comparaison de sorties, documentation, interfaces reproductibles et retour arrière. Ne pas déplacer ou supprimer un outil source avant recette et autorisation. Préserver les cinq bundles portables existants et leurs contrôles de parité. Actualiser le catalogue, les preuves, le changelog et la feuille de route à chaque changement significatif.
+
+Priorité de centralisation (précision du propriétaire, 23 décembre 2026) : généraliser, ranger et tester les outils existants avant d'inventer de nouvelles capacités. Les changements sont limités à ce qui rend l'outil portable, documenté et maintenable sans perte de qualité. Les idées nouvelles sont consignées dans un backlog distinct avec leur intérêt et leurs prérequis, sans implémentation avant décision explicite du propriétaire.

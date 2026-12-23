@@ -16,6 +16,10 @@ Décision validée par Jason Golda le 23 décembre 2026 : Agent Toolkit est la r
 
 Le catalogue annonce honnêtement le statut de chaque capacité. Un projet ne dépend que d'une révision centrale approuvée et ne récupère pas automatiquement les changements de develop. Conserver le contrat d'interface : les dépendances spécifiques au projet restent dans son adaptateur, pas dans le noyau commun.
 
+## Périmètre de la phase de centralisation
+
+Priorité de centralisation (précision du propriétaire, 23 décembre 2026) : généraliser, ranger et tester les outils existants avant d'inventer de nouvelles capacités. Les changements sont limités à ce qui rend l'outil portable, documenté et maintenable sans perte de qualité. Les idées nouvelles sont consignées dans un backlog distinct avec leur intérêt et leurs prérequis, sans implémentation avant décision explicite du propriétaire.
+
 ## Cycle obligatoire de contribution
 
 1. Consulter le catalogue avant de créer un outil. Vérifier si une capacité existante convient.
