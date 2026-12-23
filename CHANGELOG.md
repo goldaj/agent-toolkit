@@ -1,5 +1,9 @@
 # Changelog
 
+## Adoption des consommateurs — 2026-12-23
+
+[Suivi des adoptions](docs/HANDOFF-CENTRALIZATION.md#suivi-et-critères-de-fin). Prompt Engineering Lab a intégré le pilote hors ligne de la v0.11.1, avec neuf comparaisons synthétiques identiques et conservation de l’évaluateur original.
+
 ## 0.11.1 — 2026-12-23
 
 - L’évaluateur apparié rejette une grille de variantes incohérente. Les exécutions partielles sur grille complète restent valides et les formules ne changent pas. Le contrôle de provenance et les six comparaisons fonctionnent aussi en Python optimisé. [Preuves P2-C](docs/P2-C-AI-EVALUATION-AUDIT.md#contrôle-avant-adoption--0111).

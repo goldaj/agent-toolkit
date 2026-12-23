@@ -4,7 +4,11 @@ Date attestée : 23 décembre 2026. Destinataires : Codex, ChatGPT et tout agent
 
 ## Reprendre ici
 
-**La centralisation P1–P3 est livrée ; le prochain chantier est l'adoption progressive par les projets consommateurs.** Le présent document est le point de reprise opérationnel, pas une autorisation supplémentaire de modifier ou publier un projet. Ne pas refaire les extractions déjà validées. Aucun lot d'adoption des outils P1–P3 n'a été exécuté dans cette phase. Les anciennes intégrations de skills et GOLD-R&D éventuelles doivent être préservées et contrôlées, pas écrasées.
+**L’adoption P1–P3 a commencé.** Le [suivi des consommateurs](#suivi-et-critères-de-fin) fait foi pour la reprise. Le pilote de Prompt Engineering Lab est intégré. Continuer la vague 1 projet par projet.
+
+## État historique à la fin de la centralisation
+
+La centralisation P1–P3 est livrée. Le présent document est le point de reprise opérationnel, pas une autorisation supplémentaire de modifier ou publier un projet. Ne pas refaire les extractions déjà validées. Aucun lot d'adoption des outils P1–P3 n'a été exécuté dans cette phase. Les anciennes intégrations de skills et GOLD-R&D éventuelles doivent être préservées et contrôlées, pas écrasées.
 
 - Dépôt de référence : `goldaj/agent-toolkit`, privé, v0.11.0.
 - Baseline de code testée et livrée : [`86a5a46c683301e79f273f3e14405aed867bcc7b`](https://github.com/goldaj/agent-toolkit/commit/86a5a46c683301e79f273f3e14405aed867bcc7b). À cette révision, `main` et `develop` étaient identiques. La passation qui suit est documentaire ; vérifier les têtes actuelles avant intervention.
@@ -51,7 +55,7 @@ Ordre **proposé** par l'agent de passation, à adapter aux priorités et autori
 | Vague | Projets / périmètre | Première action |
 |---|---|---|
 | 0 — préparer | agent-toolkit, vtube-physics-lab, novel-writing-toolkit | Vérifier baseline, accès aux fournisseurs, catalogue et guides ; référencer les fournisseurs sans les absorber. |
-| 1 — pilote hors ligne | prompt-engineering-lab | **Premier pilote recommandé** : comparer uniquement les sorties enregistrées/synthétiques de son évaluateur exact-match à `paired-exact-match-evaluation` (P2-C). Aucune requête à un modèle, aucun lancement d'expérience ; conserver son script historique. |
+| 1 — pilote hors ligne | prompt-engineering-lab | **Pilote initial, désormais intégré** : comparer uniquement les sorties enregistrées/synthétiques de son évaluateur exact-match à `paired-exact-match-evaluation` (P2-C). Aucune requête à un modèle, aucun lancement d'expérience ; conserver son script historique. |
 | 1 — jeux/web simples | fishinggame, moonrail-narrative-deckbuilder, chess-roguelite, roguelite-bestiary-deckbuilder | WebP, layout et équilibre ; comparer les résultats locaux neutralisés ; ne pas toucher aux mécaniques ni assets. |
 | 2 — jeux et projets regroupés | game-prototypes, programming-experiments, evertrail-exploration-roguelite, glitch-runner, object-inspector | Ouvrir la couverture P1-B/P3 ; inventorier par sous-projet, adapter les formats, garder les règles de gameplay. |
 | 2 — QA mobile / AR / web | luciole-de-poche, arpet, japan-architecture-ar, tuto-android, tuto-angular, site_laurent, twitch-streamer-dashboard | Commencer par contrôles locaux sans build de livraison ; préserver les fixtures et tests natifs, garder l'accès Site Laurent privé. |
@@ -75,13 +79,19 @@ Ordre **proposé** par l'agent de passation, à adapter aux priorités et autori
 
 ## Suivi et critères de fin
 
-Point de départ : `non commencé` pour l'intégration P1–P3, sauf fournisseur/référentiel déjà livrés ; pas une conclusion sur l'existence de précédentes intégrations GOLD-R&D. Tenir une ligne de suivi par repo et par capacité (et sous-projet si utile), compléter sans réécrire l'historique.
+Point de départ historique : `non commencé` pour l'intégration P1–P3, sauf fournisseur/référentiel déjà livrés ; pas une conclusion sur l'existence de précédentes intégrations GOLD-R&D. Tenir une ligne de suivi par repo et par capacité (et sous-projet si utile), compléter sans réécrire l'historique.
+
+### Adoption au 23 décembre 2026
+
+**Un consommateur a intégré une capacité P1–P3.** Le pilote initialement proposé sans test d’adoption a été audité puis intégré par [PR distincte](https://github.com/goldaj/prompt-engineering-lab/pull/1). Révision validée pour le pilote, [Agent Toolkit 0.11.1](https://github.com/goldaj/agent-toolkit/commit/523e0e49f1f8b31658f267d4bbf9733318e4a02c) après [PR #1](https://github.com/goldaj/agent-toolkit/pull/1). Neuf workflows réussis sur develop et main, dont [IA](https://github.com/goldaj/agent-toolkit/actions/runs/51351886777), [web](https://github.com/goldaj/agent-toolkit/actions/runs/51351886739) et [bundles](https://github.com/goldaj/agent-toolkit/actions/runs/51351886861).
 
 | Repo / sous-projet | Capacité | Baseline / SHA cible | Statut | Tests / preuve | PR / décision / prochaine action |
 |---|---|---|---|---|---|
-| prompt-engineering-lab | paired-exact-match-evaluation | À relever / baseline v0.11.0 à vérifier | À auditer, pilote proposé | Aucun test d'adoption exécuté | Relever contrat et préparer plan de recette |
+| prompt-engineering-lab | paired-exact-match-evaluation | [b200b1a](https://github.com/goldaj/prompt-engineering-lab/commit/b200b1a994ec183aea024cd6df666e7045a67377) → toolkit `523e0e49f1f8b31658f267d4bbf9733318e4a02c` | **adopté** sur main | [Protocole, commandes, écarts et retour arrière](https://github.com/goldaj/prompt-engineering-lab/blob/dc3d44b2792c2b5b5ea1590742328a0d4b8ed7c5/PROJECT_TOOLKIT.md) · 7 tests, 9 égalités, 4 rejets | [PR #1](https://github.com/goldaj/prompt-engineering-lab/pull/1) intégrée en [dc3d44b](https://github.com/goldaj/prompt-engineering-lab/commit/dc3d44b2792c2b5b5ea1590742328a0d4b8ed7c5). Garder le témoin. |
 | Autres | Voir vagues ci-dessus et [cartographie](REPOSITORY-MAP.md) | À relever | À qualifier | — | Reclasser au fil des recettes |
+
+**Recette du pilote.** Branche principale unique, aucune CI ni livraison configurée. Windows, Python 3.11.1 et Git 2.33.0. Les deux tests historiques passent avant intégration. Après intégration, `python -B -m unittest discover -s tests -v` donne quatre succès publics et trois tests privés ignorés sans accès. Avec `AGENT_TOOLKIT_DIR` sur un clone local, sept succès avant et après fusion, y compris lors du contrôle séparé sans extraction de fichiers et avec un HEAD différent. Comparaison exacte des rapports JSON PE02 et PE03 sur exemple enregistré, sorties complètes, partielles, vides et multigroupes. Relecture séparée et égalité octet par octet sur l’exemple PE02. Validation centrale plus stricte des entrées invalides, messages d’erreur distincts. Aucune campagne, donnée de production ou mesure de performance. Retour immédiat par `tools/evaluate.py` conservé, ou réversion de la PR. Aucun jeton CI partagé.
 
 Statuts : `à qualifier` → `audit terminé` → `adaptateur préparé` → `parité validée` → `PR revue` → `adopté`, ou `bloqué` / `non pertinent` (raison et prochaine décision). Retrait de doublon et recette réelle ont leur propre preuve ; un fournisseur autonome a l'état `référencé`. Mesurer les tests conservés, écarts, révisions et nombre de consommateurs effectivement adoptants, jamais simplement le nombre de liens ajoutés. Passer à un autre projet seulement après sauvegarde de ces informations.
 
-**Commande de reprise à donner à Codex :** « Lire AGENTS.md et docs/HANDOFF-CENTRALIZATION.md dans goldaj/agent-toolkit. Reprendre à la phase d'adoption P1–P3 ; commencer par le pilote hors ligne proposé, ou la priorité que je précise. Préparer une intégration sans perte de qualité et sans déplacement de données métier ; respecter les autorisations, les protections et l'absence de déploiement implicite. Ne pas recréer les outils existants. Mettre à jour la passation centrale. »
+**Commande de reprise à donner à Codex :** « Lire AGENTS.md et docs/HANDOFF-CENTRALIZATION.md dans goldaj/agent-toolkit. Reprendre à la phase d'adoption P1–P3 ; consulter le suivi, puis qualifier Fishinggame pour le contrôle WebP de la vague 1, ou la priorité que je précise. Préparer une intégration sans perte de qualité et sans déplacement de données métier ; respecter les autorisations, les protections et l'absence de déploiement implicite. Ne pas recréer les outils existants. Mettre à jour la passation centrale. »
