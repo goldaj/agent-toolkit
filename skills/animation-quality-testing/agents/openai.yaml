@@ -1,0 +1,4 @@
+interface:
+  display_name: "Qualité des animations"
+  short_description: "Mesurer les déformations et comparer deux animations"
+  default_prompt: "Utilise $animation-quality-testing pour vérifier mes deux animations aux mêmes instants et identifier les pires écarts."

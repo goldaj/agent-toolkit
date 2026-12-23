@@ -1,0 +1,4 @@
+interface:
+  display_name: "Création de PSD multicouches"
+  short_description: "Assembler et contrôler des calques Photoshop éditables"
+  default_prompt: "Utilise $layered-psd-generation pour créer un PSD à partir de ces PNG positionnés et vérifier chaque calque après réouverture."

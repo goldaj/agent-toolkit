@@ -1,0 +1,24 @@
+{
+  "run_id": "trial-01",
+  "variant": "manual-layout",
+  "case": "icons-10-v1",
+  "scope": "approved brief to first validated export",
+  "environment": "worker-A, model-X, local cache cold, 1 thread",
+  "quality_gate": "same 10 icons exported, tests Q1 passed",
+  "accepted": true,
+  "start": {
+    "at": "2026-01-02T09:00:00Z",
+    "sampled_at": "2026-01-02T09:00:00Z",
+    "meter_id": "thread-A",
+    "input": 0, "cached": 0, "output": 0, "total": 0
+  },
+  "end": {
+    "at": "2026-01-02T09:03:00Z",
+    "sampled_at": "2026-01-02T09:03:00Z",
+    "meter_id": "thread-A",
+    "input": 16000, "cached": 10000, "output": 2000, "total": 18000
+  },
+  "pause_seconds": 0,
+  "tariff": {"source": "synthetic-v1", "currency": "EUR", "input": "2", "cached": "0.5", "output": "5"},
+  "extra_cost": "0.25"
+}

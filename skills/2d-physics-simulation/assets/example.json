@@ -1,0 +1,21 @@
+{
+  "format": "spring-2d/v1",
+  "unit": "px",
+  "points": [{"id": "handle", "x": "drag.x", "y": "drag.y"}],
+  "intervalMs": 20,
+  "frequencyHz": 2.4,
+  "dampingRatio": 0.74,
+  "replay": {
+    "type": "vtube-physics/replay",
+    "version": 1,
+    "durationMs": 1800,
+    "channels": [
+      {"id": "drag.x", "min": -150, "max": 150, "default": 0, "keys": [
+        {"t": 0, "v": 0}, {"t": 400, "v": 120}, {"t": 600, "v": 80}, {"t": 850, "v": 0}
+      ]},
+      {"id": "drag.y", "min": 0, "max": 100, "default": 50, "keys": [
+        {"t": 0, "v": 50}, {"t": 250, "v": 20}, {"t": 500, "v": 85}, {"t": 850, "v": 50}
+      ]}
+    ]
+  }
+}

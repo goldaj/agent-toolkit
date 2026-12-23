@@ -1,0 +1,4 @@
+interface:
+  display_name: "Extraction de calques PNG"
+  short_description: "Isoler des éléments 2D et vérifier leur recomposition"
+  default_prompt: "Utilise $image-layer-extraction pour séparer les motifs de cette planche PNG, contrôler les contours et fournir les calques avec leur manifeste."

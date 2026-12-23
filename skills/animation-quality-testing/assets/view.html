@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Comparaison de deux mouvements</title>
+<style>
+*{box-sizing:border-box}
+body{margin:2rem auto;padding:0 3vw;max-width:1450px;background:#f6f7f5;color:#142f3e;font:16px/1.5 system-ui,sans-serif}
+header,section,footer{display:flex;gap:12px;align-items:center;justify-content:space-between}
+header,footer{flex-wrap:wrap}
+h1{font-size:clamp(20px,3vw,30px);margin:0}
+figure{margin:1rem 0 0;width:calc(50% - 6px)}
+canvas{display:block;width:100%;height:auto;background:white;border-radius:12px;border:1px solid #d5dddd}
+figcaption{padding:8px 0;font-weight:600;text-align:center}
+button,select{cursor:pointer;background:white;color:inherit;border:1px solid #aebfc2;font:inherit;border-radius:6px;padding:.45em .7em}
+#play{background:#144d52;color:white;min-width:5.5em}
+input{flex:1;min-width:120px;accent-color:#144d52}
+output{font-variant-numeric:tabular-nums}
+p{color:#365661}
+@media(max-width:560px){
+  body{margin:1rem auto}
+  header{gap:6px}
+  footer{gap:8px}
+  button,select{padding:.35em .5em}
+  #frame{order:5;flex:0 0 100%;height:28px}
+  output{font-size:14px}
+}
+</style>
+<main>
+<header><h1>Comparaison synchronisée</h1><button id="reveal">Révéler les versions</button></header>
+<section>
+<figure><canvas width="960" height="640" aria-label="Animation de gauche"></canvas><figcaption>Gauche</figcaption></figure>
+<figure><canvas width="960" height="640" aria-label="Animation de droite"></canvas><figcaption>Droite</figcaption></figure>
+</section>
+<footer>
+<button id="play">Lecture</button>
+<button id="prev" aria-label="Image précédente">−1</button>
+<button id="next" aria-label="Image suivante">+1</button>
+<input id="frame" aria-label="Image" type="range" min="0" value="0">
+<output id="time" for="frame"></output>
+<select aria-label="Vitesse" id="speed"><option value="1">1 ×</option><option value=".5">0,5 ×</option><option value=".25">0,25 ×</option></select>
+</footer>
+<p id="info"></p>
+</main>
+<script id="data" type="application/json">__TRACES__</script>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const {traces,unit,columns}=JSON.parse(byId('data').textContent);
+const order=Math.random()<.5?[0,1]:[1,0];
+const contexts=Array.from(document.querySelectorAll('canvas'),el=>el.getContext('2d'));
+const frames=traces[0], slider=byId('frame');
+slider.max=frames.length-1;
+byId('play').disabled=frames.length===1;
+byId('info').textContent='Même échelle, en '+unit+'. Axe Y vers le bas. '+
+  (columns?'Grille observée sur les deux versions.':(frames[0].targets?'Les cercles orange indiquent les cibles.':'Points observés sur les deux versions.'));
+let x0=Infinity,x1=-Infinity,y0=Infinity,y1=-Infinity;
+for(const trace of traces)for(const f of trace)for(const group of [f.points,f.targets||[]])for(const p of group){
+  x0=Math.min(x0,p.x);x1=Math.max(x1,p.x);y0=Math.min(y0,p.y);y1=Math.max(y1,p.y);
+}
+const scale=Math.min(850/(x1-x0||1),530/(y1-y0||1));
+const screen=p=>[480+((p.x-x0)-(x1-x0)/2)*scale,320+((p.y-y0)-(y1-y0)/2)*scale];
+function draw(ctx,trace,index){
+  const f=trace[index];
+  ctx.clearRect(0,0,960,640);
+  ctx.strokeStyle='#347b80';ctx.fillStyle='#144d52';ctx.lineWidth=3;
+  const points=f.points.map(screen);
+  if(!columns && points.length<=32){
+    let start=index;
+    while(start>0 && index-start<80 && f.timeMs-trace[start-1].timeMs<=300)start--;
+    ctx.lineWidth=5;
+    for(let i=start+1;i<=index;i++){
+      ctx.strokeStyle='rgba(52,123,128,'+(.15+.65*(i-start)/(index-start))+')';
+      ctx.beginPath();
+      for(let j=0;j<points.length;j++){
+        ctx.moveTo(...screen(trace[i-1].points[j]));
+        ctx.lineTo(...screen(trace[i].points[j]));
+      }
+      ctx.stroke();
+    }
+  }
+  if(columns){
+    ctx.beginPath();
+    for(let i=0;i<points.length;i++){
+      if(i%(columns+1)){ctx.moveTo(...points[i-1]);ctx.lineTo(...points[i]);}
+      if(i>columns){ctx.moveTo(...points[i-columns-1]);ctx.lineTo(...points[i]);}
+    }
+    ctx.stroke();
+  }
+  for(const p of points){ctx.beginPath();ctx.arc(...p,columns?4:12,0,Math.PI*2);ctx.fill();}
+  ctx.strokeStyle='#ce6224';ctx.lineWidth=5;
+  for(const p of f.targets||[]){ctx.beginPath();ctx.arc(...screen(p),18,0,Math.PI*2);ctx.stroke();}
+}
+let index=0,request=null;
+function show(i){
+  index=Math.max(0,Math.min(frames.length-1,i));
+  slider.value=index;
+  byId('time').textContent=frames[index].timeMs+' ms';
+  contexts.forEach((ctx,j)=>draw(ctx,traces[order[j]],index));
+}
+function stop(){
+  if(request!==null)cancelAnimationFrame(request);
+  request=null;byId('play').textContent='Lecture';
+}
+byId('play').onclick=()=>{
+  if(request!==null){stop();return;}
+  if(index===frames.length-1)show(0);
+  let t=frames[index].timeMs,last=performance.now();
+  function tick(now){
+    t+=Math.max(0,now-last)*Number(byId('speed').value);last=now;
+    let i=index;
+    while(i+1<frames.length && frames[i+1].timeMs<=t)i++;
+    if(i!==index)show(i);
+    if(index===frames.length-1){stop();return;}
+    request=requestAnimationFrame(tick);
+  }
+  byId('play').textContent='Pause';request=requestAnimationFrame(tick);
+};
+slider.oninput=()=>{stop();show(Number(slider.value));};
+byId('prev').onclick=()=>{stop();show(index-1);};
+byId('next').onclick=()=>{stop();show(index+1);};
+byId('reveal').onclick=()=>{
+  document.querySelectorAll('figcaption').forEach((el,i)=>el.textContent=order[i]?'Référence':'Candidate');
+  byId('reveal').disabled=true;
+};
+show(0);
+</script>
+</html>

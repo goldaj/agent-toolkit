@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mesure de production IA"
+  short_description: "Mesurer durées, jetons et coûts de lots comparables"
+  default_prompt: "Utilise $ai-production-benchmark pour mesurer ce lot et comparer ses coûts à ceux du témoin en explicitant les limites."

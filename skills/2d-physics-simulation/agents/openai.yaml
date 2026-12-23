@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simulation physique 2D"
+  short_description: "Simuler et rejouer des points suivis par ressorts"
+  default_prompt: "Utilise $2d-physics-simulation pour simuler le suivi d’une trajectoire en pixels et exporter les positions horodatées."

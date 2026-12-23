@@ -1,0 +1,14 @@
+{
+  "name": "image-layer-extraction",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "pngjs": "7.0.0"
+  }
+}

@@ -1,5 +1,5 @@
 # Agent Toolkit
-Référentiel privé Goldaj, v0.2.0. 28 skills pour ChatGPT, Codex et autres agents.
+Référentiel privé Goldaj, v0.3.0. 33 skills pour ChatGPT, Codex et autres agents.
 
 Lire [AGENTS.md](AGENTS.md), puis [guide d'intégration](docs/INTEGRATION.md). Les règles locales restent applicables. Aucun dépôt existant n'est modifié par cette initialisation.
 
@@ -28,6 +28,16 @@ Lire [AGENTS.md](AGENTS.md), puis [guide d'intégration](docs/INTEGRATION.md). L
 - [narrative-review](skills/narrative-review/SKILL.md) — Contrôler la cohérence narrative
 - [game-balancing](skills/game-balancing/SKILL.md) — Équilibrer un jeu
 - [asset-management](skills/asset-management/SKILL.md) — Gérer les ressources créatives
+
+## Production graphique, animation et mesure
+
+[Guide de prise en main et limites](docs/PORTABLE-SKILLS.md) · [Contrôles automatisés](scripts/check-media-skills.py)
+
+- [image-layer-extraction](skills/image-layer-extraction/SKILL.md) — Séparer les régions d’un PNG transparent et vérifier leur recomposition
+- [layered-psd-generation](skills/layered-psd-generation/SKILL.md) — Assembler et relire un PSD éditable à partir de calques positionnés
+- [2d-physics-simulation](skills/2d-physics-simulation/SKILL.md) — Rejouer le suivi de points 2D avec inertie et amortissement
+- [animation-quality-testing](skills/animation-quality-testing/SKILL.md) — Comparer des mouvements synchronisés et contrôler un maillage
+- [ai-production-benchmark](skills/ai-production-benchmark/SKILL.md) — Mesurer un lot, le cache et son coût estimé à qualité comparable
 
 ## Références
 - [Passation](templates/HANDOFF.md)

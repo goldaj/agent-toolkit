@@ -11,3 +11,7 @@ Prompt Engineering Lab remains an incubated idea, no repository created. No expe
 
 ## RETRO-LAB correction
 Added recherche-anciens-brevets, commit 64d9a345a226c0b089079ae7e7f00b6ad298c93c. Remote AGENTS.md verified. Local evidence levels, open-ended discovery and physical experiment deferral preserved. Total: eight research repositories adapted. No research or experiments initiated.
+
+## 2026-12-23 • VTube Physics Lab
+
+[Migration sur develop](https://github.com/goldaj/vtube-physics-lab/commit/25095fb903e7f97584839d2e79718103409355dd). La mention de la méthode sur main le 19 décembre concernait les consignes. Le [registre public autonome](https://github.com/goldaj/vtube-physics-lab/tree/25095fb903e7f97584839d2e79718103409355dd/research) organise désormais la préparation, le gel, les rapports et la revue. Les six ensembles historiques sont rétrospectifs. Le manifeste d’audit technique est compatible avec le validateur central. Les preuves locales L, la force des conclusions N et la reproductibilité R restent distinctes. Les [contrôles inter-dépôts](PORTABLE-SKILLS.md) sont optionnels et se lancent depuis le toolkit privé.
