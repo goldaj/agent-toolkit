@@ -33,7 +33,7 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 | luciole-de-poche | B | QA mobile et compilation ; P2 mobile |
 | japan-architecture-ar | B | Mesures vidéo, diagnostics, navigateur ; P2 AR, suivi 2D et télémétrie extraits |
 | inference-optimisation-lab | B | Observation et validation expérimentale ; mesures de latence/préfixes P2-C, moteur actif non démontré |
-| prompt-engineering-lab | B | Évaluateur hors ligne ; exact-match apparié P2-C |
+| prompt-engineering-lab | B | Évaluateur hors ligne, [adoption P2-C](https://github.com/goldaj/prompt-engineering-lab/pull/1) avec témoin conservé |
 | recherche-anciens-brevets | B | Contrôles de résultats, comparateur CSV P2-B ; GOLD-R&D |
 | p-vs-np | B | Contrôles mathématiques hors ligne ; GOLD-R&D, pas de nouvelle expérience |
 | btc-historical-data | B | Fabrication et vérification de jeux de données ; rapprochement Market Data Library |
@@ -41,7 +41,7 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 | le-garcon-et-la-libellule | B | Contrôles éditoriaux ; P1-C, données privées exclues |
 | twitch-pokemon-chat-bot | B | Simulation de votes ; interactions communautaires |
 | site_laurent | B | Contrôles de contenu, SEO, smoke tests ; P3 SEO/contenu extraits |
-| fishinggame | C | Simuler économie et progression ; P1-B futur consommateur, P2 mobile, manifeste WebP P3 |
+| fishinggame | C | Simuler économie et progression ; P1-B futur consommateur, P2 mobile, [contrôle WebP P3 intégré](https://github.com/goldaj/fishinggame/pull/35) |
 | evertrail-exploration-roguelite | C | Simuler exploration/combat ; P1-B futur consommateur |
 | glitch-runner | C | Validation automatique de niveaux ; futur consommateur jeux |
 | mini-llm-local | C | Évaluation de réponses et recette clients ; P2 IA |
