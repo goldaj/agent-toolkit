@@ -1,5 +1,6 @@
 // Wrap the unchanged geometry kernel. Accept both standalone point traces
 // and rectangular meshes from any renderer using indexed, stable UVs.
+import { inspectStrands } from './strands.mjs';
 import { inspectChain } from './chain.mjs';
 import { isDeepStrictEqual } from 'node:util';
 import { inspectGarmentSequence } from './garment-quality.mjs';
@@ -142,7 +143,7 @@ function ensureFinite(obj) {
   if (typeof obj === 'number' && !Number.isFinite(obj)) throw new RangeError('Numerical overflow');
   if (obj && typeof obj === 'object') Object.values(obj).forEach(ensureFinite);
 }
-export function inspect(candidate, { baseline, gates, chain } = {}) {
+export function inspect(candidate, { baseline, gates, chain, strands } = {}) {
   const metrics = inspectTrace(candidate);
   const referenceMetrics = baseline === undefined ? null : inspectTrace(baseline);
   const delta = baseline === undefined ? null : compare(candidate, baseline);
@@ -156,6 +157,7 @@ export function inspect(candidate, { baseline, gates, chain } = {}) {
     evaluation: gates === undefined ? null : evaluate(metrics, delta, gates),
   };
   if (chain !== undefined) report.chain = inspectChain(candidate, baseline, chain);
+  if (strands) report.strands = inspectStrands(candidate, baseline);
   ensureFinite(report);
   return report;
 }

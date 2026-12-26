@@ -1,6 +1,6 @@
 ---
 name: animation-quality-testing
-description: "Détecter glissements, inversions et étirements d’un maillage 2D, mesurer une chaîne articulée et ses erreurs de suivi, contrôler une régression ou comparer deux animations synchronisées dans une vue hors ligne. Accepte les trajectoires de points et grilles rectangulaires horodatées."
+description: "Détecter glissements, inversions et étirements d’un maillage 2D, mesurer des mèches et une chaîne articulée et ses erreurs de suivi, contrôler une régression ou comparer deux animations synchronisées dans une vue hors ligne. Accepte les trajectoires de points et grilles rectangulaires horodatées."
 ---
 
 # Mesurer et comparer des animations 2D
@@ -56,6 +56,22 @@ node scripts/inspect.mjs apres.json --compare avant.json --chain R.shoulder,R.el
 Le bloc facultatif `chain` contient `candidate` et `baseline`. Pour `root`, `joint`, `tip`, lire la distance parcourue, la vitesse maximale en unités/s, le milieu de son premier intervalle en ms et le pic d’accélération en unités/s². La vitesse utilise le déplacement entre deux images. L’accélération tient compte des changements de direction et du temps entre milieux d’intervalles. Une articulation immobile n’a pas d’instant de pic. Avec deux images l’accélération reste inconnue.
 
 Pour `proximal` et `distal`, lire les longueurs projetées par rapport à la première image et le premier instant du minimum. Une main qui vient vers la caméra raccourcit normalement la projection. Examiner au ralenti le passage au raccourci maximal, les poses de contact et le retour. Les mesures dépendent de la cadence et du repère choisis. Elles n’évaluent ni l’anatomie ni les vêtements. Sans `--chain`, le rapport conserve son contrat précédent.
+
+## Mesurer un ensemble de mèches
+
+```sh
+node scripts/inspect.mjs trace.json --strands
+```
+
+Utiliser une trace `motion-2d/v1`. Chaque paire `nom.root` et `nom.tip` représente une attache et une pointe, dans un ordre quelconque. Fournir dans `targets` leurs positions **sur le parent déjà animé, avant la flexion**. Conserver la projection et l’horloge identiques pour les deux versions si `--compare` est utilisé. Le fournisseur spécialisé VTube Physics Lab, référencé dans le catalogue par `vtube-physics-lab`, exporte ce format.
+
+Lire `strands.candidate` et éventuellement `strands.baseline`. Chaque image a le même poids. Pour chaque brin, retirer le déplacement de la racine du déplacement de la pointe par rapport à leurs deux cibles.
+
+- `maxRootSlip` mesure la plus grande distance entre une racine et son ancrage.
+- `maxRelativeTipTravel` et `rmsRelativeTipTravel` donnent le maximum et la moyenne quadratique de la flexion ainsi isolée.
+- `rmsSpread` mesure la dispersion quadratique des vecteurs de flexion autour de leur moyenne à chaque image. Elle vaut zéro pour un déplacement commun, même ample. Elle est indéfinie (`null`) pour un brin unique.
+
+Ces mesures utilisent l’unité des positions. Elles servent à repérer une coupe qui bouge en bloc ou glisse. Un écart élevé peut aussi provenir d’un brin isolé. Vérifier la coiffure en mouvement, le contact avec la tête et la visibilité des yeux. Les seuils de `--gates` restent indépendants de ce rapport.
 
 Lire `metrics` pour la candidate, `referenceMetrics` pour l’autre version et `delta` pour les écarts. Examiner `samples` à l’instant du maximum et sur les images adjacentes.
 

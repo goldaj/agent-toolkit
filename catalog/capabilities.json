@@ -40,7 +40,7 @@
       "id": "animation-quality-testing",
       "domain": "graphics-animation",
       "status": "available",
-      "description": "Comparer des mouvements synchronisés, mesurer une chaîne articulée et contrôler un maillage.",
+      "description": "Comparer des mouvements synchronisés, mesurer des mèches et des articulations et contrôler un maillage.",
       "documentation": "skills/animation-quality-testing/SKILL.md",
       "skill": "skills/animation-quality-testing/SKILL.md",
       "entrypoints": [
@@ -62,12 +62,12 @@
       "id": "vtube-physics-lab",
       "domain": "graphics-animation",
       "status": "external",
-      "description": "Atelier Live2D autonome, gestuelle, manches dynamiques, export motion-2d/v1 et recherche en animation.",
+      "description": "Atelier Live2D autonome, gestuelle, cheveux et manches dynamiques, export motion-2d/v1 et recherche en animation.",
       "documentation": "docs/MIGRATION-ROADMAP.md",
       "source": {
         "repository": "goldaj/vtube-physics-lab",
         "branch": "develop",
-        "sha": "cfa0b4cf6e753e72d17584ce3836f43fb82e6b53"
+        "sha": "f7e55ea8e93f312e7fdc0f799d2a8adc3617e78c"
       }
     },
     {
