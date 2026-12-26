@@ -1,5 +1,11 @@
 # Changelog
 
+## Comparer la souplesse des mèches — 26 décembre 2026
+
+- `animation-quality-testing` peut analyser les paires `.root` et `.tip` du format `motion-2d/v1`. La commande `--strands` distingue déplacement du support, glissement et dispersion des pointes. Sans cette option, le contrat précédent est conservé.
+- Le [parcours de coiffure](skills/live2d-runtime-tooling/SKILL.md#coiffures-et-accessoires) renvoie au [Lab autonome](https://github.com/goldaj/vtube-physics-lab/tree/f7e55ea8e93f312e7fdc0f799d2a8adc3617e78c), sous licence MIT. Extension locale du comparateur à partir de `7105641`. Aucun code du fournisseur ni modèle importé.
+- Node 24, 23 tests de l’analyse dont quatre sur données synthétiques de mèches. Lecture séparée d’une trace locale du consommateur. Les mesures dépendent des cibles et de la cadence. Elles ne jugent ni la coiffure ni l’animation. Pour revenir à la référence précédente, omettre `--strands` et reprendre le fournisseur à `cfa0b4cf6e753e72d17584ce3836f43fb82e6b53`.
+
 ## Comparer les chaînes articulées — 26 décembre 2026
 
 - `animation-quality-testing` ajoute `--chain racine,articulation,extrémité` aux traces horodatées de points. La vue HTML relie les trois points dans les deux versions. Le contrat sans option est conservé.

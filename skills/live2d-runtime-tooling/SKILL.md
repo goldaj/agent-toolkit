@@ -1,12 +1,18 @@
 ---
 name: live2d-runtime-tooling
-description: "Orienter la création et la comparaison de gestes articulés ou réutiliser les outils locaux d'export motion3 et de contrôle structurel d'un modèle Live2D, à partir de clés et fichiers autorisés."
+description: "Orienter la création et la comparaison de coiffures animées et de gestes articulés ou réutiliser les outils locaux d'export motion3 et de contrôle structurel d'un modèle Live2D, à partir de clés et fichiers autorisés."
 ---
 # Export et contrôle de livraison Live2D
 
+## Coiffures et accessoires
+
+Utiliser [live2d-hair](https://github.com/goldaj/vtube-physics-lab/blob/f7e55ea8e93f312e7fdc0f799d2a8adc3617e78c/skills/live2d-hair/SKILL.md) et le [guide du Lab](https://github.com/goldaj/vtube-physics-lab/blob/f7e55ea8e93f312e7fdc0f799d2a8adc3617e78c/tools/wardrobe/hair/README.md). Le fournisseur maintient le compilateur, les deux lecteurs et l’atelier HTML. Le consommateur choisit ses dessins et contrôle la rotation à pose identique dans son application.
+
+Depuis le Lab, lancer `python tools/wardrobe/hair_lab.py demo --out "$OUT" --trace`. Depuis Agent Toolkit, lancer `node skills/animation-quality-testing/scripts/inspect.mjs "$OUT/strand-trace.json" --strands`. Vérifier les racines puis comparer les pointes après soustraction du déplacement du parent. Pour le rendu réel, garder le HTML texturé et les traces du personnage hors Git et tester les raccords, les changements de coupe et les yeux ouverts aux deux angles extrêmes.
+
 ## Gestuelle, bras et manches
 
-Pour un geste de corps, utiliser le fournisseur autonome [VTube Physics Lab](https://github.com/goldaj/vtube-physics-lab/blob/cfa0b4cf6e753e72d17584ce3836f43fb82e6b53/skills/live2d-gesture/SKILL.md) à la révision du catalogue. Depuis sa racine, produire une démo anonyme, puis une trajectoire en pixels.
+Pour un geste de corps, utiliser le fournisseur autonome [VTube Physics Lab](https://github.com/goldaj/vtube-physics-lab/blob/f7e55ea8e93f312e7fdc0f799d2a8adc3617e78c/skills/live2d-gesture/SKILL.md) à la révision du catalogue. Depuis sa racine, produire une démo anonyme, puis une trajectoire en pixels.
 
 ```sh
 python tools/wardrobe/gesture_lab.py demo --articulated -o "$WORK/demo"

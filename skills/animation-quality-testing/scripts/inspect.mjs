@@ -7,13 +7,14 @@ try {
   const { values, positionals } = parseArgs({
     options: {
       compare: { type: 'string' }, gates: { type: 'string' },
+      strands: { type: 'boolean' },
       view: { type: 'string' }, chain: { type: 'string' },
     },
     allowPositionals: true,
   });
   if (positionals.length !== 1)
     throw new Error(
-      'Usage: node inspect.mjs trace.json [--compare baseline.json] [--gates limits.json] [--chain root,joint,tip] [--view new.html]',
+      'Usage: node inspect.mjs trace.json [--compare baseline.json] [--gates limits.json] [--chain root,joint,tip] [--strands] [--view new.html]',
     );
   const inputs = {};
   function load(path, key) {
@@ -26,7 +27,7 @@ try {
   const candidate = load(positionals[0], 'candidate');
   const baseline = load(values.compare, 'baseline');
   const chain = values.chain?.split(',').map(id => id.trim());
-  const report = inspect(candidate, { baseline, chain, gates: load(values.gates, 'gates') });
+  const report = inspect(candidate, { baseline, chain, strands: values.strands, gates: load(values.gates, 'gates') });
   if (values.view !== undefined) {
     if (!baseline || !/\.html?$/i.test(values.view))
       throw new Error('--view requires --compare and a new HTML path');
