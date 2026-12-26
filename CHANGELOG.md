@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.11.3 — 2026-12-26
+
+[Correction PWA](docs/P2-A-MOBILE-QA-AUDIT.md#parité-pwa-du-26-décembre-2026). Le script externe fermé ne compte plus comme une deuxième fermeture du bloc intégré.
+
 ## 0.11.2 — 2026-12-26
 
 [Novel Writing Toolkit](docs/providers/novel-writing-toolkit.md#portabilité-du-26-décembre-2026) passe à `e5f8ca1` pour les sept références externes et le guide local. Titres CRLF et libération des PDF en cas d’erreur corrigés en amont.

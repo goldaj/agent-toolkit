@@ -155,3 +155,7 @@ Les huit filtres généraux du catalogue ont été retirés des workflows spéci
 ### Fournisseur littéraire — révision pour Windows
 
 Le catalogue 0.11.2 conserve 43 capacités. Voir [le correctif et les preuves](providers/novel-writing-toolkit.md#portabilité-du-26-décembre-2026). Les profils littéraires peuvent désormais épingler `e5f8ca181169f61feebc2d13281212756246d1b8`. Aucun changement des révisions déjà adoptées par les autres projets.
+
+### Correctif PWA avant adoption
+
+La [PR littéraire nº 6](https://github.com/goldaj/agent-toolkit/pull/6) a déclenché exactement les deux vérifications locales attendues sur PR, develop et main. La correction suivante concerne uniquement la [lecture des scripts PWA](P2-A-MOBILE-QA-AUDIT.md#parité-pwa-du-26-décembre-2026), avec un témoin synthétique et aucune référence distante en CI.

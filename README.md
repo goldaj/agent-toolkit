@@ -1,5 +1,5 @@
 # Agent Toolkit
-Référentiel privé Goldaj, v0.11.2. Point d’entrée commun de l’écosystème Goldaj : 34 skills, outils exécutables, prompts et standards pour ChatGPT, Codex et autres agents.
+Référentiel privé Goldaj, v0.11.3. Point d’entrée commun de l’écosystème Goldaj : 34 skills, outils exécutables, prompts et standards pour ChatGPT, Codex et autres agents.
 
 [CI autonome](docs/CI-AUTONOMY.md). Aucun clone de projet tiers requis pour installer les skills, valider le catalogue ou lancer les tests du toolkit. Les fournisseurs externes et comparaisons de provenance sont facultatifs.
 

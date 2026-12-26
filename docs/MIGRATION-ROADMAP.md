@@ -74,3 +74,5 @@ Un lot se termine sur develop, est validé en tests et revue, publié sur main, 
 [Deuxième vague](HANDOFF-CENTRALIZATION.md#vague-2--jeux-mobile-et-web) avec onze consommateurs supplémentaires. Glitch Runner reste autonome. Consulter les restrictions actualisées en tête de passation.
 
 [Correctif de portabilité P1-C](providers/novel-writing-toolkit.md#portabilité-du-26-décembre-2026) livré par le fournisseur. Les sept références évoluent ensemble dans le catalogue 0.11.2.
+
+[0.11.3](P2-A-MOBILE-QA-AUDIT.md#parité-pwa-du-26-décembre-2026) corrige l’extraction JS embarquée avant adoption PWA.
