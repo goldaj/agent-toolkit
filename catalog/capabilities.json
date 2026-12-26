@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-26",
   "capabilities": [
     {
       "id": "image-layer-extraction",
@@ -127,7 +127,7 @@
       "source": {
         "repository": "goldaj/novel-writing-toolkit",
         "branch": "main",
-        "sha": "91a4cf91f6738fc6d67cfa87d568a305a479c660"
+        "sha": "e5f8ca181169f61feebc2d13281212756246d1b8"
       }
     },
     {
@@ -140,7 +140,7 @@
       "source": {
         "repository": "goldaj/novel-writing-toolkit",
         "branch": "main",
-        "sha": "91a4cf91f6738fc6d67cfa87d568a305a479c660"
+        "sha": "e5f8ca181169f61feebc2d13281212756246d1b8"
       }
     },
     {
@@ -153,7 +153,7 @@
       "source": {
         "repository": "goldaj/novel-writing-toolkit",
         "branch": "main",
-        "sha": "91a4cf91f6738fc6d67cfa87d568a305a479c660"
+        "sha": "e5f8ca181169f61feebc2d13281212756246d1b8"
       }
     },
     {
@@ -166,7 +166,7 @@
       "source": {
         "repository": "goldaj/novel-writing-toolkit",
         "branch": "main",
-        "sha": "91a4cf91f6738fc6d67cfa87d568a305a479c660"
+        "sha": "e5f8ca181169f61feebc2d13281212756246d1b8"
       }
     },
     {
@@ -179,7 +179,7 @@
       "source": {
         "repository": "goldaj/novel-writing-toolkit",
         "branch": "main",
-        "sha": "91a4cf91f6738fc6d67cfa87d568a305a479c660"
+        "sha": "e5f8ca181169f61feebc2d13281212756246d1b8"
       }
     },
     {
@@ -192,7 +192,7 @@
       "source": {
         "repository": "goldaj/novel-writing-toolkit",
         "branch": "main",
-        "sha": "91a4cf91f6738fc6d67cfa87d568a305a479c660"
+        "sha": "e5f8ca181169f61feebc2d13281212756246d1b8"
       }
     },
     {
@@ -205,7 +205,7 @@
       "source": {
         "repository": "goldaj/novel-writing-toolkit",
         "branch": "main",
-        "sha": "91a4cf91f6738fc6d67cfa87d568a305a479c660"
+        "sha": "e5f8ca181169f61feebc2d13281212756246d1b8"
       }
     },
     {

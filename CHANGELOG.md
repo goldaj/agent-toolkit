@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.11.2 — 2026-12-26
+
+[Novel Writing Toolkit](docs/providers/novel-writing-toolkit.md#portabilité-du-26-décembre-2026) passe à `e5f8ca1` pour les sept références externes et le guide local. Titres CRLF et libération des PDF en cas d’erreur corrigés en amont.
+
 ## CI autonome — 2026-12-26
 
 [Contrôles par domaine](docs/CI-AUTONOMY.md), catalogue local et vérifications de provenance explicites. Aucun checkout de dépôt tiers dans les workflows du toolkit.

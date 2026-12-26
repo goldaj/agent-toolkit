@@ -40,7 +40,7 @@ Web : [sept contrôles existants de QA locale](tools/web-qa/README.md) — Site 
 
 [VTube Physics Lab](https://github.com/goldaj/vtube-physics-lab/tree/3b809a09092aa3f20094a37583977233569b8b96) — atelier spécialisé Live2D, patrons, rigging, simulations et recherche. Le Lab reste dans son propre dépôt ; on référence ses outils et on extrait seulement des composants réellement génériques, autorisés et indépendants, lorsque leur qualité peut être préservée. La documentation de parité des cinq bundles déjà extraits reste la référence. Aucun modèle, asset privé, configuration ou SDK n'est importé par ce catalogue.
 
-[Novel Writing Toolkit](docs/providers/novel-writing-toolkit.md) — fournisseur littéraire autonome, 7 capacités externes : workflow/EPUB, impact des révisions, mémoire narrative, annotation locale avec validation humaine, métriques/édition, livre audio et QA PDF. Le code reste dans son dépôt ; la fiche donne les commandes, la révision, les preuves, les modes historiques et les limites de portabilité. [Cartographie des écrits](docs/P1-C-LITERARY-AUDIT.md).
+[Novel Writing Toolkit](docs/providers/novel-writing-toolkit.md) — fournisseur littéraire autonome à `e5f8ca1` (correctif Windows), 7 capacités externes : workflow/EPUB, impact des révisions, mémoire narrative, annotation locale avec validation humaine, métriques/édition, livre audio et QA PDF. Le code reste dans son dépôt ; la fiche donne les commandes, la révision, les preuves, les modes historiques et les limites de portabilité. [Cartographie des écrits](docs/P1-C-LITERARY-AUDIT.md).
 
 ## Lots P1 livrés
 

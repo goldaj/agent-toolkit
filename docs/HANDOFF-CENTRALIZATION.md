@@ -151,3 +151,7 @@ Les commandes des profils locaux sont dans les guides aux SHA de fusion. Tous le
 ### Autonomie des contrôles
 
 Les huit filtres généraux du catalogue ont été retirés des workflows spécialisés. Les 21 étapes de téléchargement interprojets réparties dans sept workflows ont été supprimées. Voir [le contrat et les 17 commandes de comparaison disponibles localement](CI-AUTONOMY.md). Pour un changement littéraire, vérifier que les seuls contrôles GitHub sont les métadonnées du toolkit et, si la fiche change, le contrat littéraire. Ne jamais restaurer les anciens workflows pour reproduire une parité.
+
+### Fournisseur littéraire — révision pour Windows
+
+Le catalogue 0.11.2 conserve 43 capacités. Voir [le correctif et les preuves](providers/novel-writing-toolkit.md#portabilité-du-26-décembre-2026). Les profils littéraires peuvent désormais épingler `e5f8ca181169f61feebc2d13281212756246d1b8`. Aucun changement des révisions déjà adoptées par les autres projets.
