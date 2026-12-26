@@ -2,6 +2,8 @@
 
 ## Adoption du 26 décembre 2026
 
+[Deuxième vague](docs/HANDOFF-CENTRALIZATION.md#vague-2--jeux-mobile-et-web). Onze intégrations supplémentaires. Exception de production du site Laurent consignée. Catalogue inchangé.
+
 [Première vague terminée](docs/HANDOFF-CENTRALIZATION.md#vague-1-terminée-le-26-décembre-2026). Deux intégrations Moonrail, une Chess et une Bestiaire, sans changement de code central ni de version.
 
 ## Adoption des consommateurs — 2026-12-23

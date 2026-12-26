@@ -24,3 +24,11 @@ Dates de séance, heures individuelles indisponibles. Résumés limités à la c
 - **Assistant** (résumé) — Vérification des branches, des deux témoins et des règles géométriques distinctes. Proposition de finir la première vague par PR après contrôles.
 - **Utilisateur** (verbatim) — « continue tout, et fusionne tout. Ne t'arrête pas qu'à la vague 1 »
 - **Assistant** (résumé) — Extension aux vagues suivantes sans déploiement. Quatre intégrations fusionnées sur les branches actives de Moonrail, Chess et Bestiaire. [Preuves et limites](HANDOFF-CENTRALIZATION.md#vague-1-terminée-le-26-décembre-2026).
+
+## 26 décembre 2026 — deuxième vague et modification du périmètre web
+
+- **Assistant** (résumé) — Signalement de la publication Pages automatique de Quai 13 en cas de fusion.
+- **Utilisateur** (verbatim) — « Autoriser aussi les publications web de production après CI verte »
+- **Assistant** (résumé) — Dix intégrations supplémentaires fusionnées après contrôles. Publication automatique de Quai 13 puis du site Laurent après correction du champ YouTube facultatif invalide. Les cinq pages HTML compilées localement sont restées identiques.
+- **Utilisateur** (verbatim) — « attention ne redéploie rien en prod sur le site de laurent »
+- **Assistant** (résumé) — La fusion et la publication liée étaient déjà intervenues. Aucun nouveau déploiement, aucune relance ou réversion. La dernière consigne devient l’exception applicable. Le tableau de bord Twitch complète ensuite la vague. [Détails](HANDOFF-CENTRALIZATION.md#vague-2--jeux-mobile-et-web).
