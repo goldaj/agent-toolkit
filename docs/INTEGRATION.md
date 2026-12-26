@@ -45,3 +45,7 @@ Suivre le [contrat d’isolation et la procédure de parité](CI-AUTONOMY.md). L
 ## Recettes de la troisième vague
 
 Les [guides d’écriture, d’IA et de recherche](HANDOFF-CENTRALIZATION.md#vague-3--écriture-ia-et-recherche) détaillent les révisions et les écarts. Comparer les documents sur des entrées neutres. Pour les scores numériques, indiquer unités, tolérances, valeurs refusées et domaine de validité. Pour un fournisseur externe, conserver séparément son SHA et celui du catalogue. Un guide de choix d’outils sans témoin exécutable reste une référence documentaire.
+
+## Profil local de Jade
+
+Le [guide livré sur develop](https://github.com/goldaj/jade-vtuber/blob/133cddbb696646c8cd3aaf13304c944bbf135361/PROJECT_TOOLKIT.md) réunit sept comparaisons. Les tests de l’adaptateur utilisent uniquement des exemples locaux et des contrôles simulés. Seule la commande explicite de parité lit le commit épinglé dans un clone de confiance. Lors d’une évolution, conserver les tests négatifs sur la dérive des sources, les archives incomplètes ou altérées et les contrôles trop permissifs. Voir [les preuves et limites](HANDOFF-CENTRALIZATION.md#jade-sur-develop).

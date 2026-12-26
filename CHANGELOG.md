@@ -1,5 +1,9 @@
 # Changelog
 
+## Jade sur develop — 2026-12-26
+
+[Sept comparaisons locales](docs/HANDOFF-CENTRALIZATION.md#jade-sur-develop) portent le suivi à 25 consommateurs. Les deux CI restent autonomes. La version 0.11.3 et les 43 entrées du catalogue sont inchangées.
+
 ## Clôture documentaire de l’adoption — 2026-12-26
 
 [Passation des cinq vagues et des registres](docs/HANDOFF-CENTRALIZATION.md). Vingt-quatre consommateurs avec contrôles facultatifs, deux guides documentaires supplémentaires et relevés des projets spécifiques. La [procédure de parité](docs/CI-AUTONOMY.md) distingue les tests automatiques autonomes des comparaisons de provenance. Aucun changement de version.
