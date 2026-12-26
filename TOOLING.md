@@ -15,7 +15,7 @@ Point d'entrée fonctionnel : partir d'un besoin, choisir une compétence ou un 
 | Graphisme / animation | Découpe d'image en calques | [image-layer-extraction](skills/image-layer-extraction/SKILL.md) |
 | Graphisme / animation | Génération de PSD à calques | [layered-psd-generation](skills/layered-psd-generation/SKILL.md) |
 | Physique 2D | Simulation et rejeu | [2d-physics-simulation](skills/2d-physics-simulation/SKILL.md) |
-| Animation / QA | Mesures et comparaison synchronisée | [animation-quality-testing](skills/animation-quality-testing/SKILL.md) |
+| Animation / QA | Mesures de maillage, chaînes articulées et comparaison synchronisée | [animation-quality-testing](skills/animation-quality-testing/SKILL.md) |
 | IA / mesures | Benchmark de production IA | [ai-production-benchmark](skills/ai-production-benchmark/SKILL.md) |
 
 Les cinq bundles restent autoportants dans `skills/` pour préserver leur distribution, interfaces, tests et qualité. [Preuves historiques et limites](docs/PORTABLE-SKILLS.md). Le [validateur GOLD-R&D](scripts/validate-experiment.py) et les contrôles du catalogue sont des outils transversaux de maintenance ; les lire avant usage. Les futures capacités métier indépendantes seront classées sous [tools/](tools/README.md) et reliées aux skills, sans dupliquer les implémentations.
@@ -38,7 +38,7 @@ Web : [sept contrôles existants de QA locale](tools/web-qa/README.md) — Site 
 
 ## Fournisseurs autonomes
 
-[VTube Physics Lab](https://github.com/goldaj/vtube-physics-lab/tree/3b809a09092aa3f20094a37583977233569b8b96) — atelier spécialisé Live2D, patrons, rigging, simulations et recherche. Le Lab reste dans son propre dépôt ; on référence ses outils et on extrait seulement des composants réellement génériques, autorisés et indépendants, lorsque leur qualité peut être préservée. La documentation de parité des cinq bundles déjà extraits reste la référence. Aucun modèle, asset privé, configuration ou SDK n'est importé par ce catalogue.
+[VTube Physics Lab](https://github.com/goldaj/vtube-physics-lab/tree/cfa0b4cf6e753e72d17584ce3836f43fb82e6b53) — atelier spécialisé Live2D, patrons, rigging, simulations et recherche. Le [parcours de gestuelle](skills/live2d-runtime-tooling/SKILL.md#gestuelle-bras-et-manches) relie `gesture_lab.py trace` à `inspect.mjs --chain`. Le Lab reste dans son propre dépôt ; on référence ses outils et on extrait seulement des composants réellement génériques, autorisés et indépendants, lorsque leur qualité peut être préservée. La documentation de parité des cinq bundles déjà extraits reste la référence. Aucun modèle, asset privé, configuration ou SDK n'est importé par ce catalogue.
 
 [Novel Writing Toolkit](docs/providers/novel-writing-toolkit.md) — fournisseur littéraire autonome à `e5f8ca1` (correctif Windows), 7 capacités externes : workflow/EPUB, impact des révisions, mémoire narrative, annotation locale avec validation humaine, métriques/édition, livre audio et QA PDF. Le code reste dans son dépôt ; la fiche donne les commandes, la révision, les preuves, les modes historiques et les limites de portabilité. [Cartographie des écrits](docs/P1-C-LITERARY-AUDIT.md).
 

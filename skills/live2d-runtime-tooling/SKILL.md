@@ -1,8 +1,19 @@
 ---
 name: live2d-runtime-tooling
-description: "Réutiliser les deux outils locaux d'export motion3 et de contrôle structurel d'un modèle Live2D, à partir de clés et fichiers autorisés."
+description: "Orienter la création et la comparaison de gestes articulés ou réutiliser les outils locaux d'export motion3 et de contrôle structurel d'un modèle Live2D, à partir de clés et fichiers autorisés."
 ---
 # Export et contrôle de livraison Live2D
+
+## Gestuelle, bras et manches
+
+Pour un geste de corps, utiliser le fournisseur autonome [VTube Physics Lab](https://github.com/goldaj/vtube-physics-lab/blob/cfa0b4cf6e753e72d17584ce3836f43fb82e6b53/skills/live2d-gesture/SKILL.md) à la révision du catalogue. Depuis sa racine, produire une démo anonyme, puis une trajectoire en pixels.
+
+```sh
+python tools/wardrobe/gesture_lab.py demo --articulated -o "$WORK/demo"
+python tools/wardrobe/gesture_lab.py trace --bundle "$WORK/demo/bundle.json" --clip lift --step 20 -o "$WORK/bras.json"
+```
+
+Ouvrir `studio.html` et comparer les interpolations. Pour comparer deux paquets aux mêmes instants, transmettre leurs traces à [animation-quality-testing](../animation-quality-testing/SKILL.md) avec `--chain R.shoulder,R.elbow,R.wrist`. Le consommateur vérifie le contact de la main, la peau et chaque catégorie de manche aux mêmes instants dans son lecteur. Conserver les preuves privées hors Git. La démo autonome ne demande aucun modèle sous licence.
 
 ## Choisir les outils existants
 

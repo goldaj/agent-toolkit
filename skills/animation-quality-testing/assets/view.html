@@ -47,7 +47,7 @@ p{color:#365661}
 <script>
 'use strict';
 const byId=id=>document.getElementById(id);
-const {traces,unit,columns}=JSON.parse(byId('data').textContent);
+const {traces,unit,columns,chain}=JSON.parse(byId('data').textContent);
 const order=Math.random()<.5?[0,1]:[1,0];
 const contexts=Array.from(document.querySelectorAll('canvas'),el=>el.getContext('2d'));
 const frames=traces[0], slider=byId('frame');
@@ -87,6 +87,14 @@ function draw(ctx,trace,index){
       if(i>columns){ctx.moveTo(...points[i-columns-1]);ctx.lineTo(...points[i]);}
     }
     ctx.stroke();
+  }
+  if(chain){
+    const [root,joint,tip]=chain;
+    ctx.save();
+    ctx.strokeStyle='#c9712c';ctx.lineWidth=7;
+    ctx.beginPath();ctx.moveTo(...points[root]);
+    ctx.lineTo(...points[joint]);ctx.lineTo(...points[tip]);ctx.stroke();
+    ctx.restore();
   }
   for(const p of points){ctx.beginPath();ctx.arc(...p,columns?4:12,0,Math.PI*2);ctx.fill();}
   ctx.strokeStyle='#ce6224';ctx.lineWidth=5;
