@@ -35,3 +35,5 @@ Pour tout changement de portée générique dans un projet, ouvrir une contribut
 ## Recettes de la première vague
 
 Les [guides par révision](HANDOFF-CENTRALIZATION.md#vague-1-terminée-le-26-décembre-2026) montrent trois variantes supplémentaires. Moonrail ajoute un profil à une recette navigateur en conservant tous les seuils locaux. Chess compare les agrégats d’un historique fourni explicitement. Bestiaire vérifie le budget théorique du catalogue sans charger le simulateur. Séparer chaque capacité lorsque les témoins ou les retours arrière diffèrent.
+
+[Deuxième vague](HANDOFF-CENTRALIZATION.md#vague-2--jeux-mobile-et-web). Quand un projet n’a aucun témoin équivalent, indiquer les contrôles ajoutés et les mutations refusées. Distinguer vérification statique, comparaison synthétique, CI de compilation et validation sur matériel.

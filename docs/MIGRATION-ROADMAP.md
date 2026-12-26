@@ -70,3 +70,5 @@ Un lot se termine sur develop, est validé en tests et revue, publié sur main, 
 ## Adoption vérifiée le 26 décembre 2026
 
 [Première vague](HANDOFF-CENTRALIZATION.md#vague-1-terminée-le-26-décembre-2026) terminée avec cinq consommateurs et six intégrations. Moonrail a adopté le placement et l’audit des decks, Chess l’agrégation des rencontres, Bestiaire le budget des cartes. Les inventaires initiaux restent datés.
+
+[Deuxième vague](HANDOFF-CENTRALIZATION.md#vague-2--jeux-mobile-et-web) avec onze consommateurs supplémentaires. Glitch Runner reste autonome. Consulter les restrictions actualisées en tête de passation.
