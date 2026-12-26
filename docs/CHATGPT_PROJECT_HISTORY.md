@@ -39,3 +39,8 @@ Dates de séance, heures individuelles indisponibles. Résumés limités à la c
 - **Utilisateur** (verbatim) — « Oui, autoriser ces lectures CI uniquement »
 - **Utilisateur** (résumé) — Demande ensuite pourquoi une référence littéraire entraînerait ces contrôles, exige l’autonomie du toolkit et la correction de ce couplage.
 - **Assistant** (résumé) — Les filtres de chemins du toolkit sélectionnaient tous les domaines sur une modification du catalogue. Aucun workflow de Jade n’était déclenché. Séparation avant envoi du changement littéraire, suppression des accès automatiques aux dépôts de projets et conservation des [preuves de provenance](CI-AUTONOMY.md).
+
+## 26 décembre 2026 — catalogue autonome
+
+- **Utilisateur** (résumé) — Demande de corriger toutes les dépendances implicites à d’autres dépôts.
+- **Assistant** (résumé) — [PR nº 5](https://github.com/goldaj/agent-toolkit/pull/5) fusionnée. L’audit des scripts, manifests et tests est complété par un essai du toolkit exporté seul. Les sept références littéraires évoluent ensuite dans le catalogue et son guide, sans importer ni exécuter de code du fournisseur.

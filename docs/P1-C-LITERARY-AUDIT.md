@@ -39,3 +39,7 @@ Restent hors recette : moteur Kokoro réel (qualité de la voix, prononciation, 
 ## État et limites
 
 Cartographie du corpus GitHub accessible ; aucune lecture des manuscrits ou recettes sur les véritables œuvres. Aucun changement de dépôt consommateur ; pas de suppression des scripts historiques. Les candidats doivent être validés en équivalence et intégrés dans Novel Writing Toolkit, puis référencés ici. Le fournisseur possède désormais les outils audio et PDF généralisés ; la référence ne vaut pas validation d'un usage réel ni migration des consommateurs.
+
+## Portabilité du 26 décembre 2026
+
+[PR du fournisseur nº 11](https://github.com/goldaj/novel-writing-toolkit/pull/11) fusionnée en [e5f8ca1](https://github.com/goldaj/novel-writing-toolkit/tree/e5f8ca181169f61feebc2d13281212756246d1b8). Les sept références externes suivent ensemble cette révision. La précédente `91a4cf91f6738fc6d67cfa87d568a305a479c660` reste la référence historique de P1-C.2 et le point de retour. Sous Windows, deux échecs sur 94 tests ont motivé la correction. Les profils reconnaissent désormais les titres CRLF sans changer les octets ni leur empreinte. Les documents PDF sont fermés même après rejet d’une paire de pages. [CI avec dépendances](https://github.com/goldaj/novel-writing-toolkit/actions/runs/51977778799) et 96 tests locaux réussis avec Python 3.11, FFmpeg, ffprobe et les dépendances éditoriales. Uniquement des exemples neutres, sans modèle réel, prépresse ni recette d’une œuvre.

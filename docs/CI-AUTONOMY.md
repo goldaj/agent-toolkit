@@ -143,3 +143,7 @@ node tools/web-qa/asset-manifest/tests/compare_source.cjs .p3-source/fishinggame
 python -B tools/web-qa/asset-inventory/tests/compare_source.py .p3-source/jade/tools/jade_art_asset_audit.py
 python -B tools/web-qa/pwa-manifest/tests/compare_source.py .p3-source/jade/tests/test_jade_botanical_ui.py
 ```
+
+## Vérification du 26 décembre 2026
+
+[Correction nº 5](https://github.com/goldaj/agent-toolkit/pull/5). Les dix workflows ont réussi sur la PR et sur develop. Vérification distincte à partir de `git archive` de `023ddf2` sans .git, avec un environnement Python 3.11.1 neuf et Node 24.22.3. Dépendances publiques installées avant les tests. Protocoles Git désactivés et variables de chemins des toolkits absentes durant les tests. Les 50 tests portables et les trois contrôles d’isolation passent. Parmi les tests des outils, 117 Python et 43 Node réussissent. Quatre essais de liens symboliques sont ignorés sous Windows faute de prise en charge locale. Les workflows correspondants sous Linux sont verts. L’empreinte du moteur de récit correspond à la référence. Aucun sous-module, paquet Git lié à un dépôt de projet ou récupération automatique de projet trouvé.
