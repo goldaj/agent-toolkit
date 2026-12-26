@@ -1,5 +1,11 @@
 # Index des échanges sur Agent Toolkit
 
+## 26 décembre 2026 · Coiffures souples
+
+- **Propriétaire** — Demande des mèches plus libres et la réutilisation ou la création d’un outil pour les coiffures. Précise le suivi de la tête en rotation. La demande antérieure d’entretenir les outils communs et la documentation s’applique.
+- **Assistant** — Identifie les primitives de mesure dans le Toolkit et de montage chez le fournisseur. Étend la lecture des traces existantes pour séparer déplacement du parent et flexion de la pointe. Référence le nouveau parcours local du Lab.
+- **Portée** — Synthèse du fil accessible. Pas de transcription d’heures non garanties, de médias, de traces privées ou de sorties brutes. [Vérifications](../CHANGELOG.md).
+
 ## 26 décembre 2026 · Mesure des gestes
 
 - **Propriétaire** — Demande de créer ou mettre à jour les logiciels, outils et skills réutilisables et de documenter le montage des bras et des vêtements.
