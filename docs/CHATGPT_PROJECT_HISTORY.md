@@ -1,5 +1,11 @@
 # Index des échanges sur Agent Toolkit
 
+## 26 décembre 2026 · Mesure des gestes
+
+- **Propriétaire** — Demande de créer ou mettre à jour les logiciels, outils et skills réutilisables et de documenter le montage des bras et des vêtements.
+- **Assistant** — Étend le comparateur des trajectoires et son lecteur HTML, actualise le [pointeur vers le Lab](../TOOLING.md) et les deux guides de travail. Le Lab fournit une trace compatible. L’animation de chaque personnage et les contrôles de rendu restent dans les dépôts qui les produisent.
+- **Couverture** — Synthèse des demandes et interventions de cette séance, sans heure individuelle fiable. Les captures, les traces de production et les réglages privés sont exclus. [Essais et limites](../CHANGELOG.md).
+
 ## Couverture
 
 L'index débute avec la reprise du 23 décembre 2026. La [passation P1–P3](HANDOFF-CENTRALIZATION.md), le [changelog](../CHANGELOG.md) et les commits antérieurs décrivent des décisions et des réalisations. Ils ne constituent pas une transcription. Aucun journal antérieur retrouvé dans les branches consultées, aucun export de conversation antérieure disponible ici. Les résumés distinguent les rôles et gardent les décisions successives. Dates de séance uniquement lorsque l'heure des messages manque. Secrets, identifiants privés, sorties brutes et données des projets exclus.

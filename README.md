@@ -49,7 +49,7 @@ Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.m
 - [image-layer-extraction](skills/image-layer-extraction/SKILL.md) — Séparer les régions d’un PNG transparent et vérifier leur recomposition
 - [layered-psd-generation](skills/layered-psd-generation/SKILL.md) — Assembler et relire un PSD éditable à partir de calques positionnés
 - [2d-physics-simulation](skills/2d-physics-simulation/SKILL.md) — Rejouer le suivi de points 2D avec inertie et amortissement
-- [animation-quality-testing](skills/animation-quality-testing/SKILL.md) — Comparer des mouvements synchronisés et contrôler un maillage
+- [animation-quality-testing](skills/animation-quality-testing/SKILL.md) — Comparer des mouvements synchronisés, suivre trois articulations et contrôler un maillage
 - [ai-production-benchmark](skills/ai-production-benchmark/SKILL.md) — Mesurer un lot, le cache et son coût estimé à qualité comparable
 
 ## Outils Live2D généralisés

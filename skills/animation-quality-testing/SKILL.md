@@ -1,6 +1,6 @@
 ---
 name: animation-quality-testing
-description: "Détecter glissements, inversions et étirements d’un maillage 2D, mesurer les erreurs de suivi, contrôler une régression ou comparer deux animations synchronisées dans une vue hors ligne. Accepte les trajectoires de points et grilles rectangulaires horodatées."
+description: "Détecter glissements, inversions et étirements d’un maillage 2D, mesurer une chaîne articulée et ses erreurs de suivi, contrôler une régression ou comparer deux animations synchronisées dans une vue hors ligne. Accepte les trajectoires de points et grilles rectangulaires horodatées."
 ---
 
 # Mesurer et comparer des animations 2D
@@ -44,6 +44,18 @@ Choisir des chemins neufs. La redirection shell remplace un rapport existant. L�
 Ouvrir la page autonome dans un navigateur. Les deux panneaux partagent le même temps et la même échelle, avec l’axe Y vers le bas. Pour 32 points au plus, le trait montre les 300 dernières millisecondes, dans la limite de 80 intervalles. L’ordre des panneaux est tiré au sort à chaque ouverture. Noter la préférence, l’égalité éventuelle et l’instant du défaut avant de révéler les noms. La page contient les coordonnées et ne conserve aucun vote. Ce contrôle géométrique ne mesure ni les textures ni les occultations. Pour comparer des rendus vidéo, le [lecteur spécialisé du Lab](https://github.com/goldaj/vtube-physics-lab/blob/9e200c04ff2b81ef618a0d1ee91c34309dde8b97/experiments/hiver-v57/README.md) requiert une planche vidéo synchronisée au format de l’étude.
 
 ## Interpréter le rapport
+
+### Comparer un bras ou une jambe
+
+Choisir trois identifiants de `motion-2d/v1` dans l’ordre racine, articulation, extrémité. Utiliser une pose initiale dont les deux segments sont visibles. Échantillonner aux mêmes instants dans le même espace. La vue relie les trois points choisis dans les deux panneaux.
+
+```sh
+node scripts/inspect.mjs apres.json --compare avant.json --chain R.shoulder,R.elbow,R.wrist --view bras.html
+```
+
+Le bloc facultatif `chain` contient `candidate` et `baseline`. Pour `root`, `joint`, `tip`, lire la distance parcourue, la vitesse maximale en unités/s, le milieu de son premier intervalle en ms et le pic d’accélération en unités/s². La vitesse utilise le déplacement entre deux images. L’accélération tient compte des changements de direction et du temps entre milieux d’intervalles. Une articulation immobile n’a pas d’instant de pic. Avec deux images l’accélération reste inconnue.
+
+Pour `proximal` et `distal`, lire les longueurs projetées par rapport à la première image et le premier instant du minimum. Une main qui vient vers la caméra raccourcit normalement la projection. Examiner au ralenti le passage au raccourci maximal, les poses de contact et le retour. Les mesures dépendent de la cadence et du repère choisis. Elles n’évaluent ni l’anatomie ni les vêtements. Sans `--chain`, le rapport conserve son contrat précédent.
 
 Lire `metrics` pour la candidate, `referenceMetrics` pour l’autre version et `delta` pour les écarts. Examiner `samples` à l’instant du maximum et sur les images adjacentes.
 

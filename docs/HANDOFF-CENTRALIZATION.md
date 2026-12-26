@@ -1,5 +1,7 @@
 # Passation Codex — centralisation des outils Goldaj
 
+**26 décembre · Gestuelle.** Le [guide Live2D](../skills/live2d-runtime-tooling/SKILL.md) relie le fournisseur à la comparaison de trois articulations en local. Trajectoires en `motion-2d/v1`, sans SDK dans ce dépôt. Les révisions d’extractions antérieures restent historiques.
+
 Ouverture le 23 décembre 2026. Mise à jour le 26 décembre 2026. Destinataires : Codex, ChatGPT et tout agent reprenant ce chantier.
 
 ## Reprendre ici
@@ -19,7 +21,7 @@ La centralisation P1–P3 est livrée. Le présent document est le point de repr
 - 34 skills, 43 entrées catalogue (35 disponibles en local, 8 externes), 5 bundles portables historiques conservés. [Catalogue](../catalog/capabilities.json), [TOOLING](../TOOLING.md), [arborescence](../tools/README.md).
 - 44 dépôts cartographiés, y compris répertoires de jeux/prototypes et ouvrages dans les dépôts génériques ; qualification partielle pour cinq dépôts dont la sauvegarde exclue. [Inventaire](REPOSITORY-MAP.md).
 - Les outils spécifiques, ressources, paramètres et données métier restent dans leurs projets. Les changements de centralisation P1–P3 ont été concentrés dans Agent Toolkit, sauf la généralisation P1-C.2 effectuée dans son fournisseur canonique Novel Writing Toolkit ; aucun dépôt **consommateur** migré ni produit déployé.
-- Les deux fournisseurs autonomes restent les sources de vérité de leur code : VTube Physics Lab (`3b809a09092aa3f20094a37583977233569b8b96`) et [Novel Writing Toolkit](providers/novel-writing-toolkit.md) (`91a4cf91f6738fc6d67cfa87d568a305a479c660`). Références historiques à revérifier, jamais de copie intégrale dans le toolkit.
+- Les deux fournisseurs autonomes restent les sources de vérité de leur code : VTube Physics Lab (`cfa0b4cf6e753e72d17584ce3836f43fb82e6b53`) et [Novel Writing Toolkit](providers/novel-writing-toolkit.md) (`91a4cf91f6738fc6d67cfa87d568a305a479c660`). Références historiques à revérifier, jamais de copie intégrale dans le toolkit.
 - Consigne propriétaire : généraliser l'existant, conserver sa qualité. Les idées nouvelles sont au backlog des audits ; ne pas les développer sans décision explicite. Favoriser les tests locaux reproductibles et les contrôles CI existants plutôt que des invocations de modèles ou des campagnes coûteuses.
 
 ## Ce qui a été fait (preuves, pas promesses)
