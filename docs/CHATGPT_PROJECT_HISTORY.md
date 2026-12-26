@@ -62,3 +62,10 @@ Extraits et synthèses du fil accessible, dans l’ordre des décisions, sans he
 - **Assistant** (résumé) — Exception appliquée au seul laboratoire d’inférence. Deux CI réussies sur main. Contrôle des CSV de recherche. Pour TRAME, signalement du rejet de l’arbre entier par le garde local malgré la validation des huit fichiers modifiés.
 - **Utilisateur** (verbatim) — « Oui, publier uniquement les fichiers vérifiés via GitHub »
 - **Assistant** (résumé) — Huit fichiers vérifiés dans la PR TRAME, garde conservé, contrôles verts avant et après fusion. Vérification du témoin majoritaire. Revues documentaires des cas sensibles autorisés et des données, puis des registres. Dans l’incubateur, conservation à l’identique des trois documents de l’idée devenue projet. [Passation et preuves](HANDOFF-CENTRALIZATION.md#reprendre-ici). Aucune relance du site de Laurent après la précision du propriétaire.
+
+## 26 décembre 2026 — Jade rejoint les consommateurs
+
+Suite du fil accessible après la première clôture. Les échanges techniques intermédiaires sont résumés, sans heures individuelles disponibles. Les exclusions précédentes restent consignées dans leur ordre d’origine.
+
+- **Utilisateur** (verbatim) — « J'ai terminé de travailler avec Jade, tu peux l'intégrer maintenant »
+- **Assistant** (résumé) — Vérification des travaux récents et intégration des contrôles existants dans le seul dépôt applicatif de Jade, sur develop. [PR nº 82](https://github.com/goldaj/jade-vtuber/pull/82) fusionnée après six contrôles verts. Conservation des deux CI autonomes. Aucun changement de main chez Jade, redémarrage, offre Android ou intervention sur Aincrad ou le site de Laurent. [Détail et limites](HANDOFF-CENTRALIZATION.md#jade-sur-develop).

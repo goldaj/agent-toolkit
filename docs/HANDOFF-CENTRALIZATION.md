@@ -4,11 +4,11 @@ Ouverture le 23 décembre 2026. Mise à jour le 26 décembre 2026. Destinataires
 
 ## Reprendre ici
 
-**Les cinq vagues et les registres ont été traités le 26 décembre 2026.** Les [cinq premiers consommateurs](#vague-1-terminée-le-26-décembre-2026), les [onze suivants](#vague-2--jeux-mobile-et-web) et les [huit nouveaux profils de la vague 3](#vague-3--écriture-ia-et-recherche) portent le total à **24 dépôts consommateurs**. Les deux pilotes sont inclus. Books Prototypes et Projects Incubator ont reçu des guides documentaires et sont comptés séparément. Glitch Runner conserve ses contrôles natifs. Voir les [audits en lecture seule](#vagues-4-et-5), les [registres](#registres) et la [procédure de reprise](#reprise-après-adoption).
+**Les cinq vagues et les registres ont été traités le 26 décembre 2026.** Les [cinq premiers consommateurs](#vague-1-terminée-le-26-décembre-2026), les [onze suivants](#vague-2--jeux-mobile-et-web) et les [huit nouveaux profils de la vague 3](#vague-3--écriture-ia-et-recherche) représentent 24 dépôts avec les deux pilotes. L’intégration complémentaire de [Jade sur develop](#jade-sur-develop) porte le total à **25 dépôts consommateurs**. Books Prototypes et Projects Incubator ont reçu des guides documentaires et sont comptés séparément. Glitch Runner conserve ses contrôles natifs. Voir les [audits en lecture seule](#vagues-4-et-5), les [registres](#registres) et la [procédure de reprise](#reprise-après-adoption).
 
 Le référentiel reste en **0.11.3** avec 43 entrées. Le code de cette version est figé à [`e5041c1`](https://github.com/goldaj/agent-toolkit/commit/e5041c177f31f4f46d03eabd664e2c9ba9bf826f). Les révisions plus anciennes restent valides pour les profils qui les ont testées. Les tableaux contiennent les SHA de départ, les guides de reproduction, les preuves et les limites.
 
-**Ne toucher ni à Jade ni à Aincrad. La [CI autonome](CI-AUTONOMY.md) remplace les anciennes lectures de références externes. La permission ponctuelle de lecture CI ne vaut pas pour des comparaisons locales. Ne plus redéployer le site de Laurent en production.** Cette dernière consigne prévaut sur l’autorisation antérieure des publications web après CI verte. Voir l’historique de la vague 2 avant toute intervention. Aucune autre livraison implicite.
+**Aincrad reste exclu. Ne plus redéployer le site de Laurent en production.** Cette dernière consigne prévaut sur l’autorisation antérieure des publications web après CI verte. Voir l’historique de la vague 2 avant toute intervention. Aucune autre livraison implicite. La levée ultérieure de l’exclusion de Jade couvre cette intégration locale sur develop. Conserver la [CI autonome](CI-AUTONOMY.md) dans les deux sens.
 
 ## État historique à la fin de la centralisation
 
@@ -195,7 +195,7 @@ Les ouvrages et le tutoriel Mini LLM épinglent [0.11.2](https://github.com/gold
 
 ### Vagues 4 et 5
 
-Relevés en lecture seule aux révisions indiquées. Jade et Aincrad ont été laissés entièrement hors de cette passe. Les dépôts de la ligne « Hors périmètre » du plan initial restent exclus.
+Relevés en lecture seule aux révisions indiquées. Jade et Aincrad étaient exclus de la première passe. Seule [Jade](#jade-sur-develop) a ensuite été intégrée sur demande. Les dépôts de la ligne « Hors périmètre » du plan initial restent exclus.
 
 | Référence | Ce qui reste local | Décision |
 |---|---|---|
@@ -206,6 +206,28 @@ Relevés en lecture seule aux révisions indiquées. Jade et Aincrad ont été l
 | [btc-historical-data `db9793b`](https://github.com/goldaj/btc-historical-data/tree/db9793b75cedaf7275636782f3c0259ae589563b) | Référence `btcusd-bitstamp-2010-2026-reference-v1`, 16 fichiers CSV compressés et trois CSV selon le manifeste | Distinguer clôtures indicatives quotidiennes du 18 juillet 2010 au 17 août 2011 et OHLCV Bitstamp ensuite jusqu’au 30 juin 2026. Conserver ce découpage et les empreintes du manifeste. |
 
 Les deux inventaires de données s’appuient sur les documents existants. Aucun téléchargement de série, nouveau calcul de somme de contrôle des données, rapprochement ou changement de schéma.
+
+### Jade sur develop
+
+[PR nº 82](https://github.com/goldaj/jade-vtuber/pull/82) fusionnée sur `develop` depuis [`cda0aa5`](https://github.com/goldaj/jade-vtuber/commit/cda0aa5469776d69426a6939f84225756183a7fb) vers [`133cddb`](https://github.com/goldaj/jade-vtuber/commit/133cddbb696646c8cd3aaf13304c944bbf135361). [Guide de reproduction et retour arrière](https://github.com/goldaj/jade-vtuber/blob/133cddbb696646c8cd3aaf13304c944bbf135361/PROJECT_TOOLKIT.md) · [Journal et passation de Jade](https://github.com/goldaj/jade-vtuber/blob/133cddbb696646c8cd3aaf13304c944bbf135361/docs/operations/handoffs/2026-12-26-codex-toolkit.md). La branche temporaire a été supprimée après vérification de l’ascendance et de l’identité de l’arbre. Seules `main` et `develop` restent, `main` à `3735007`.
+
+Décision du 26 décembre 2026 après la première clôture. Le propriétaire a levé l’exclusion de Jade pour son intégration. Aincrad reste exclu et l’interdiction de redéployer le site de Laurent demeure. Le profil de Jade fonctionne sur demande avec un clone de confiance d’Agent Toolkit 0.11.3 [`e5041c1`](https://github.com/goldaj/agent-toolkit/commit/e5041c177f31f4f46d03eabd664e2c9ba9bf826f). Les deux CI gardent leur autonomie. Les dix fichiers source de Jade sont contrôlés par empreinte avant comparaison, sans réintroduire de lecture de projet tiers par les workflows.
+
+| Capacité | Résultat observé | Limite |
+|---|---|---|
+| `live2d-generic-tooling` | 16 exports de courbes identiques, neuf verdicts concordants sur paquets fictifs | Ni export de production ni revue du rendu natif. Le guide de gestuelle de Jade conserve sa propre référence à l’atelier externe. |
+| `ar-synthetic-camera` | Cinq images de sol, dix expositions de pièce et poses identiques. Une altération d’un pixel détectée dans chacun des deux simulateurs sur copies temporaires. | Pas de caméra physique. Les tests de suivi restent dans Jade. |
+| `mobile-apk-release-qa` | L’original passe. Le membre absent ou modifié échoue dans les deux contrôles. | Archive ZIP fictive. Conserver les protections natives contre les fichiers privés et les vérifications du modèle et des gestes. |
+| `ai-turn-latency-usage` | Sept tours simulés avec fenêtres de 1, 2 et 128 échantillons | Aucun appel à un modèle ou journal réel. |
+| `ai-retrieval-evaluation` | Quatre cas de classement synthétiques identiques | Aucune lecture de la mémoire, aucun lancement d’expérience. |
+| `web-asset-duplicate-inventory` | Trois états d’une arborescence fictive identiques | Aucun déplacement de ressource. |
+| `web-pwa-manifest-contract` | Six verdicts synthétiques concordants. Palette, en-tête du splash et icônes de 192 et 512 px vérifiés sur le projet actuel. | Le profil ajoute les tailles déclarées des trois icônes. La suppression de celle de 512 px sur copie est bien refusée. |
+
+**Contre-vérification.** Sous Windows, les 26 tests Python historiques et six suites JavaScript passent avant et après intégration. Cinq nouveaux tests du profil portent le total Python ciblé à 31. Le contrôle natif des ressources a examiné 483 fichiers, trois paquets et 102 références sans erreur. Vérification des sept comparaisons dans l’environnement Python de Jade et refus d’un clone incorrect. Aucun transfert du référentiel privé dans le dépôt public.
+
+Jade reste sur `develop`. Les cinq commits qui précédaient le profil depuis `main` ne sont pas promus. Aucun redémarrage, changement d’APK, de modèle, de configuration ou de workflow. Les essais physiques des gestes et des sous-titres gardent leur suivi dans Jade. Pour revenir aux seuls contrôles natifs, omettre la commande facultative. Avant de modifier les empreintes, rejouer les témoins et documenter les écarts.
+
+**CI de la PR.** Les six contrôles passent. [Tests et exports isolés](https://github.com/goldaj/jade-vtuber/actions/runs/51985427766) avec 1 531 tests par système sur le dépôt complet, dont 10 ignorés sous Linux et 9 sous Windows. Les exports partiels comptent 1 518 tests, dont 31 et 30 ignorés respectivement. [Suite économique hors ligne](https://github.com/goldaj/jade-vtuber/actions/runs/51985427763) et [historique](https://github.com/goldaj/jade-vtuber/actions/runs/51985427740) verts. Après fusion, consulter les [tests de develop](https://github.com/goldaj/jade-vtuber/actions/runs/51986297551) et le [contrôle de l’historique](https://github.com/goldaj/jade-vtuber/actions/runs/51986297527).
 
 ### Registres
 

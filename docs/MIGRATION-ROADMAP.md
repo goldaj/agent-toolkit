@@ -77,4 +77,4 @@ Un lot se termine sur develop, est validé en tests et revue, publié sur main, 
 
 [0.11.3](P2-A-MOBILE-QA-AUDIT.md#parité-pwa-du-26-décembre-2026) corrige l’extraction JS embarquée avant adoption PWA.
 
-**Clôture des cinq vagues et des registres.** Les [résultats du 26 décembre](HANDOFF-CENTRALIZATION.md#reprendre-ici) couvrent 24 consommateurs, deux projets documentaires et les relevés en lecture seule. La mise en commun de séries de données, l’effacement d’outils historiques et les validations de terrain restent des décisions distinctes. Les comparaisons de provenance sont [locales et facultatives](CI-AUTONOMY.md).
+**Clôture des cinq vagues et des registres.** Les [résultats du 26 décembre](HANDOFF-CENTRALIZATION.md#reprendre-ici) couvrent 25 consommateurs après [intégration de Jade](HANDOFF-CENTRALIZATION.md#jade-sur-develop), deux projets documentaires et les relevés en lecture seule. La mise en commun de séries de données, l’effacement d’outils historiques et les validations de terrain restent des décisions distinctes. Les comparaisons de provenance sont [locales et facultatives](CI-AUTONOMY.md).
