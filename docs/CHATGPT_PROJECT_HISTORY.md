@@ -15,3 +15,12 @@ Les consignes en vigueur se trouvent dans [AGENTS.md](../AGENTS.md). Le [suivi d
 - **Assistant** (résumé) — Signalement des deux constructions automatiques d’APK non signé de Fishinggame et demande du périmètre autorisé avant ouverture de la PR.
 - **Utilisateur** (verbatim) — « Autoriser les deux builds de CI et fusionner si tout passe ».
 - **Assistant** (résumé) — Les compteurs concordent sur 504 cartes. La PR a été fusionnée après succès du contrôle des cartes et du premier build. Le second build sur main est réussi. Aucune signature ou diffusion. [Suivi](HANDOFF-CENTRALIZATION.md#suivi-et-critères-de-fin).
+
+## 26 décembre 2026 — reprise et extension
+
+Dates de séance, heures individuelles indisponibles. Résumés limités à la centralisation, sans identifiants privés ni données des projets.
+
+- **Utilisateur** (résumé) — Vérifier l’existant après lecture des consignes. Reprendre par Moonrail avec le placement puis l’équilibrage séparément, conserver le seuil natif de 2 px et documenter pour les humains et les agents. Exclure Jade et Aincrad en activité.
+- **Assistant** (résumé) — Vérification des branches, des deux témoins et des règles géométriques distinctes. Proposition de finir la première vague par PR après contrôles.
+- **Utilisateur** (verbatim) — « continue tout, et fusionne tout. Ne t'arrête pas qu'à la vague 1 »
+- **Assistant** (résumé) — Extension aux vagues suivantes sans déploiement. Quatre intégrations fusionnées sur les branches actives de Moonrail, Chess et Bestiaire. [Preuves et limites](HANDOFF-CENTRALIZATION.md#vague-1-terminée-le-26-décembre-2026).

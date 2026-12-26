@@ -73,3 +73,7 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 - Données et mesures : Market Data Library, BTC Historical Data et consommateurs de recherche.
 
 Voir [le plan priorisé](MIGRATION-ROADMAP.md) et [la passation Codex et le suivi d'adoption](HANDOFF-CENTRALIZATION.md). Les modifications autorisées au cadrage se limitent à Agent Toolkit.
+
+## Adoption vérifiée le 26 décembre 2026
+
+[Première vague](HANDOFF-CENTRALIZATION.md#vague-1-terminée-le-26-décembre-2026) terminée avec cinq consommateurs et six intégrations. Moonrail a adopté le placement et l’audit des decks, Chess l’agrégation des rencontres, Bestiaire le budget des cartes. Les inventaires initiaux restent datés.

@@ -31,3 +31,7 @@ Les deux projets gardent la commande historique et n’exigent aucun jeton de CI
 ## Remonter les améliorations
 
 Pour tout changement de portée générique dans un projet, ouvrir une contribution centrale suivant [CONTRIBUTING-TOOLKIT.md](CONTRIBUTING-TOOLKIT.md) : source et SHA, licence, interfaces, tests de compatibilité, documentation, changelog, catalogue, preuve et stratégie d'adoption. Attendre la publication validée puis mettre à jour le SHA dans le consommateur avec son accord. Les changements métier propres au projet restent locaux.
+
+## Recettes de la première vague
+
+Les [guides par révision](HANDOFF-CENTRALIZATION.md#vague-1-terminée-le-26-décembre-2026) montrent trois variantes supplémentaires. Moonrail ajoute un profil à une recette navigateur en conservant tous les seuils locaux. Chess compare les agrégats d’un historique fourni explicitement. Bestiaire vérifie le budget théorique du catalogue sans charger le simulateur. Séparer chaque capacité lorsque les témoins ou les retours arrière diffèrent.
