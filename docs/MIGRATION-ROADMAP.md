@@ -66,3 +66,7 @@ Lots P1–P3 de centralisation livrés ; le pilote exact-match est [intégré su
 ## Règle de livraison de chaque lot
 
 Un lot se termine sur develop, est validé en tests et revue, publié sur main, et develop est resynchronisé à la version publiée sans écraser un changement concurrent. Mettre à jour [le catalogue](../TOOLING.md), [la contribution](CONTRIBUTING-TOOLKIT.md), les preuves et le changelog. L'adoption par chaque projet est une PR séparée, avec retour arrière, sans déploiement implicite. Ne pas cumuler une migration non testée avec la suppression de son implémentation source.
+
+## Adoption vérifiée le 26 décembre 2026
+
+[Première vague](HANDOFF-CENTRALIZATION.md#vague-1-terminée-le-26-décembre-2026) terminée avec cinq consommateurs et six intégrations. Moonrail a adopté le placement et l’audit des decks, Chess l’agrégation des rencontres, Bestiaire le budget des cartes. Les inventaires initiaux restent datés.
