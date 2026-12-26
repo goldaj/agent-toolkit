@@ -147,3 +147,12 @@ python -B tools/web-qa/pwa-manifest/tests/compare_source.py .p3-source/jade/test
 ## Vérification du 26 décembre 2026
 
 [Correction nº 5](https://github.com/goldaj/agent-toolkit/pull/5). Les dix workflows ont réussi sur la PR et sur develop. Vérification distincte à partir de `git archive` de `023ddf2` sans .git, avec un environnement Python 3.11.1 neuf et Node 24.22.3. Dépendances publiques installées avant les tests. Protocoles Git désactivés et variables de chemins des toolkits absentes durant les tests. Les 50 tests portables et les trois contrôles d’isolation passent. Parmi les tests des outils, 117 Python et 43 Node réussissent. Quatre essais de liens symboliques sont ignorés sous Windows faute de prise en charge locale. Les workflows correspondants sous Linux sont verts. L’empreinte du moteur de récit correspond à la référence. Aucun sous-module, paquet Git lié à un dépôt de projet ou récupération automatique de projet trouvé.
+
+Les dix workflows ont également réussi sur main après la correction. Deux changements ultérieurs ont permis de vérifier la sélection sur PR, develop et main.
+
+| Changement | Seuls workflows observés sur les trois étapes, liens sur main |
+|---|---|
+| [Sept références et guide littéraire, nº 6](https://github.com/goldaj/agent-toolkit/pull/6) | [Toolkit contracts](https://github.com/goldaj/agent-toolkit/actions/runs/51978903660) et [Literary provider reference](https://github.com/goldaj/agent-toolkit/actions/runs/51978903581) |
+| [Lecture des scripts intégrés, nº 7](https://github.com/goldaj/agent-toolkit/pull/7) | [Toolkit contracts](https://github.com/goldaj/agent-toolkit/actions/runs/51980453810) et [Mobile QA extraction](https://github.com/goldaj/agent-toolkit/actions/runs/51980453794) |
+
+Le contrôle d’isolation vérifie les étapes et les déclencheurs déclarés des workflows. Il ne constitue pas un pare-feu. Lors d’un changement de commande, examiner également les scripts appelés et leurs dépendances.
