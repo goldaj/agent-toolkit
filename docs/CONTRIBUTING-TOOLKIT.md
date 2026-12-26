@@ -42,3 +42,7 @@ Priorité de centralisation (précision du propriétaire, 23 décembre 2026) : g
 - Aucun outil candidat présenté comme livré. État de chaque chantier actualisé après changement significatif.
 
 Voir [l'intégration](INTEGRATION.md), [le catalogue](../TOOLING.md), [les conventions d'outils](../tools/README.md) et [la feuille de route](MIGRATION-ROADMAP.md).
+
+## Autonomie de la CI
+
+Suivre le [contrat d’isolation et la procédure de parité](CI-AUTONOMY.md). Les tests automatiques du toolkit n’accèdent à aucun autre dépôt de projet. Un changement du catalogue vérifie les métadonnées locales. Conserver les exemples synthétiques dans chaque domaine. Réserver les vérifications de provenance aux clones locaux explicitement autorisés.

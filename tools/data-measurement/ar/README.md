@@ -68,4 +68,4 @@ node --test tools/data-measurement/ar/tests/ar.test.cjs
 python -m unittest discover -s tools/data-measurement/ar/tests -p 'test_*.py' -v
 ```
 
-Le workflow AR and simulation extraction compare également les sorties aux sept blobs d'origine épinglés, uniquement sur cas synthétiques. [Provenance](PROVENANCE.md) · [Audit P2-B](../../../docs/P2-B-AR-SIMULATION-AUDIT.md). Aucun test sur caméra, appareil, moteur AR, vraie pièce, performance GPU, ou réseau ; ni expérimentation scientifique. La recette de l'intégration et les seuils prédéfinis restent propres à chaque projet, sous GOLD-R&D.
+La [procédure locale](../../../docs/CI-AUTONOMY.md) compare les sorties aux sept blobs d'origine épinglés, uniquement sur cas synthétiques. [Provenance](PROVENANCE.md) · [Audit P2-B](../../../docs/P2-B-AR-SIMULATION-AUDIT.md). Aucun test sur caméra, appareil, moteur AR, vraie pièce, performance GPU, ou réseau ; ni expérimentation scientifique. La recette de l'intégration et les seuils prédéfinis restent propres à chaque projet, sous GOLD-R&D.

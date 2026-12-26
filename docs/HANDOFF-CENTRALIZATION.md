@@ -6,7 +6,7 @@ Ouverture le 23 décembre 2026. Mise à jour le 26 décembre 2026. Destinataires
 
 **Vagues 1 et 2 traitées.** [Vague 1](#vague-1-terminée-le-26-décembre-2026) et [vague 2](#vague-2--jeux-mobile-et-web) regroupent les preuves. Seize consommateurs intégrés, dont les deux pilotes. Glitch Runner garde ses contrôles autonomes. Reprendre par les œuvres de la vague 3, puis les audits restants, un projet à la fois.
 
-**Ne toucher ni à Jade ni à Aincrad. Ne plus redéployer le site de Laurent en production.** Cette dernière consigne prévaut sur l’autorisation antérieure des publications web après CI verte. Voir l’historique de la vague 2 avant toute intervention. Aucune autre livraison implicite.
+**Ne toucher ni à Jade ni à Aincrad. La [CI autonome](CI-AUTONOMY.md) remplace les anciennes lectures de références externes. La permission ponctuelle de lecture CI ne vaut pas pour des comparaisons locales. Ne plus redéployer le site de Laurent en production.** Cette dernière consigne prévaut sur l’autorisation antérieure des publications web après CI verte. Voir l’historique de la vague 2 avant toute intervention. Aucune autre livraison implicite.
 
 ## État historique à la fin de la centralisation
 
@@ -147,3 +147,7 @@ Les commandes des profils locaux sont dans les guides aux SHA de fusion. Tous le
 - [Tuto Android](https://github.com/goldaj/tuto-android/actions/runs/51976060273) a trois contrôles verts après fusion. Angular utilise master. Ses vérifications de texte se limitent aux fichiers attendus.
 - **Site Laurent, exception impérative. Ne plus déployer en production.** Aucun push sur main, fusion, relance Cloudflare ou retour arrière automatique. Le propriétaire avait autorisé la publication web après CI verte. Avant sa précision ultérieure, la PR nº 4 était fusionnée et Cloudflare Pages a signalé un succès sur le commit main, de même que [la CI](https://github.com/goldaj/site_laurent/actions/runs/51976888734). Le contrôle HTTPS natif est intact, les cinq HTML locaux sont identiques par SHA-256 avant et après correction. Aucun changement de configuration de publication ou d’indexation. Ne pas déduire une recette éditoriale de cette preuve. Ne pas recopier le contenu privé. La branche develop ancienne est inchangée.
 - Stream Health reste le MVP. [Develop](https://github.com/goldaj/twitch-streamer-dashboard/actions/runs/51977129925) et [main](https://github.com/goldaj/twitch-streamer-dashboard/actions/runs/51977174758) verts. Les tests simulent les échanges. Aucun accès à un compte, OBS ou flux réel.
+
+### Autonomie des contrôles
+
+Les huit filtres généraux du catalogue ont été retirés des workflows spécialisés. Les 21 étapes de téléchargement interprojets réparties dans sept workflows ont été supprimées. Voir [le contrat et les 17 commandes de comparaison disponibles localement](CI-AUTONOMY.md). Pour un changement littéraire, vérifier que les seuls contrôles GitHub sont les métadonnées du toolkit et, si la fiche change, le contrat littéraire. Ne jamais restaurer les anciens workflows pour reproduire une parité.

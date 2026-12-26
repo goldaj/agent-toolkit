@@ -15,4 +15,4 @@ node --test tools/web-qa/static-page-contract/tests/contract.test.mjs
 node tools/web-qa/static-page-contract/tests/compare_source.mjs /chemin/source/tests/module-layout.test.cjs
 ```
 
-La comparaison exécute uniquement les assertions connues du fichier source figé après vérification de son empreinte dans le workflow, sur cinq artefacts synthétiques minimaux avec test stub local. Aucun fichier réel du dashboard lu, URL contactée ou action de produit déclenchée. Licence [MIT d'origine](LICENSE-twitch-streamer-dashboard), copyright et texte conservés. Réemploi dans le toolkit privé du propriétaire ; les autres ressources du projet ne sont pas importées.
+La comparaison exécute uniquement les assertions connues du fichier source figé après [vérification locale de son empreinte](../../../docs/CI-AUTONOMY.md), sur cinq artefacts synthétiques minimaux avec test stub local. Aucun fichier réel du dashboard lu, URL contactée ou action de produit déclenchée. Licence [MIT d'origine](LICENSE-twitch-streamer-dashboard), copyright et texte conservés. Réemploi dans le toolkit privé du propriétaire ; les autres ressources du projet ne sont pas importées.

@@ -32,3 +32,10 @@ Dates de séance, heures individuelles indisponibles. Résumés limités à la c
 - **Assistant** (résumé) — Dix intégrations supplémentaires fusionnées après contrôles. Publication automatique de Quai 13 puis du site Laurent après correction du champ YouTube facultatif invalide. Les cinq pages HTML compilées localement sont restées identiques.
 - **Utilisateur** (verbatim) — « attention ne redéploie rien en prod sur le site de laurent »
 - **Assistant** (résumé) — La fusion et la publication liée étaient déjà intervenues. Aucun nouveau déploiement, aucune relance ou réversion. La dernière consigne devient l’exception applicable. Le tableau de bord Twitch complète ensuite la vague. [Détails](HANDOFF-CENTRALIZATION.md#vague-2--jeux-mobile-et-web).
+
+## 26 décembre 2026 — indépendance de la CI
+
+- **Assistant** (résumé) — Signalement des lectures de quatre séries de références figées de Jade par des contrôles automatiques d’Agent Toolkit.
+- **Utilisateur** (verbatim) — « Oui, autoriser ces lectures CI uniquement »
+- **Utilisateur** (résumé) — Demande ensuite pourquoi une référence littéraire entraînerait ces contrôles, exige l’autonomie du toolkit et la correction de ce couplage.
+- **Assistant** (résumé) — Les filtres de chemins du toolkit sélectionnaient tous les domaines sur une modification du catalogue. Aucun workflow de Jade n’était déclenché. Séparation avant envoi du changement littéraire, suppression des accès automatiques aux dépôts de projets et conservation des [preuves de provenance](CI-AUTONOMY.md).

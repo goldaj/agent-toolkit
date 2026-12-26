@@ -82,8 +82,11 @@ def main():
     parser.add_argument(
         "--lab", type=Path, help="optional trusted local Lab checkout with wardrobe dependencies"
     )
+    parser.add_argument("--catalog-only", action="store_true", help="check the local skill metadata only")
     args = parser.parse_args()
     catalogue()
+    if args.catalog_only:
+        return
     for filename, (skill, expected) in SNAPSHOT.items():
         path = SKILLS / skill / "scripts" / filename
         require(

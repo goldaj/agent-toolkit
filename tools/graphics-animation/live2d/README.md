@@ -34,6 +34,6 @@ Ce programme ne vérifie pas le contenu natif des fichiers Moc3 ou PNG, les mouv
 python -m unittest discover -s tests -p "test_*.py" -v
 ```
 
-Le script `tests/compare_source.py --jade-root CHEMIN` compare le noyau généralisé aux deux modules source vérifiés du SHA de référence, uniquement sur des données synthétiques. Il est optionnel pour une utilisation locale ; le workflow de validation réalise le contrôle croisé sur une récupération ciblée de ces seuls fichiers. Il n'exécute pas le projet Jade, ne charge pas de véritable modèle et ne lance pas de SDK. Consulter [la cartographie P1-A et les limites](../../../docs/P1-A-LIVE2D-AUDIT.md).
+Le script `tests/compare_source.py --jade-root CHEMIN` compare le noyau généralisé aux deux modules source vérifiés du SHA de référence, uniquement sur des données synthétiques. Cette [vérification locale](../../../docs/CI-AUTONOMY.md) exige un accès explicitement autorisé. Aucun appel en CI. Il n'exécute pas le projet Jade, ne charge pas de véritable modèle et ne lance pas de SDK. Consulter [la cartographie P1-A et les limites](../../../docs/P1-A-LIVE2D-AUDIT.md).
 
 Les fichiers et le droit d'usage interne sont documentés dans [PROVENANCE.md](PROVENANCE.md). Ne pas redistribuer sans vérifier les droits applicables.

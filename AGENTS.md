@@ -46,3 +46,7 @@ Priorité de centralisation (précision du propriétaire, 23 décembre 2026) : g
 
 ## Reprise du chantier de centralisation P1–P3
 Les lots de centralisation sont livrés ; lire [docs/HANDOFF-CENTRALIZATION.md](docs/HANDOFF-CENTRALIZATION.md) avant toute reprise. Vérifier les SHA et travaux concurrents ; poursuivre l’adoption progressive des outils existants par les consommateurs autorisés, avec preuve de parité, recette et rollback. Les deux premières vagues sont traitées. Respecter les exclusions et la restriction de production décrites dans la passation. Pour la suite, ne pas démarrer une migration ni supprimer une copie historique sur la seule foi de la passation documentaire.
+
+## Autonomie de la CI
+
+Suivre le [contrat d’isolation et la procédure de parité](docs/CI-AUTONOMY.md). Les tests automatiques du toolkit n’accèdent à aucun autre dépôt de projet. Un changement du catalogue vérifie les métadonnées locales. Conserver les exemples synthétiques dans chaque domaine. Réserver les vérifications de provenance aux clones locaux explicitement autorisés.

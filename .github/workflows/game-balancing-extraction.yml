@@ -5,13 +5,11 @@ on:
     paths:
       - 'tools/game-development/balancing/**'
       - 'skills/game-balancing/**'
-      - 'catalog/**'
       - '.github/workflows/game-balancing-extraction.yml'
   pull_request:
     paths:
       - 'tools/game-development/balancing/**'
       - 'skills/game-balancing/**'
-      - 'catalog/**'
       - '.github/workflows/game-balancing-extraction.yml'
 permissions:
   contents: read
@@ -30,59 +28,3 @@ jobs:
         run: python scripts/validate-tool-catalog.py
       - name: Synthetic local tests
         run: python -m unittest discover -s tools/game-development/balancing/tests -p "test_*.py" -v
-      - name: Checkout pinned moonrail reference script
-        uses: actions/checkout@v4
-        with:
-          repository: goldaj/moonrail-narrative-deckbuilder
-          ref: 8973c9df0b96973d19445eac2bf7fecf46050c27
-          path: .source-moonrail
-          sparse-checkout: tools/balance_ritual.py
-          sparse-checkout-cone-mode: false
-          persist-credentials: false
-          lfs: false
-          fetch-depth: 1
-      - name: Checkout pinned chess reference script
-        uses: actions/checkout@v4
-        with:
-          repository: goldaj/chess-roguelite
-          ref: ca0bdf3f432a42c5b9178f7be59975611203e597
-          path: .source-chess
-          sparse-checkout: tools/campaign_balance.py
-          sparse-checkout-cone-mode: false
-          persist-credentials: false
-          lfs: false
-          fetch-depth: 1
-      - name: Checkout pinned bestiary reference script
-        uses: actions/checkout@v4
-        with:
-          repository: goldaj/roguelite-bestiary-deckbuilder
-          ref: 86f82726752b0d81ebbcf4b4546e884e201a2603
-          path: .source-bestiary
-          sparse-checkout: core/balance.py
-          sparse-checkout-cone-mode: false
-          persist-credentials: false
-          lfs: false
-          fetch-depth: 1
-      - name: Checkout pinned prototypes reference script
-        uses: actions/checkout@v4
-        with:
-          repository: goldaj/game-prototypes
-          ref: d75504e47953871ae1871d6ec227d524d8719977
-          path: .source-prototypes
-          sparse-checkout: idle-clicker/idle_economy.py
-          sparse-checkout-cone-mode: false
-          persist-credentials: false
-          lfs: false
-          fetch-depth: 1
-      - name: Verify pinned source blobs
-        run: |
-          test "$(git -C .source-moonrail rev-parse HEAD)" = "8973c9df0b96973d19445eac2bf7fecf46050c27"
-          test "$(git -C .source-moonrail hash-object tools/balance_ritual.py)" = "bc014b40180b44179b227344b62e4d03b0f77c98"
-          test "$(git -C .source-chess rev-parse HEAD)" = "ca0bdf3f432a42c5b9178f7be59975611203e597"
-          test "$(git -C .source-chess hash-object tools/campaign_balance.py)" = "d3682def7621433e8f822db988bfc32443d4c99c"
-          test "$(git -C .source-bestiary rev-parse HEAD)" = "86f82726752b0d81ebbcf4b4546e884e201a2603"
-          test "$(git -C .source-bestiary hash-object core/balance.py)" = "76b5423c0658b747f614b2726b3ecd8bb85038d5"
-          test "$(git -C .source-prototypes rev-parse HEAD)" = "d75504e47953871ae1871d6ec227d524d8719977"
-          test "$(git -C .source-prototypes hash-object idle-clicker/idle_economy.py)" = "5ab4e0a6f63faa632065ab067337d6829e26aeb1"
-      - name: Compare original and generalized tools on synthetic fixtures
-        run: python tools/game-development/balancing/tests/compare_source.py --moonrail-root .source-moonrail --chess-root .source-chess --bestiary-root .source-bestiary --prototypes-root .source-prototypes

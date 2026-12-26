@@ -1,5 +1,9 @@
 # Changelog
 
+## CI autonome — 2026-12-26
+
+[Contrôles par domaine](docs/CI-AUTONOMY.md), catalogue local et vérifications de provenance explicites. Aucun checkout de dépôt tiers dans les workflows du toolkit.
+
 ## Adoption du 26 décembre 2026
 
 [Deuxième vague](docs/HANDOFF-CENTRALIZATION.md#vague-2--jeux-mobile-et-web). Onze intégrations supplémentaires. Exception de production du site Laurent consignée. Catalogue inchangé.
