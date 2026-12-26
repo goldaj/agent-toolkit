@@ -37,3 +37,7 @@ Pour tout changement de portée générique dans un projet, ouvrir une contribut
 Les [guides par révision](HANDOFF-CENTRALIZATION.md#vague-1-terminée-le-26-décembre-2026) montrent trois variantes supplémentaires. Moonrail ajoute un profil à une recette navigateur en conservant tous les seuils locaux. Chess compare les agrégats d’un historique fourni explicitement. Bestiaire vérifie le budget théorique du catalogue sans charger le simulateur. Séparer chaque capacité lorsque les témoins ou les retours arrière diffèrent.
 
 [Deuxième vague](HANDOFF-CENTRALIZATION.md#vague-2--jeux-mobile-et-web). Quand un projet n’a aucun témoin équivalent, indiquer les contrôles ajoutés et les mutations refusées. Distinguer vérification statique, comparaison synthétique, CI de compilation et validation sur matériel.
+
+## Autonomie de la CI
+
+Suivre le [contrat d’isolation et la procédure de parité](CI-AUTONOMY.md). Les tests automatiques du toolkit n’accèdent à aucun autre dépôt de projet. Un changement du catalogue vérifie les métadonnées locales. Conserver les exemples synthétiques dans chaque domaine. Réserver les vérifications de provenance aux clones locaux explicitement autorisés.

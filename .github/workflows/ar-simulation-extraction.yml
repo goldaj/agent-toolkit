@@ -5,13 +5,11 @@ on:
     paths:
       - 'tools/data-measurement/**'
       - 'tools/scientific-research/**'
-      - 'catalog/**'
       - '.github/workflows/ar-simulation-extraction.yml'
   pull_request:
     paths:
       - 'tools/data-measurement/**'
       - 'tools/scientific-research/**'
-      - 'catalog/**'
       - '.github/workflows/ar-simulation-extraction.yml'
 permissions:
   contents: read
@@ -35,57 +33,3 @@ jobs:
           node --test tools/data-measurement/ar/tests/ar.test.cjs
           python -m unittest discover -s tools/data-measurement/ar/tests -p 'test_*.py' -v
           python -m unittest discover -s tools/scientific-research/reproducibility/tests -p 'test_*.py' -v
-      - name: Pinned jade reference
-        uses: actions/checkout@v4
-        with:
-          repository: goldaj/jade-vtuber
-          ref: 37350073a1a786cb55c83d3b510af178ea65eda7
-          path: .p2b-source/jade
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            tests/fixtures/ar-lite-camera.js
-            tests/fixtures/ar-lite-room.js
-      - name: Pinned arpet reference
-        uses: actions/checkout@v4
-        with:
-          repository: goldaj/arpet
-          ref: 28cdce01f837a0b5ef5c11ad6e0e07ed6ab05e27
-          path: .p2b-source/arpet
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            tools/check-delay.py
-            tools/check-motion.py
-      - name: Pinned japan reference
-        uses: actions/checkout@v4
-        with:
-          repository: goldaj/japan-architecture-ar
-          ref: 72911a6d2646eb41f3e2df930d75a27d25d3b638
-          path: .p2b-source/japan
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            archive/experiments/tracking-2d/web/tracking.js
-            live/core/telemetry.mjs
-      - name: Pinned retro reference
-        uses: actions/checkout@v4
-        with:
-          repository: goldaj/recherche-anciens-brevets
-          ref: f5f6f1ee535fafbd25eeef9e27385addcf331c99
-          path: .p2b-source/retro
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            tools/check_results.py
-      - name: Verify source blobs and compare synthetic outputs
-        run: |
-          test "$(git hash-object '.p2b-source/jade/tests/fixtures/ar-lite-camera.js')" = '2295f9da9e148c5ca6cdd805ebfec45a9eded861'
-          test "$(git hash-object '.p2b-source/jade/tests/fixtures/ar-lite-room.js')" = 'b0910d61401249223400afbbb2d4b6a0a64f0008'
-          test "$(git hash-object '.p2b-source/arpet/tools/check-delay.py')" = 'f9dc29b9bcc89db39d18d02535cc6610834b46c3'
-          test "$(git hash-object '.p2b-source/arpet/tools/check-motion.py')" = '43a161c1736eba12f557086f64ffedc099f570a5'
-          test "$(git hash-object '.p2b-source/japan/archive/experiments/tracking-2d/web/tracking.js')" = '0b5f42227c3b7cea6a2bc3a53befba417dc515db'
-          test "$(git hash-object '.p2b-source/japan/live/core/telemetry.mjs')" = '9f855dede0ebbad80d50f654731dd7734ce9647f'
-          test "$(git hash-object '.p2b-source/retro/tools/check_results.py')" = '2cfb931569b19d766a2d9e5c6d7ce8df3e12199b'
-          node tools/data-measurement/ar/tests/compare-source.cjs .p2b-source
-          python tools/data-measurement/ar/tests/compare_source.py .p2b-source

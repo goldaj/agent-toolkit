@@ -2,7 +2,25 @@ name: Portable skills
 on:
   push:
     branches: [main, develop]
+    paths:
+      - 'skills/image-layer-extraction/**'
+      - 'skills/layered-psd-generation/**'
+      - 'skills/2d-physics-simulation/**'
+      - 'skills/animation-quality-testing/**'
+      - 'skills/ai-production-benchmark/**'
+      - 'scripts/check-media-skills.py'
+      - 'requirements-skills.txt'
+      - '.github/workflows/media-skills.yml'
   pull_request:
+    paths:
+      - 'skills/image-layer-extraction/**'
+      - 'skills/layered-psd-generation/**'
+      - 'skills/2d-physics-simulation/**'
+      - 'skills/animation-quality-testing/**'
+      - 'skills/ai-production-benchmark/**'
+      - 'scripts/check-media-skills.py'
+      - 'requirements-skills.txt'
+      - '.github/workflows/media-skills.yml'
 permissions:
   contents: read
 jobs:
@@ -11,6 +29,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: "22"

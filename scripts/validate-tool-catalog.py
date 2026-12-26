@@ -78,6 +78,15 @@ def validate(data):
                         f"invalid planned target: {identifier}")
                 safe_path(path, must_exist=False)
                 require("source" not in entry, f"planned tool cannot declare external source: {identifier}")
+    # Resolve documentation and metadata only. Never fetch the provider here.
+    literary = [e for e in entries if e["domain"] == "writing" and e["status"] == "external"]
+    require(len(literary) == 7, "unexpected literary capability set")
+    provider = literary[0]["source"]
+    require(provider["repository"] == "goldaj/novel-writing-toolkit" and
+            all(e["source"] == provider for e in literary), "inconsistent literary provider")
+    guide = safe_path("docs/providers/novel-writing-toolkit.md").read_text(encoding="utf-8")
+    require("git checkout --detach " + provider["sha"] in guide.splitlines(),
+            "literary provider guide and catalog differ")
     return len(entries)
 
 

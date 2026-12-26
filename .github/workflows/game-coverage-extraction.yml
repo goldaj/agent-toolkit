@@ -4,12 +4,10 @@ on:
     branches: [main, develop]
     paths:
       - 'tools/game-development/**'
-      - 'catalog/**'
       - '.github/workflows/game-coverage-extraction.yml'
   pull_request:
     paths:
       - 'tools/game-development/**'
-      - 'catalog/**'
       - '.github/workflows/game-coverage-extraction.yml'
 permissions:
   contents: read

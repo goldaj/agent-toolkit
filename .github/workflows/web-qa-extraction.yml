@@ -4,12 +4,10 @@ on:
     branches: [main, develop]
     paths:
       - 'tools/web-qa/**'
-      - 'catalog/**'
       - '.github/workflows/web-qa-extraction.yml'
   pull_request:
     paths:
       - 'tools/web-qa/**'
-      - 'catalog/**'
       - '.github/workflows/web-qa-extraction.yml'
 permissions:
   contents: read
@@ -33,59 +31,3 @@ jobs:
           node --test tools/web-qa/static-page-contract/tests/contract.test.mjs tools/web-qa/layout-snapshot/tests/layout.test.cjs tools/web-qa/asset-manifest/tests/manifest.test.cjs tools/web-qa/static-seo/tests/seo.test.mjs tools/web-qa/content-validation/tests/content.test.mjs
           python -B -m unittest discover -s tools/web-qa/asset-inventory/tests -p 'test_*.py' -v
           python -B -m unittest discover -s tools/web-qa/pwa-manifest/tests -p 'test_*.py' -v
-      - name: Pinned public twitch reference
-        uses: actions/checkout@v4
-        with:
-          repository: goldaj/twitch-streamer-dashboard
-          ref: 776c0b1d24aab0f6faf57c88bbbc3755c0eaf488
-          path: .p3-source/twitch
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            tests/module-layout.test.cjs
-      - name: Pinned public moonrail reference
-        uses: actions/checkout@v4
-        with:
-          repository: goldaj/moonrail-narrative-deckbuilder
-          ref: 8973c9df0b96973d19445eac2bf7fecf46050c27
-          path: .p3-source/moonrail
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            tools/combat_fit_smoke.cjs
-      - name: Pinned public fishinggame reference
-        uses: actions/checkout@v4
-        with:
-          repository: goldaj/fishinggame
-          ref: 8b2b3a991bbd9315f673ecd191402c6e84910fed
-          path: .p3-source/fishinggame
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            tests/card-art-manifest.test.js
-      - name: Pinned public jade reference
-        uses: actions/checkout@v4
-        with:
-          repository: goldaj/jade-vtuber
-          ref: 37350073a1a786cb55c83d3b510af178ea65eda7
-          path: .p3-source/jade
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            tools/jade_art_asset_audit.py
-            tests/test_jade_botanical_ui.py
-      - name: Verify public source blobs and compare synthetic outputs
-        run: |
-          test "$(git hash-object '.p3-source/twitch/tests/module-layout.test.cjs')" = '5f4934f4e707e1df753e159571c7f88909ca0d0d'
-          test "$(git hash-object '.p3-source/moonrail/tools/combat_fit_smoke.cjs')" = 'b0abc4546d2c6fc101b473b306c76ec32a88c9e6'
-          test "$(git hash-object '.p3-source/fishinggame/tests/card-art-manifest.test.js')" = '486d31cbf887af8323773559bbacd6f7072b9289'
-          test "$(git hash-object '.p3-source/jade/tools/jade_art_asset_audit.py')" = 'c37c67685a2e2620ea203ee9797c36459d0d4403'
-          test "$(git hash-object '.p3-source/jade/tests/test_jade_botanical_ui.py')" = '88e8b7679737d6dcf4ecaae834f5c4cd6df6fbf8'
-          node tools/web-qa/static-page-contract/tests/compare_source.mjs .p3-source/twitch/tests/module-layout.test.cjs
-          node tools/web-qa/layout-snapshot/tests/compare_source.cjs .p3-source/moonrail
-          node tools/web-qa/asset-manifest/tests/compare_source.cjs .p3-source/fishinggame
-          python -B tools/web-qa/asset-inventory/tests/compare_source.py .p3-source/jade/tools/jade_art_asset_audit.py
-          python -B tools/web-qa/pwa-manifest/tests/compare_source.py .p3-source/jade/tests/test_jade_botanical_ui.py
-      # site_laurent is private. Its two original blobs and parity scripts were
-      # checked locally using the authorized connection; no cross-repo token,
-      # private source fixture or production data is copied into this workflow.
