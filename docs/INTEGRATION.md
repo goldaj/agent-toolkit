@@ -41,3 +41,7 @@ Les [guides par révision](HANDOFF-CENTRALIZATION.md#vague-1-terminée-le-26-dé
 ## Autonomie de la CI
 
 Suivre le [contrat d’isolation et la procédure de parité](CI-AUTONOMY.md). Les tests automatiques du toolkit n’accèdent à aucun autre dépôt de projet. Un changement du catalogue vérifie les métadonnées locales. Conserver les exemples synthétiques dans chaque domaine. Réserver les vérifications de provenance aux clones locaux explicitement autorisés.
+
+## Recettes de la troisième vague
+
+Les [guides d’écriture, d’IA et de recherche](HANDOFF-CENTRALIZATION.md#vague-3--écriture-ia-et-recherche) détaillent les révisions et les écarts. Comparer les documents sur des entrées neutres. Pour les scores numériques, indiquer unités, tolérances, valeurs refusées et domaine de validité. Pour un fournisseur externe, conserver séparément son SHA et celui du catalogue. Un guide de choix d’outils sans témoin exécutable reste une référence documentaire.

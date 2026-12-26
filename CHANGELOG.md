@@ -1,5 +1,9 @@
 # Changelog
 
+## Clôture documentaire de l’adoption — 2026-12-26
+
+[Passation des cinq vagues et des registres](docs/HANDOFF-CENTRALIZATION.md). Vingt-quatre consommateurs avec contrôles facultatifs, deux guides documentaires supplémentaires et relevés des projets spécifiques. La [procédure de parité](docs/CI-AUTONOMY.md) distingue les tests automatiques autonomes des comparaisons de provenance. Aucun changement de version.
+
 ## 0.11.3 — 2026-12-26
 
 [Correction PWA](docs/P2-A-MOBILE-QA-AUDIT.md#parité-pwa-du-26-décembre-2026). Le script externe fermé ne compte plus comme une deuxième fermeture du bloc intégré.

@@ -49,3 +49,16 @@ Dates de séance, heures individuelles indisponibles. Résumés limités à la c
 
 - **Utilisateur** (résumé) — Vérifier toutes les vagues et corriger les écarts, conserver l’autonomie du toolkit.
 - **Assistant** (résumé) — Faux rejet d’une page contenant un script externe avant le script intégré. Correction centrale sur exemples neutres avant adoption. [Détail](P2-A-MOBILE-QA-AUDIT.md#parité-pwa-du-26-décembre-2026).
+
+## 26 décembre 2026 — fin des vagues d’adoption
+
+Extraits et synthèses du fil accessible, dans l’ordre des décisions, sans heures individuelles disponibles. Les échanges techniques intermédiaires sont condensés. Aucun contenu de projet privé ni sortie brute de commande n’est reproduit.
+
+- **Utilisateur** (rappel de la portée) — Poursuivre toutes les vagues et fusionner les travaux validés. Maintenir les exclusions de Jade et Aincrad et la restriction ultérieure sur la production du site de Laurent.
+- **Assistant** (résumé) — Tests d’écriture sur des exemples neutres et guide documentaire pour les ouvrages sans scripts. Signalement des tests CPU automatiques du tutoriel.
+- **Utilisateur** (verbatim) — « Oui, laisser ces tests automatiques s’exécuter »
+- **Assistant** (résumé) — Conservation des tests CI de démonstration. Après la correction de lecture PWA, intégration dans Mini LLM Local. Signalement de la règle de branche unique du laboratoire d’inférence.
+- **Utilisateur** (verbatim) — « Rester sur main et pousser après contrôles locaux »
+- **Assistant** (résumé) — Exception appliquée au seul laboratoire d’inférence. Deux CI réussies sur main. Contrôle des CSV de recherche. Pour TRAME, signalement du rejet de l’arbre entier par le garde local malgré la validation des huit fichiers modifiés.
+- **Utilisateur** (verbatim) — « Oui, publier uniquement les fichiers vérifiés via GitHub »
+- **Assistant** (résumé) — Huit fichiers vérifiés dans la PR TRAME, garde conservé, contrôles verts avant et après fusion. Vérification du témoin majoritaire. Revues documentaires des cas sensibles autorisés et des données, puis des registres. Dans l’incubateur, conservation à l’identique des trois documents de l’idée devenue projet. [Passation et preuves](HANDOFF-CENTRALIZATION.md#reprendre-ici). Aucune relance du site de Laurent après la précision du propriétaire.

@@ -76,3 +76,5 @@ Un lot se termine sur develop, est validé en tests et revue, publié sur main, 
 [Correctif de portabilité P1-C](providers/novel-writing-toolkit.md#portabilité-du-26-décembre-2026) livré par le fournisseur. Les sept références évoluent ensemble dans le catalogue 0.11.2.
 
 [0.11.3](P2-A-MOBILE-QA-AUDIT.md#parité-pwa-du-26-décembre-2026) corrige l’extraction JS embarquée avant adoption PWA.
+
+**Clôture des cinq vagues et des registres.** Les [résultats du 26 décembre](HANDOFF-CENTRALIZATION.md#reprendre-ici) couvrent 24 consommateurs, deux projets documentaires et les relevés en lecture seule. La mise en commun de séries de données, l’effacement d’outils historiques et les validations de terrain restent des décisions distinctes. Les comparaisons de provenance sont [locales et facultatives](CI-AUTONOMY.md).
