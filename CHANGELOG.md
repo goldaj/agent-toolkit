@@ -1,5 +1,11 @@
 # Changelog
 
+## Comparer les chaînes articulées — 26 décembre 2026
+
+- `animation-quality-testing` ajoute `--chain racine,articulation,extrémité` aux traces horodatées de points. La vue HTML relie les trois points dans les deux versions. Le contrat sans option est conservé.
+- Le [parcours Live2D](skills/live2d-runtime-tooling/SKILL.md) s’appuie sur [VTube Physics Lab](https://github.com/goldaj/vtube-physics-lab/tree/cfa0b4cf6e753e72d17584ce3836f43fb82e6b53), fournisseur autonome MIT. Il produit les traces et reste propriétaire du montage et des lecteurs. Extension locale originale du comparateur à partir de `e24e970`, sans copie de code du fournisseur ni nouvelle dépendance.
+- Vérification sous Node 24, 19 tests de la compétence d’analyse, contrôles des médias portables, catalogue et isolation des CI. Essai local d’une paire fournie par le Lab et de sa vue hors ligne. Les tests intégrés utilisent des données synthétiques. Pour revenir au rapport d’origine, omettre `--chain`. Ancien repère du fournisseur pour les extractions historiques, `3b809a09092aa3f20094a37583977233569b8b96`.
+
 ## Jade sur develop — 2026-12-26
 
 [Sept comparaisons locales](docs/HANDOFF-CENTRALIZATION.md#jade-sur-develop) portent le suivi à 25 consommateurs. Les deux CI restent autonomes. La version 0.11.3 et les 43 entrées du catalogue sont inchangées.

@@ -5,12 +5,15 @@ import { inspect } from './quality.mjs';
 
 try {
   const { values, positionals } = parseArgs({
-    options: { compare: { type: 'string' }, gates: { type: 'string' }, view: { type: 'string' } },
+    options: {
+      compare: { type: 'string' }, gates: { type: 'string' },
+      view: { type: 'string' }, chain: { type: 'string' },
+    },
     allowPositionals: true,
   });
   if (positionals.length !== 1)
     throw new Error(
-      'Usage: node inspect.mjs trace.json [--compare baseline.json] [--gates limits.json] [--view new.html]',
+      'Usage: node inspect.mjs trace.json [--compare baseline.json] [--gates limits.json] [--chain root,joint,tip] [--view new.html]',
     );
   const inputs = {};
   function load(path, key) {
@@ -22,7 +25,8 @@ try {
   }
   const candidate = load(positionals[0], 'candidate');
   const baseline = load(values.compare, 'baseline');
-  const report = inspect(candidate, { baseline, gates: load(values.gates, 'gates') });
+  const chain = values.chain?.split(',').map(id => id.trim());
+  const report = inspect(candidate, { baseline, chain, gates: load(values.gates, 'gates') });
   if (values.view !== undefined) {
     if (!baseline || !/\.html?$/i.test(values.view))
       throw new Error('--view requires --compare and a new HTML path');
@@ -37,7 +41,7 @@ try {
       })),
     );
     const columns = grid ? candidate.reference.columns : null;
-    const data = JSON.stringify({ traces, columns, unit: candidate.unit }).replaceAll('<', '\\u003c');
+    const data = JSON.stringify({ traces, columns, unit: candidate.unit, chain: report.chain?.indices }).replaceAll('<', '\\u003c');
     writeFileSync(
       values.view,
       template.replace('__TRACES__', () => data),

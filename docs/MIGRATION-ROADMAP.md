@@ -1,5 +1,7 @@
 # Feuille de route de généralisation — P1 à P3
 
+**26 décembre 2026 · Extension du fournisseur Live2D.** Le [Lab sur develop](https://github.com/goldaj/vtube-physics-lab/tree/cfa0b4cf6e753e72d17584ce3836f43fb82e6b53) conserve l’éditeur, le montage des bras, les deux lecteurs et l’export de trajectoires. La [comparaison](../skills/animation-quality-testing/SKILL.md) reste locale et indépendante. Les SHA des audits ci-dessous correspondent aux lots d’origine.
+
 Plan validé le 23 décembre 2026. Référentiel cible : Agent Toolkit. La phase 0 a fixé la gouvernance, l'inventaire et les contrats ; les lots d'extraction P1–P3 ci-dessous sont livrés. L’adoption a commencé avec Prompt Engineering Lab et Fishinggame.
 
 **Précision du propriétaire (23 décembre 2026) :** avant les créations nouvelles, centraliser et généraliser les outils déjà disponibles. Effectuer uniquement les adaptations et tests nécessaires à la portabilité et à la non-régression. Toute idée de nouvelle capacité reste documentée dans un backlog distinct jusqu'à validation explicite.
