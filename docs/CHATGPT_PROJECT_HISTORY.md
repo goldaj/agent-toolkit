@@ -44,3 +44,8 @@ Dates de séance, heures individuelles indisponibles. Résumés limités à la c
 
 - **Utilisateur** (résumé) — Demande de corriger toutes les dépendances implicites à d’autres dépôts.
 - **Assistant** (résumé) — [PR nº 5](https://github.com/goldaj/agent-toolkit/pull/5) fusionnée. L’audit des scripts, manifests et tests est complété par un essai du toolkit exporté seul. Les sept références littéraires évoluent ensuite dans le catalogue et son guide, sans importer ni exécuter de code du fournisseur.
+
+## 26 décembre 2026 — contrôle PWA
+
+- **Utilisateur** (résumé) — Vérifier toutes les vagues et corriger les écarts, conserver l’autonomie du toolkit.
+- **Assistant** (résumé) — Faux rejet d’une page contenant un script externe avant le script intégré. Correction centrale sur exemples neutres avant adoption. [Détail](P2-A-MOBILE-QA-AUDIT.md#parité-pwa-du-26-décembre-2026).

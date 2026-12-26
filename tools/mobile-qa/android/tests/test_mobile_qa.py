@@ -155,6 +155,26 @@ class WebTests(unittest.TestCase):
                           "--html-variable","HTML","--worker-variable","WORKER"],capture_output=True)
         self.assertNotEqual(p.returncode,0)
 
+    def test_external_scripts_are_not_inline_closures(self):
+        path = self.root / "app.py"
+        external = '<script src="/other.js"></script>'
+        inline = '<script>let n = 2 < 3 && 1 > 0;</script>'
+        for html in (external + inline, inline + external, '<!-- <script> -->' + inline):
+            with self.subTest(html=html):
+                path.write_text(f"HTML={html!r}\nWORKER='ok'", encoding="utf-8")
+                self.assertEqual(embedded.extract(path, "HTML", "WORKER"), ("let n = 2 < 3 && 1 > 0;", "ok"))
+
+    def test_reject_ambiguous_embedded_scripts(self):
+        path = self.root / "app.py"
+        block = "<script>ok</script>"
+        for html in (block * 2, block + "</script>", "<script>let n=1;",
+                     block + '<script src="bad"/>', block + '<script src="bad">inline</script>',
+                     block + '<script type="module">other</script>', '<script src="only"></script>'):
+            with self.subTest(html=html):
+                path.write_text(f"HTML={html!r}\nWORKER='ok'", encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    embedded.extract(path, "HTML", "WORKER")
+
     def test_missing_literal(self):
         path=self.root/"app.py"
         path.write_text('HTML="<script>const a=1;</script>"\nWORKER=object()')

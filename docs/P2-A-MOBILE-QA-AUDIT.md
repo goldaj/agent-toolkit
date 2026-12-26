@@ -35,3 +35,7 @@ Adoption des outils par les consommateurs et retrait des copies uniquement aprè
 - Commit contrôlé : [143f43a](https://github.com/goldaj/agent-toolkit/commit/143f43a50c0b46b6ee6cf0a7d7a4551d5da509ad).
 - [Mobile QA extraction](https://github.com/goldaj/agent-toolkit/actions/runs/51340227281) : 12 tests unitaires réussis, Node exécuté réellement, ZIP synthétiques et 3 cas de parité de métadonnées AR Pet. Sorties des outils SDK simulées ; pas de recette native réelle.
 - Catalogue : 21 capacités, validation des métadonnées réussie. Les cinq pipelines existants (Live2D, Portable skills, Literary provider reference, Game balancing, Game coverage) ont aussi réussi sur le même commit.
+
+## Parité PWA du 26 décembre 2026
+
+À la révision 0.11.2, le contrôle natif de Mini LLM Local (main `c413697`) accepte une référence externe suivie du bloc intégré. Le vérificateur central refusait ce cas en comptant toutes les fermetures. 0.11.3 distingue ces deux éléments avec HTMLParser, sans import de l’application ni chargement de la référence. Les scripts intégrés multiples, une fermeture manquante ou surnuméraire et un corps non vide avec src sont refusés. Valider séparément le fichier externe et garder le témoin natif. 14 tests centraux réussis et passage local sur le fichier de l’application. Les cas de CI sont synthétiques. Retour à 0.11.2 possible en conservant le faux rejet connu.

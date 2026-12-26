@@ -6,7 +6,55 @@ import argparse
 import ast
 import subprocess
 import tempfile
+from html.parser import HTMLParser
 from pathlib import Path
+
+
+class _Scripts(HTMLParser):
+    """Select one literal inline script, ignoring closed external references."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=False)
+        self.inline = None
+        self.external = False
+        self.parts = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag != "script":
+            return
+        sources = [value for name, value in attrs if name == "src"]
+        self.external = len(sources) == 1 and bool((sources[0] or "").strip())
+        if not self.external and (self.get_starttag_text() != "<script>" or self.inline is not None):
+            raise ValueError("Expected one plain inline script")
+        self.parts = []
+
+    def handle_startendtag(self, tag, attrs):
+        if tag == "script":
+            raise ValueError("Script must have a closing tag")
+
+    def handle_data(self, data):
+        if self.parts is not None:
+            self.parts.append(data)
+
+    def handle_endtag(self, tag):
+        if tag != "script":
+            return
+        if self.parts is None:
+            raise ValueError("Unexpected script end")
+        code = "".join(self.parts)
+        if self.external:
+            if code.strip():
+                raise ValueError("Mixed external and inline code")
+        else:
+            self.inline = code
+        self.parts = None
+
+    def javascript(self, html):
+        self.feed(html)
+        self.close()
+        if self.parts is not None or self.inline is None:
+            raise ValueError("Expected one closed inline script")
+        return self.inline
 
 
 def extract(source: Path, html_var: str, worker_var: str):
@@ -21,9 +69,9 @@ def extract(source: Path, html_var: str, worker_var: str):
                     index = node.value.value
                 if target.id == worker_var:
                     worker = node.value.value
-    if not isinstance(index, str) or not isinstance(worker, str) or index.count("<script>") != 1 or index.count("</script>") != 1:
-        raise ValueError("Expected literal HTML with one plain inline script and literal worker")
-    return index.split("<script>", 1)[1].split("</script>", 1)[0], worker
+    if not isinstance(index, str) or not isinstance(worker, str):
+        raise ValueError("Expected literal HTML and worker")
+    return _Scripts().javascript(index), worker
 
 
 def main():

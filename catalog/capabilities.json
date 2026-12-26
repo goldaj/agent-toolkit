@@ -245,7 +245,7 @@
       "id": "mobile-pwa-embedded-js-qa",
       "domain": "mobile-qa",
       "status": "available",
-      "description": "Validation syntaxique du JavaScript inline et du service worker littéraux sans exécuter Python ou JavaScript.",
+      "description": "Validation syntaxique d’un unique script inline et du worker littéraux par AST et Node, sans charger les scripts externes.",
       "documentation": "tools/mobile-qa/android/README.md",
       "skill": "skills/regression-testing/SKILL.md",
       "entrypoints": [

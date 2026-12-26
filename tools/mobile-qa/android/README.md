@@ -32,7 +32,7 @@ python tools/mobile-qa/android/webview_qa.py --root /chemin/app/src/main/assets 
 python tools/mobile-qa/android/embedded_js_check.py /chemin/mobile/app.py --html-variable INDEX --worker-variable SERVICE_WORKER
 ```
 
-Analyse AST des constantes littérales de premier niveau, exactement un bloc plain `<script>` et une constante worker ; Node --check sur fichiers temporaires. Ne pas importer/exécuter le serveur Python ou le JavaScript. Les templates dynamiques et plusieurs scripts nécessitent une autre recette. Le contrôle ne teste ni service worker en navigateur ni API.
+Analyse AST des constantes littérales de premier niveau, exactement un bloc plain `<script>` et une constante worker ; Node --check sur fichiers temporaires. Ne pas importer/exécuter le serveur Python ou le JavaScript. Les références externes avec src et corps vide sont ignorées sans accès réseau. Valider ces fichiers séparément. Deux blocs intégrés, une balise ambiguë ou une fermeture absente restent refusés. Les templates dynamiques nécessitent une autre recette. Le contrôle ne teste ni service worker en navigateur ni API.
 
 ## Vérification
 
@@ -40,6 +40,6 @@ Analyse AST des constantes littérales de premier niveau, exactement un bloc pla
 python -m unittest discover -s tools/mobile-qa/android/tests -p "test_*.py" -v
 ```
 
-Tests de ZIP/digests, règles positives/négatives, ordre, assets et syntaxe Node réelle. Sorties des Android build-tools **simulées** ; le workflow compare aussi la fonction metadata d'AR Pet isolée sur trois cas synthétiques. Pas de compilation Android native, vrai APK signé, instrumentation ni téléphone réel : ces recettes restent à exécuter avec un projet de confiance. Codes de sortie 0 OK, non-zéro échec ou entrée invalide.
+Tests de ZIP/digests, règles positives/négatives, ordre, assets et syntaxe Node réelle. Sorties des Android build-tools **simulées** ; la [procédure locale facultative](../../../docs/CI-AUTONOMY.md) compare aussi la fonction metadata d'AR Pet isolée sur trois cas synthétiques. Pas de compilation Android native, vrai APK signé, instrumentation ni téléphone réel : ces recettes restent à exécuter avec un projet de confiance. Codes de sortie 0 OK, non-zéro échec ou entrée invalide.
 
 [Provenance et limites](PROVENANCE.md) · [Inventaire complet des projets mobiles](../../../docs/P2-A-MOBILE-QA-AUDIT.md). Les dépôts consommateurs conservent leurs scripts, configurations et tests. Ne retirer aucune copie sans recette.
