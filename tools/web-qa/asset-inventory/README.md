@@ -1,5 +1,7 @@
 # Inventaire des doublons d'assets locaux
 
+> **Mise à jour de licence — 27 décembre 2026.** Les restrictions historiques ci-dessous décrivent l’autorisation initiale d’extraction. Le propriétaire a depuis autorisé la publication sous MIT des composants dont il détient les droits, inclus dans Agent Toolkit. Les droits de tiers et des dépôts sources non distribués restent inchangés. Voir la [politique de licences](../../../docs/LICENSING.md).
+
 Noyau extrait du script d'inventaire artistique et web de Jade. Python 3.11+, bibliothèque standard. Exclusivement en lecture seule sur des répertoires d'assets explicitement choisis dans le projet local.
 
 ```sh

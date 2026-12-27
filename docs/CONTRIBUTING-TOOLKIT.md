@@ -46,3 +46,9 @@ Voir [l'intégration](INTEGRATION.md), [le catalogue](../TOOLING.md), [les conve
 ## Autonomie de la CI
 
 Suivre le [contrat d’isolation et la procédure de parité](CI-AUTONOMY.md). Les tests automatiques du toolkit n’accèdent à aucun autre dépôt de projet. Un changement du catalogue vérifie les métadonnées locales. Conserver les exemples synthétiques dans chaque domaine. Réserver les vérifications de provenance aux clones locaux explicitement autorisés.
+
+## Contribution à la version publique
+
+Toute contribution doit être autorisée pour redistribution sous [MIT](../LICENSE), respecter [la politique de licences](LICENSING.md) et [la politique de sécurité](../SECURITY.md). Les exemples et traces sont fictifs ou expressément autorisés pour publication. Aucun secret, identifiant de dépôt sensible, fichier d'environnement réel, donnée personnelle ou document privé ne doit être committé, même temporairement. Ne pas ajouter de permissions d’écriture ni de secret aux workflows de PR. Les sources de fournisseurs externes restent optionnelles et à accès explicite.
+
+Avant de committer, vérifier que l’identité Git est une adresse GitHub noreply ou une identité technique autorisée, jamais une adresse personnelle. Exécuter `python scripts/check-publication.py` ; ce contrôle local s’ajoute à la revue et aux protections GitHub, sans les remplacer.

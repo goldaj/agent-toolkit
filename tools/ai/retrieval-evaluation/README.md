@@ -1,5 +1,7 @@
 # Mesures locales de recherche d'information / rappel
 
+> **Mise à jour de licence — 27 décembre 2026.** Les restrictions historiques ci-dessous décrivent l’autorisation initiale d’extraction. Le propriétaire a depuis autorisé la publication sous MIT des composants dont il détient les droits, inclus dans Agent Toolkit. Les droits de tiers et des dépôts sources non distribués restent inchangés. Voir la [politique de licences](../../../docs/LICENSING.md).
+
 Évaluation des résultats déjà produits d'une recherche classée, issue du benchmark contexte Jade. Python 3.11+, bibliothèque standard, aucun modèle, encodeur, stockage mémoire, corpus, fournisseur ou conversation requis.
 
 ```python

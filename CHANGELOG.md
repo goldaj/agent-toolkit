@@ -1,5 +1,10 @@
 # Changelog
 
+## Préparation de la publication MIT — 27 décembre 2026
+
+- Autorisation de publication sous MIT des composants dont le propriétaire détient les droits ; notices d’origine conservées et périmètre des fournisseurs externes inchangé.
+- README, contribution et sécurité adaptés au partage public. Règles d’identité de commit privée, documentation minimisée, garde local de publication et tests associés. Aucun changement de comportement des outils existants.
+
 ## Comparer la souplesse des mèches — 26 décembre 2026
 
 - `animation-quality-testing` peut analyser les paires `.root` et `.tip` du format `motion-2d/v1`. La commande `--strands` distingue déplacement du support, glissement et dispersion des pointes. Sans cette option, le contrat précédent est conservé.

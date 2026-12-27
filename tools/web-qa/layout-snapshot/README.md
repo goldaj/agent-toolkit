@@ -1,5 +1,7 @@
 # Contrôle de placement web sur un relevé local
 
+> **Mise à jour de licence — 27 décembre 2026.** Les restrictions historiques ci-dessous décrivent l’autorisation initiale d’extraction. Le propriétaire a depuis autorisé la publication sous MIT des composants dont il détient les droits, inclus dans Agent Toolkit. Les droits de tiers et des dépôts sources non distribués restent inchangés. Voir la [politique de licences](../../../docs/LICENSING.md).
+
 Extraction des mesures existantes de `tools/combat_fit_smoke.cjs` de Moonrail. Node.js 22+, modules standard ; aucun navigateur lancé, aucun serveur, aucune navigation ni exécution d'application. L'outil travaille uniquement sur les données numériques exportées par une recette d'interface **locale et autorisée**.
 
 ```sh

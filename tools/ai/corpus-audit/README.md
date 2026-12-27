@@ -1,5 +1,7 @@
 # Contrôle de corpus et contamination entre partitions
 
+> **Mise à jour de licence — 27 décembre 2026.** Les restrictions historiques ci-dessous décrivent l’autorisation initiale d’extraction. Le propriétaire a depuis autorisé la publication sous MIT des composants dont il détient les droits, inclus dans Agent Toolkit. Les droits de tiers et des dépôts sources non distribués restent inchangés. Voir la [politique de licences](../../../docs/LICENSING.md).
+
 Python 3.11+ ; bibliothèque standard, aucune génération, entraînement, téléchargement ou API. Port léger du contrôleur pédagogique existant, pour des **petits corpus** au format JSONL local. À chaque ligne : id, text, license, source et family (chaînes non vides). Déclarer explicitement la provenance et les droits des textes ; l'outil teste la conformité de la déclaration à une liste d'autorisation, pas l'existence des droits réels.
 
 ```sh

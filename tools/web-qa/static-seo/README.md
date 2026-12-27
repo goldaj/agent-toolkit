@@ -1,5 +1,7 @@
 # Contrôle SEO statique des sorties de build
 
+> **Mise à jour de licence — 27 décembre 2026.** Les restrictions historiques ci-dessous décrivent l’autorisation initiale d’extraction. Le propriétaire a depuis autorisé la publication sous MIT des composants dont il détient les droits, inclus dans Agent Toolkit. Les droits de tiers et des dépôts sources non distribués restent inchangés. Voir la [politique de licences](../../../docs/LICENSING.md).
+
 Reprise du vérificateur de site_laurent : robots.txt, sitemap.xml, balises robots/canonical, présence d'un type de données structurées déclaré, pages provisoires. Node.js 22+ sans dépendance (module ES). Il lit seulement des fichiers locaux existants ; ne construit pas le site, ne l'héberge pas, n'ouvre aucune URL et n'appelle aucun moteur de recherche.
 
 ## Utilisation

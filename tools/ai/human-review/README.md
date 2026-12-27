@@ -1,5 +1,7 @@
 # Notation humaine appariée (hors ligne)
 
+> **Mise à jour de licence — 27 décembre 2026.** Les restrictions historiques ci-dessous décrivent l’autorisation initiale d’extraction. Le propriétaire a depuis autorisé la publication sous MIT des composants dont il détient les droits, inclus dans Agent Toolkit. Les droits de tiers et des dépôts sources non distribués restent inchangés. Voir la [politique de licences](../../../docs/LICENSING.md).
+
 Python 3.11+ ; bibliothèque standard, aucun modèle, réseau, compte, ni appel d'API. Ce port du tutoriel analyse des réponses **déjà générées et notées humainement**. Il n'évalue pas automatiquement la pertinence, la factualité ou la qualité d'un modèle.
 
 ```sh

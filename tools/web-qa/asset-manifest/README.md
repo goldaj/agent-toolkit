@@ -1,5 +1,7 @@
 # Contrôle de manifeste d'assets WebP
 
+> **Mise à jour de licence — 27 décembre 2026.** Les restrictions historiques ci-dessous décrivent l’autorisation initiale d’extraction. Le propriétaire a depuis autorisé la publication sous MIT des composants dont il détient les droits, inclus dans Agent Toolkit. Les droits de tiers et des dépôts sources non distribués restent inchangés. Voir la [politique de licences](../../../docs/LICENSING.md).
+
 Extraction du test existant `tests/card-art-manifest.test.js` de Fishinggame. Node.js 22+, module standard ; aucun navigateur, aucun appel réseau, aucune génération ni modification de données. Le vérificateur lit uniquement un répertoire local d'assets destiné à la recette et les fichiers explicitement fournis.
 
 ```sh

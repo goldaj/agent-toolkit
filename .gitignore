@@ -2,3 +2,18 @@ node_modules/
 __pycache__/
 *.py[cod]
 .venv/
+
+# Credentials and private local configuration must never be tracked.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+credentials.json
+secrets.json

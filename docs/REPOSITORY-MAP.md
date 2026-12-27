@@ -1,6 +1,6 @@
 # Cartographie des repositories Goldaj — 23 décembre 2026
 
-Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la liste complète et de leur structure/documentation. Classement structurel, pas certification d'exécution ou de qualité. Les branches par défaut ont été utilisées, sauf précision. Les résultats restent à réactualiser à chaque migration. L'analyse n'a exécuté aucun outil ni expérimenté sur des données de production.
+Photographie publiée de 43 dépôts sous le compte goldaj, à partir de leur structure/documentation. Le périmètre présenté exclut les éléments hors publication. Classement structurel, pas certification d'exécution ou de qualité. Les branches par défaut ont été utilisées, sauf précision. Les résultats restent à réactualiser à chaque migration. L'analyse n'a exécuté aucun outil ni expérimenté sur des données de production.
 
 | Classe | Nombre | Sens |
 |---|---:|---|
@@ -9,7 +9,7 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 | C | 8 | Application/test/build classique, outil métier autonome insuffisamment identifié |
 | D | 4 | Dépôt documentaire ; absence d'outil non problématique |
 | E | 1 | Archivé ; reprendre seulement si justifié |
-| F | 5 | Qualification limitée à la racine ou exclu (sauvegarde) |
+| F | 4 | Qualification limitée à la racine |
 
 ## Inventaire
 
@@ -58,7 +58,6 @@ Photographie de 44 dépôts visibles sous le compte goldaj, à partir de la list
 | bitcoin-scan | F | Structure racine seulement, pas de qualification opérationnelle |
 | bitcoin-transaction-history | F | Structure racine seulement, pas de qualification opérationnelle |
 | wallet-autonome | F | Structure racine seulement, pas de qualification opérationnelle |
-| jade-secrets-backup | F | Exclu de l'inspection compte tenu de sa fonction |
 
 ## Cibles de mutualisation
 

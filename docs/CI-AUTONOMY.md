@@ -19,6 +19,8 @@ python -m pip install -r requirements-skills.txt
 python -B scripts/validate-tool-catalog.py
 python -B scripts/check-media-skills.py --catalog-only
 python -B scripts/check-ci-isolation.py
+python -B scripts/check-publication.py
+python -B scripts/test-publication-check.py
 ```
 
 Le dernier contrôle vérifie les sélecteurs simples push et pull_request, les actions employées, les paramètres de checkout, les commandes de récupération courantes et les appels directs aux comparateurs. Il ne prouve pas l’absence de tout accès réseau indirect. Relire le code invoqué lors de la revue. Aucun test de domaine ne doit surveiller tout le catalogue. Ajouter ou modifier une règle de routage avec un test correspondant.

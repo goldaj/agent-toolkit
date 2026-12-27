@@ -1,14 +1,42 @@
 # Agent Toolkit
-Référentiel privé Goldaj, v0.11.3. Point d’entrée commun de l’écosystème Goldaj : 34 skills, outils exécutables, prompts et standards pour ChatGPT, Codex et autres agents.
+Agent Toolkit est un kit de compétences, d'outils et de pratiques réutilisables pour les agents IA, maintenu par Goldaj. Il aide à développer, auditer, tester, documenter et transmettre des projets de manière reproductible.
+
+**Licence MIT** · 34 skills · 43 capacités (35 locales et 8 externes) · 5 bundles exécutables · Python et JavaScript · méthodologie GOLD-R&D.
+
+Les outils locaux fonctionnent à partir de données explicitement fournies. Les références aux projets et fournisseurs externes servent à documenter la provenance et les intégrations ; leur accès n'est pas nécessaire pour installer ou tester le toolkit seul, et n'est pas accordé par ce dépôt.
 
 [CI autonome](docs/CI-AUTONOMY.md). Aucun clone de projet tiers requis pour installer les skills, valider le catalogue ou lancer les tests du toolkit. Les fournisseurs externes et comparaisons de provenance sont facultatifs.
 
 Lire [AGENTS.md](AGENTS.md), puis le [guide d’intégration](docs/INTEGRATION.md). Les règles locales restent applicables.
 
+## Démarrage rapide
+
+1. Obtenir une copie de confiance du dépôt à une révision validée, puis ouvrir [AGENTS.md](AGENTS.md).
+2. Identifier un besoin dans [TOOLING.md](TOOLING.md) et lire le `SKILL.md` correspondant. Les outils locaux ont leurs propres guides, prérequis, exemples neutres et tests.
+3. Vérifier les contrats du toolkit avec Python 3.11+ et Git :
+
+```bash
+python -m pip install -r requirements-skills.txt
+python scripts/validate-tool-catalog.py
+python scripts/check-media-skills.py --catalog-only
+python scripts/check-ci-isolation.py
+python scripts/check-publication.py
+```
+
+Sous Windows, le script facultatif `scripts/install-skills.ps1` copie les compétences dans `~/.agents/skills` sans écraser celles déjà installées. Sur d'autres systèmes, copier le dossier complet de chaque skill dans le répertoire de compétences configuré par le client. Vérifier les prérequis et la découverte effective avant usage.
+
+Les cinq bundles de production disposent d'un [guide dédié](docs/PORTABLE-SKILLS.md), y compris les dépendances Node et les tests. Les tests de domaine sont documentés dans [tools/README.md](tools/README.md). Ne pas exécuter de sources tierces ni d'instructions non vérifiées.
+
+## Contribution et sécurité
+
+Les contributions sont bienvenues selon [les conventions de contribution](docs/CONTRIBUTING-TOOLKIT.md). Utiliser des exemples synthétiques, documenter la provenance et préserver les contrats et tests existants. Voir [SECURITY.md](SECURITY.md) pour signaler une vulnérabilité sans divulguer de données sensibles.
+
+Le code et la documentation éligibles de ce dépôt sont publiés sous [licence MIT](LICENSE). Les composants tiers, notices d'origine et fournisseurs externes conservent leurs licences propres ; voir [la politique de licences](docs/LICENSING.md).
+
 ## Point d’entrée des projets
 - [TOOLING.md — choisir une capacité](TOOLING.md) : outils réellement disponibles, fournisseurs externes et chantiers proposés.
 - [Catalogue exploitable par machine](catalog/capabilities.json) : identifiants stables, états, entrées déclarées et provenance.
-- [Cartographie des 44 repositories](docs/REPOSITORY-MAP.md) : photographie du 23 décembre 2026, niveau d’outillage et priorités.
+- [Cartographie des projets](docs/REPOSITORY-MAP.md) : photographie du 23 décembre 2026, niveau d’outillage et priorités.
 - **[Passation Codex — reprise de l'adoption](docs/HANDOFF-CENTRALIZATION.md)** : lots livrés, preuves, ordre proposé des pilotes, critères de recette et suivi des consommateurs.
 - [Plan de généralisation P1–P3](docs/MIGRATION-ROADMAP.md) : chantiers validés, état réel et critères de migration.
 - [Contribution et maintenance](docs/CONTRIBUTING-TOOLKIT.md) : remontée des améliorations, compatibilité, branches, publication.

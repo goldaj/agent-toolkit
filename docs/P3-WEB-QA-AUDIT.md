@@ -1,6 +1,6 @@
 # P3 — Qualité des applications web
 
-23 décembre 2026. Lot validé par le propriétaire dans la feuille de route : généraliser les outils existants, pas de création d'un framework de tests, pas de migration des consommateurs ni déploiement. Réexamen de 44 dépôts visibles, 42 arbres récursifs inspectés par marqueurs de structure ; backup de secrets exclu sans lire de données ; arbre global TRAME trop volumineux, index des sous-arbres tools et research de la même révision que P2-B/P2-C consulté. Audit ciblé sur branches par défaut et chemins repérés, pas audit exhaustif de toutes archives, versions ou branches. Tests locaux et artefacts fictifs uniquement.
+23 décembre 2026. Lot validé par le propriétaire dans la feuille de route : généraliser les outils existants, pas de création d'un framework de tests, pas de migration des consommateurs ni déploiement. Réexamen de 44 dépôts visibles, 42 arbres récursifs inspectés par marqueurs de structure ; certains éléments hors périmètre non inspectés ; arbre global TRAME trop volumineux, index des sous-arbres tools et research de la même révision que P2-B/P2-C consulté. Audit ciblé sur branches par défaut et chemins repérés, pas audit exhaustif de toutes archives, versions ou branches. Tests locaux et artefacts fictifs uniquement.
 
 ## Sources de généralisation
 
@@ -28,7 +28,7 @@
 - twitch-pokemon-chat-bot : tests de runtime/votes, interactions communautaires spécifiques, pas d'automatisation généralisée. tuto-mini-llm-from-scratch, inference-optimisation-lab, prompt-engineering-lab, entrainement-ia-prediction-bourse-experiments, prototype-analyse-sentiment-marche : outils IA/recherche P2-C ; pas de nouvelle QA web autonome identifiée. 
 - [novel-writing-toolkit](https://github.com/goldaj/novel-writing-toolkit/tree/91a4cf91f6738fc6d67cfa87d568a305a479c660) fournisseur autonome, resurrectes, le-garcon-et-la-libellule, books-prototypes : production littéraire, export HTML/EPUB éventuel et contrôles éditoriaux P1-C, pas de duplications. 
 - [trame-chartist-research](https://github.com/goldaj/trame-chartist-research/tree/7be7eb18b2fa09dc27b5c53e66841c8c040f215a), recherche-anciens-brevets, p-vs-np : protocoles, résultats, rapports et tests scientifiques, pas de nouvel outil QA web autonome repéré. market-data-library, btc-historical-data : collecte/données, pas QA d'interface générique repérée. 
-- projects-incubator, Notepad, knowledge : idées/notes, pas de création nouvelle. satoshi, bitcoin-scan, bitcoin-transaction-history, wallet-autonome : hors périmètre, pas audit de sécurité ni mécanisme opérationnel. jade-secrets-backup explicitement exclu. agent-toolkit : point d'entrée de référence.
+- projects-incubator, Notepad, knowledge : idées/notes, pas de création nouvelle. satoshi, bitcoin-scan, bitcoin-transaction-history, wallet-autonome : hors périmètre, pas audit de sécurité ni mécanisme opérationnel. agent-toolkit : point d'entrée de référence.
 
 ## Outils livrés
 

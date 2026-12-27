@@ -1,5 +1,7 @@
 # Provenance — extraction interne du 23 décembre 2026
 
+> **Mise à jour de licence — 27 décembre 2026.** Les restrictions historiques ci-dessous décrivent l’autorisation initiale d’extraction. Le propriétaire a depuis autorisé la publication sous MIT des composants dont il détient les droits, inclus dans Agent Toolkit. Les droits de tiers et des dépôts sources non distribués restent inchangés. Voir la [politique de licences](../../../docs/LICENSING.md).
+
 Autorisation du propriétaire : généraliser l'existant vers le dépôt privé Agent Toolkit, en préservant les projets sources. Source épinglée Jade : [37350073a1a786cb55c83d3b510af178ea65eda7](https://github.com/goldaj/jade-vtuber/tree/37350073a1a786cb55c83d3b510af178ea65eda7).
 
 | Outil central | Source exacte | Blob Git | Modification |

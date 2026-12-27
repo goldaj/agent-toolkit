@@ -1,6 +1,6 @@
 # P2-B — Réalité augmentée, simulation et mesure
 
-23 décembre 2026. Décision du propriétaire : inclure explicitement le mode AR de Jade ; généraliser les outils existants avant de proposer des créations nouvelles. Sources lues à leur branche par défaut, épinglées ci-dessous. 44 dépôts visibles ; 42 arbres récursifs inspectés par marqueurs de structure ; backup de secrets exclu sans lire les données. Arbre TRAME global trop grand, mais racine et sous-arbres tools (15 entrées) et research (5219 entrées) inspectés via index récursif non tronqué. Ce scan ne constitue pas un audit de toutes les archives, branches ou données.
+23 décembre 2026. Décision du propriétaire : inclure explicitement le mode AR de Jade ; généraliser les outils existants avant de proposer des créations nouvelles. Sources lues à leur branche par défaut, épinglées ci-dessous. 44 dépôts visibles ; 42 arbres récursifs inspectés par marqueurs de structure ; certains éléments hors périmètre non inspectés. Arbre TRAME global trop grand, mais racine et sous-arbres tools (15 entrées) et research (5219 entrées) inspectés via index récursif non tronqué. Ce scan ne constitue pas un audit de toutes les archives, branches ou données.
 
 ## Sources de généralisation et limites
 
@@ -22,7 +22,7 @@
 - inference-optimisation-lab, mini-llm-local, tuto-mini-llm-from-scratch, prompt-engineering-lab, prototype-analyse-sentiment-marche : métriques IA et études d'inférence, P2-C ; source archivée à qualifier.
 - [object-inspector](https://github.com/goldaj/object-inspector/tree/7104603cf9ad083ef54f31fef96334db7e5c9003) : rendu et export turntables (graphisme / P3) et tests du jeu, pas simulateur spatial AR repéré. twitch-streamer-dashboard : diagnostic audiovisuel et tests de collecteur ; futur consommateur de mesures de présentation selon pertinence, P3 ; twitch-pokemon-chat-bot : simulation de votes métier, P1-B ou test applicatif.
 - moonrail-narrative-deckbuilder, fishinggame, luciole-de-poche, roguelite-bestiary-deckbuilder, evertrail-exploration-roguelite, chess-roguelite, game-prototypes, programming-experiments, glitch-runner : simulations de règles de jeu, P1-B, pas de nouveau moteur générique. 
-- novel-writing-toolkit, resurrectes, le-garcon-et-la-libellule, books-prototypes : production littéraire P1-C. tuto-android, tuto-angular, site_laurent : QA P2-A/P3. Notepad, knowledge : notes et inventaires. satoshi, bitcoin-scan, bitcoin-transaction-history, wallet-autonome : aucun outillage AR/simulation spatiale repéré par les marqueurs ; hors périmètre, pas d'audit de sécurité. jade-secrets-backup exclu. agent-toolkit : point d'entrée de référence, bundles et GOLD-R&D existants.
+- novel-writing-toolkit, resurrectes, le-garcon-et-la-libellule, books-prototypes : production littéraire P1-C. tuto-android, tuto-angular, site_laurent : QA P2-A/P3. Notepad, knowledge : notes et inventaires. satoshi, bitcoin-scan, bitcoin-transaction-history, wallet-autonome : aucun outillage AR/simulation spatiale repéré par les marqueurs ; hors périmètre, pas d'audit de sécurité. agent-toolkit : point d'entrée de référence, bundles et GOLD-R&D existants.
 
 ## Livrables et preuves
 

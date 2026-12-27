@@ -20,3 +20,5 @@ jobs:
       - run: python scripts/validate-tool-catalog.py
       - run: python scripts/check-media-skills.py --catalog-only
       - run: python scripts/check-ci-isolation.py
+      - run: python scripts/test-publication-check.py
+      - run: python scripts/check-publication.py

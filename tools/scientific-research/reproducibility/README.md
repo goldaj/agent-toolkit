@@ -1,5 +1,7 @@
 # Comparaison sémantique de résultats scientifiques (CSV)
 
+> **Mise à jour de licence — 27 décembre 2026.** Les restrictions historiques ci-dessous décrivent l’autorisation initiale d’extraction. Le propriétaire a depuis autorisé la publication sous MIT des composants dont il détient les droits, inclus dans Agent Toolkit. Les droits de tiers et des dépôts sources non distribués restent inchangés. Voir la [politique de licences](../../../docs/LICENSING.md).
+
 Le comparateur existant de RETRO-LAB (recherche-anciens-brevets) est détaché de la régénération des modèles physiques. Il prend deux fichiers CSV UTF-8 locaux déjà produits ; il ne lance aucun modèle ni expérience, n'écrit pas de résultat et n'appelle aucun service. Python 3.11+, bibliothèque standard.
 
 ```sh

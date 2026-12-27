@@ -1,5 +1,7 @@
 # Provenance et périmètre interne — 23 décembre 2026
 
+> **Mise à jour de licence — 27 décembre 2026.** Les restrictions historiques ci-dessous décrivent l’autorisation initiale d’extraction. Le propriétaire a depuis autorisé la publication sous MIT des composants dont il détient les droits, inclus dans Agent Toolkit. Les droits de tiers et des dépôts sources non distribués restent inchangés. Voir la [politique de licences](../../../docs/LICENSING.md).
+
 Extraction autorisée vers Agent Toolkit privé, pour généraliser des outils déjà présents, sans modifier les dépôts sources.
 
 | Source figée | Blob Git | Utilisation |

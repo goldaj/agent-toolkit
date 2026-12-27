@@ -1,6 +1,6 @@
 # P2-A — QA Android, mobiles et interfaces web mobiles
 
-Photographie du 23 décembre 2026 : 44 dépôts visibles, arbres récursifs inspectés pour 42 (branche par défaut, pas toutes les archives). Une sauvegarde de secrets exclue sans lecture ; TRAME : arbre récursif indisponible, racine, tools, research et workflows inspectés par index, aucune piste mobile identifiée à ce niveau. Scan des marqueurs de structure et scripts pertinents, pas preuve d'absence exhaustive de code mobile. [Cartographie générale](REPOSITORY-MAP.md).
+Photographie du 23 décembre 2026 : 44 dépôts visibles, arbres récursifs inspectés pour 42 (branche par défaut, pas toutes les archives). Éléments hors périmètre non inspectés ; TRAME : arbre récursif indisponible, racine, tools, research et workflows inspectés par index, aucune piste mobile identifiée à ce niveau. Scan des marqueurs de structure et scripts pertinents, pas preuve d'absence exhaustive de code mobile. [Cartographie générale](REPOSITORY-MAP.md).
 
 | Projet / source | Outils et usages identifiés | Décision |
 |---|---|---|

@@ -1,5 +1,7 @@
 # Évaluation appariée de réponses exactes
 
+> **Mise à jour de licence — 27 décembre 2026.** Les restrictions historiques ci-dessous décrivent l’autorisation initiale d’extraction. Le propriétaire a depuis autorisé la publication sous MIT des composants dont il détient les droits, inclus dans Agent Toolkit. Les droits de tiers et des dépôts sources non distribués restent inchangés. Voir la [politique de licences](../../../docs/LICENSING.md).
+
 Adaptation de l'évaluateur historique de Prompt Engineering Lab, sans corpus ni modèle. Python 3.11+ (bibliothèque standard, tests également compatibles avec 3.10). Entrées locales autorisées, pseudonymisées : ne jamais transférer de conversations, prompts privés, identifiants réels ou réponses sensibles dans le toolkit.
 
 ## Contrat et utilisation

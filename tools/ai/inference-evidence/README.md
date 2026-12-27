@@ -1,5 +1,7 @@
 # Métriques hors ligne de preuves d'inférence déjà collectées
 
+> **Mise à jour de licence — 27 décembre 2026.** Les restrictions historiques ci-dessous décrivent l’autorisation initiale d’extraction. Le propriétaire a depuis autorisé la publication sous MIT des composants dont il détient les droits, inclus dans Agent Toolkit. Les droits de tiers et des dépôts sources non distribués restent inchangés. Voir la [politique de licences](../../../docs/LICENSING.md).
+
 Noyaux existants de vérification par run d'Inference Optimisation Lab, séparés de son protocole A0/A1 + A/B/C/D. Python 3.11+ et bibliothèque standard uniquement. Rien n'est mesuré par cet outil : il traite des fichiers locaux fournis explicitement. Les fixtures et tous les exemples sont synthétiques.
 
 ## Mesures de latence

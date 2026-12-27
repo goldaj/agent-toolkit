@@ -1,5 +1,7 @@
 # Vérification du contenu local et des ressources référencées
 
+> **Mise à jour de licence — 27 décembre 2026.** Les restrictions historiques ci-dessous décrivent l’autorisation initiale d’extraction. Le propriétaire a depuis autorisé la publication sous MIT des composants dont il détient les droits, inclus dans Agent Toolkit. Les droits de tiers et des dépôts sources non distribués restent inchangés. Voir la [politique de licences](../../../docs/LICENSING.md).
+
 Reprise des contrôles de contenu de site_laurent : présence des titres/textes, formats syntaxiques téléphone et courriel, références aux ressources, listes non vides et vérification des marqueurs provisoires avant publication. Node.js 22+ (module ES, bibliothèque standard). Aucun téléchargement, aucune vérification HTTP, aucun lancement d'application, aucun accès automatique à une configuration distante.
 
 ## Utilisation

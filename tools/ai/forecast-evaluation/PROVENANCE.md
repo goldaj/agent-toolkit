@@ -1,5 +1,7 @@
 # Provenance — métriques probabilistes
 
+> **Mise à jour de licence — 27 décembre 2026.** Les restrictions historiques ci-dessous décrivent l’autorisation initiale d’extraction. Le propriétaire a depuis autorisé la publication sous MIT des composants dont il détient les droits, inclus dans Agent Toolkit. Les droits de tiers et des dépôts sources non distribués restent inchangés. Voir la [politique de licences](../../../docs/LICENSING.md).
+
 | Fichier source figé | Blob | Adaptation |
 |---|---|---|
 | [trame-chartist-research/research/benchmark_synthetic/bootstrap.py](https://github.com/goldaj/trame-chartist-research/blob/7be7eb18b2fa09dc27b5c53e66841c8c040f215a/research/benchmark_synthetic/bootstrap.py) | `a3c803eab60d09cfc7f8112cbdb10f23dce49203` | moving_block_interval conservé, validation de seed et entrée explicite ; pas des données ou fonctions de regroupement de marché |

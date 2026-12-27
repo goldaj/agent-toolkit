@@ -1,5 +1,7 @@
 # Mesure locale de tours d'interaction
 
+> **Mise à jour de licence — 27 décembre 2026.** Les restrictions historiques ci-dessous décrivent l’autorisation initiale d’extraction. Le propriétaire a depuis autorisé la publication sous MIT des composants dont il détient les droits, inclus dans Agent Toolkit. Les droits de tiers et des dépôts sources non distribués restent inchangés. Voir la [politique de licences](../../../docs/LICENSING.md).
+
 Noyau extrait de Jade, sans runtime, fournisseur, réseau, compte, conversation ou stockage permanent. Python 3.11+, bibliothèque standard. Mesure des étapes d'un tour local ou préenregistré, par catégories neutres (platform, modality).
 
 ```python

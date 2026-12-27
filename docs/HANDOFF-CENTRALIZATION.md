@@ -18,10 +18,10 @@ Le référentiel reste en **0.11.3** avec 43 entrées. Le code de cette version 
 
 La centralisation P1–P3 est livrée. Le présent document est le point de reprise opérationnel, pas une autorisation supplémentaire de modifier ou publier un projet. Ne pas refaire les extractions déjà validées. Aucun lot d'adoption des outils P1–P3 n'a été exécuté dans cette phase. Les anciennes intégrations de skills et GOLD-R&D éventuelles doivent être préservées et contrôlées, pas écrasées.
 
-- Dépôt de référence : `goldaj/agent-toolkit`, privé, v0.11.0.
+- Dépôt de référence : `goldaj/agent-toolkit`, v0.11.0 au moment de ce relevé historique.
 - Baseline de code testée et livrée : [`86a5a46c683301e79f273f3e14405aed867bcc7b`](https://github.com/goldaj/agent-toolkit/commit/86a5a46c683301e79f273f3e14405aed867bcc7b). À cette révision, `main` et `develop` étaient identiques. La passation qui suit est documentaire ; vérifier les têtes actuelles avant intervention.
 - 34 skills, 43 entrées catalogue (35 disponibles en local, 8 externes), 5 bundles portables historiques conservés. [Catalogue](../catalog/capabilities.json), [TOOLING](../TOOLING.md), [arborescence](../tools/README.md).
-- 44 dépôts cartographiés, y compris répertoires de jeux/prototypes et ouvrages dans les dépôts génériques ; qualification partielle pour cinq dépôts dont la sauvegarde exclue. [Inventaire](REPOSITORY-MAP.md).
+- 43 dépôts présentés dans la cartographie publiée, y compris répertoires de jeux/prototypes et ouvrages dans les dépôts génériques ; qualification partielle pour quatre dépôts. [Inventaire](REPOSITORY-MAP.md).
 - Les outils spécifiques, ressources, paramètres et données métier restent dans leurs projets. Les changements de centralisation P1–P3 ont été concentrés dans Agent Toolkit, sauf la généralisation P1-C.2 effectuée dans son fournisseur canonique Novel Writing Toolkit ; aucun dépôt **consommateur** migré ni produit déployé.
 - Les deux fournisseurs autonomes restent les sources de vérité de leur code : VTube Physics Lab (`f7e55ea8e93f312e7fdc0f799d2a8adc3617e78c`) et [Novel Writing Toolkit](providers/novel-writing-toolkit.md) (`91a4cf91f6738fc6d67cfa87d568a305a479c660`). Références historiques à revérifier, jamais de copie intégrale dans le toolkit.
 - Consigne propriétaire : généraliser l'existant, conserver sa qualité. Les idées nouvelles sont au backlog des audits ; ne pas les développer sans décision explicite. Favoriser les tests locaux reproductibles et les contrôles CI existants plutôt que des invocations de modèles ou des campagnes coûteuses.
@@ -72,7 +72,7 @@ Ordre **proposé** par l'agent de passation, à adapter aux priorités et autori
 | 4 — cas sensibles et spécifiques | jade-vtuber, hyperliquid-btc-pilot, p-vs-np, twitch-pokemon-chat-bot | Audit documentaire en premier ; toute modification nécessite le périmètre autorisé. Jade : préserver la production depuis develop, mobile, mode AR et Live2D, aucune relivraison. Hyperliquid : préserver protections et branche réellement en production, aucun changement de trading. P vs NP : aucune réservation/soumission ; pas de nouvelle recherche. Twitch bot : ne pas interagir avec des comptes réels. |
 | 5 — rapprocher si besoin identifié | market-data-library, btc-historical-data | Cartographier en lecture seule : provenance, versions, formats. Toute mutualisation non livrée déjà reste proposition au backlog. |
 | Documentaires / registres | knowledge, Notepad, projects-incubator | Références de compétences et inventaire par projet/œuvre ; pas d'outillage imposé aux idées sans code. |
-| Hors périmètre | prototype-analyse-sentiment-marche, satoshi, bitcoin-scan, bitcoin-transaction-history, wallet-autonome, jade-secrets-backup | Archivé, qualification limitée ou sauvegarde exclue ; ne rien réactiver, ne pas inspecter la sauvegarde. Toute nouvelle qualification demande un périmètre spécifique. |
+| Hors périmètre | prototype-analyse-sentiment-marche, satoshi, bitcoin-scan, bitcoin-transaction-history, wallet-autonome | Archivé ou qualification limitée ; ne rien réactiver sans autorisation. Toute nouvelle qualification demande un périmètre spécifique. |
 
 ## Procédure par consommateur (pas de migration globale)
 

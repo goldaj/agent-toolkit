@@ -60,6 +60,16 @@ class Isolation(unittest.TestCase):
             with self.subTest(name=name):
                 check_steps(workflow)
 
+    def test_read_only_unprivileged_workflows(self):
+        for name, workflow in self.workflows.items():
+            with self.subTest(name=name):
+                self.assertNotIn("pull_request_target", workflow["on"])
+                self.assertEqual(workflow.get("permissions"), {"contents": "read"})
+                for job in workflow["jobs"].values():
+                    self.assertEqual(job.get("runs-on"), "ubuntu-latest")
+                    self.assertNotIn("permissions", job)
+                self.assertNotIn("secrets.", (WORKFLOWS / name).read_text(encoding="utf-8"))
+
     def test_triggers(self):
         for event in ("pull_request", "push"):
             for name, workflow in self.workflows.items():
