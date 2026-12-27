@@ -1,0 +1,4 @@
+interface:
+  display_name: "Qualité des scènes 3D"
+  short_description: "Vérifier les exports et mesurer le rendu Godot"
+  default_prompt: "Utilise $scene-3d-qa pour vérifier les GLB et comparer deux rendus de cette scène à cadrage constant."

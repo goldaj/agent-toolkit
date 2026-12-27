@@ -1,7 +1,7 @@
 # Agent Toolkit
 Agent Toolkit est un kit de compétences, d'outils et de pratiques réutilisables pour les agents IA, maintenu par Goldaj. Il aide à développer, auditer, tester, documenter et transmettre des projets de manière reproductible.
 
-**Licence MIT** · 34 skills · 43 capacités (35 locales et 8 externes) · 5 bundles exécutables · Python et JavaScript · méthodologie GOLD-R&D.
+**Licence MIT** · 35 skills · 44 capacités (36 locales et 8 externes) · 5 bundles exécutables · Python, JavaScript et GDScript · méthodologie GOLD-R&D.
 
 Les outils locaux fonctionnent à partir de données explicitement fournies. Les références aux projets et fournisseurs externes servent à documenter la provenance et les intégrations ; leur accès n'est pas nécessaire pour installer ou tester le toolkit seul, et n'est pas accordé par ce dépôt.
 
@@ -68,6 +68,7 @@ Le code et la documentation éligibles de ce dépôt sont publiés sous [licence
 - [literature-review](skills/literature-review/SKILL.md) — Analyser la littérature
 - [narrative-review](skills/narrative-review/SKILL.md) — Contrôler la cohérence narrative
 - [game-balancing](skills/game-balancing/SKILL.md) — Équilibrer un jeu
+- [scene-3d-qa](skills/scene-3d-qa/SKILL.md) — Vérifier une scène 3D
 - [asset-management](skills/asset-management/SKILL.md) — Gérer les ressources créatives
 
 ## Production graphique, animation et mesure
@@ -86,6 +87,7 @@ Le code et la documentation éligibles de ce dépôt sont publiés sous [licence
 
 ## Outils d'équilibrage généralisés
 
+- [scene-3d-qa](skills/scene-3d-qa/SKILL.md) — [Contrôler les GLB, les placements et le rendu Godot](tools/game-development/scene-3d/README.md).
 - [game-balancing](skills/game-balancing/SKILL.md) — [Trois outils locaux](tools/game-development/balancing/README.md) issus de Moonrail, Chess, Bestiaire et Idle Clicker. [Cartographie et backlog P1-B](docs/P1-B-GAME-BALANCING-AUDIT.md).
 
 - [Inventaire détaillé jeux, prototypes et idées](docs/P1-B-GAME-COVERAGE.md) — contrôle syntaxique Python et audit des fins accessibles en complément.

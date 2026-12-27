@@ -1,0 +1,9 @@
+config_version=5
+
+[application]
+config/name="Scene QA sample"
+config/features=PackedStringArray("4.4", "Forward Plus")
+
+[rendering]
+renderer/rendering_method="forward_plus"
+environment/defaults/default_clear_color=Color(0.071, 0.118, 0.18, 1)

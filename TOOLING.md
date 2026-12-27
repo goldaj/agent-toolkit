@@ -1,6 +1,6 @@
 # Catalogue des capacités Goldaj
 
-Point d'entrée fonctionnel : partir d'un besoin, choisir une compétence ou un outil, lire sa documentation et vérifier son statut. [README](README.md) recense l'ensemble des 34 skills ; [catalog/capabilities.json](catalog/capabilities.json) indexe les outils exécutables, fournisseurs externes et candidats de migration.
+Point d'entrée fonctionnel : partir d'un besoin, choisir une compétence ou un outil, lire sa documentation et vérifier son statut. [README](README.md) recense l'ensemble des 35 skills ; [catalog/capabilities.json](catalog/capabilities.json) indexe les outils exécutables, fournisseurs externes et candidats de migration.
 
 ## Statuts
 
@@ -23,6 +23,8 @@ Les cinq bundles restent autoportants dans `skills/` pour préserver leur distri
 ## Outils classés sous tools/
 
 Graphisme / Live2D : [live2d-generic-tooling](tools/graphics-animation/live2d/README.md) — deux outils existants de Jade généralisés (export motion3 + validation structurelle modèle3), code Python autonome et profil neutre. [Skill](skills/live2d-runtime-tooling/SKILL.md) · [Provenance](tools/graphics-animation/live2d/PROVENANCE.md) · [cartographie et idées à valider ultérieurement](docs/P1-A-LIVE2D-AUDIT.md).
+
+[scene-3d-qa](skills/scene-3d-qa/SKILL.md) — [Contrôler les GLB, les placements et le rendu Godot](tools/game-development/scene-3d/README.md). Prises de vue et mesures séparées, tests Python sans moteur. [Origine et comparaisons](tools/game-development/scene-3d/PROVENANCE.md).
 
 Jeux : [game-balance-tooling](tools/game-development/balancing/README.md) — audit de cartes et decks, agrégation de parties et économie incrémentale, généralisés à partir de quatre jeux. [Skill](skills/game-balancing/SKILL.md) · [Provenance](tools/game-development/balancing/PROVENANCE.md) · [cartographie et backlog P1-B](docs/P1-B-GAME-BALANCING-AUDIT.md).
 
