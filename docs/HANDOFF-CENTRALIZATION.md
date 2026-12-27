@@ -1,10 +1,12 @@
 # Passation Codex — centralisation des outils Goldaj
 
+**27 décembre · Scènes 3D.** Le propriétaire demande explicitement le transfert des outils généraux d’Aincrad. Le [périmètre vérifié](../tools/game-development/scene-3d/PROVENANCE.md) porte sur les exports GLB, les placements et la comparaison de scènes Godot. Les anciennes exclusions restent historiques sur ce point précis. Les données, l’art, les profils et les livraisons du jeu restent locaux.
+
 **26 décembre · Coiffures.** Suivre [le guide du fournisseur](../skills/live2d-runtime-tooling/SKILL.md#coiffures-et-accessoires) pour sortir une trace avec ses cibles à la pose courante. L’option `--strands` du [comparateur](../skills/animation-quality-testing/SKILL.md) lit les couples racine et pointe. Vérifier la dispersion sur un passage animé. Le rendu et les poses restent privés chez le consommateur.
 
 **26 décembre · Gestuelle.** Le [guide Live2D](../skills/live2d-runtime-tooling/SKILL.md) relie le fournisseur à la comparaison de trois articulations en local. Trajectoires en `motion-2d/v1`, sans SDK dans ce dépôt. Les révisions d’extractions antérieures restent historiques.
 
-Ouverture le 23 décembre 2026. Mise à jour le 26 décembre 2026. Destinataires : Codex, ChatGPT et tout agent reprenant ce chantier.
+Ouverture le 23 décembre 2026. Mise à jour le 27 décembre 2026. Destinataires : Codex, ChatGPT et tout agent reprenant ce chantier.
 
 ## Reprendre ici
 
@@ -12,7 +14,7 @@ Ouverture le 23 décembre 2026. Mise à jour le 26 décembre 2026. Destinataires
 
 Le référentiel reste en **0.11.3** avec 43 entrées. Le code de cette version est figé à [`e5041c1`](https://github.com/goldaj/agent-toolkit/commit/e5041c177f31f4f46d03eabd664e2c9ba9bf826f). Les révisions plus anciennes restent valides pour les profils qui les ont testées. Les tableaux contiennent les SHA de départ, les guides de reproduction, les preuves et les limites.
 
-**Aincrad reste exclu. Ne plus redéployer le site de Laurent en production.** Cette dernière consigne prévaut sur l’autorisation antérieure des publications web après CI verte. Voir l’historique de la vague 2 avant toute intervention. Aucune autre livraison implicite. La levée ultérieure de l’exclusion de Jade couvre cette intégration locale sur develop. Conserver la [CI autonome](CI-AUTONOMY.md) dans les deux sens.
+**Aincrad reste exclu des vagues générales, avec l’exception 3D ci-dessus. Ne plus redéployer le site de Laurent en production.** Cette dernière consigne prévaut sur l’autorisation antérieure des publications web après CI verte. Voir l’historique de la vague 2 avant toute intervention. Aucune autre livraison implicite. La levée ultérieure de l’exclusion de Jade couvre cette intégration locale sur develop. Conserver la [CI autonome](CI-AUTONOMY.md) dans les deux sens.
 
 ## État historique à la fin de la centralisation
 

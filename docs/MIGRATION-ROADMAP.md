@@ -1,5 +1,7 @@
 # Feuille de route de généralisation — P1 à P3
 
+**27 décembre 2026 · Scènes 3D.** Le propriétaire a ouvert ce volet circonscrit. [Contrats et mesures](../tools/game-development/scene-3d/README.md) extraits des implémentations existantes, avec [témoins et recette](../tools/game-development/scene-3d/PROVENANCE.md). L’adoption avec révision figée relève du consommateur. Les cinq bundles antérieurs restent à leur place.
+
 **26 décembre 2026 · Coiffures.** Le [fournisseur Live2D](https://github.com/goldaj/vtube-physics-lab/tree/f7e55ea8e93f312e7fdc0f799d2a8adc3617e78c) maintient l’atelier des cheveux, ses profils génériques et les lecteurs. Le [contrôle central](../skills/animation-quality-testing/SKILL.md) analyse les attaches et les écarts entre pointes par `--strands`. Aucune copie de l’atelier dans le toolkit.
 
 **26 décembre 2026 · Extension du fournisseur Live2D.** Le [Lab sur develop](https://github.com/goldaj/vtube-physics-lab/tree/cfa0b4cf6e753e72d17584ce3836f43fb82e6b53) conserve l’éditeur, le montage des bras, les deux lecteurs et l’export de trajectoires. La [comparaison](../skills/animation-quality-testing/SKILL.md) reste locale et indépendante. Les SHA des audits ci-dessous correspondent aux lots d’origine.
