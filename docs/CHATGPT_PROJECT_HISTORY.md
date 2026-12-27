@@ -1,5 +1,12 @@
 # Index des échanges sur Agent Toolkit
 
+## 27 décembre 2026 · Outils de scène 3D
+
+- **Propriétaire** — Demande de ranger dans Agent Toolkit ce qui est généralisable pour les scènes 3D et de conserver les outils propres à l’univers, les données et le suivi de ses étages dans le projet. La demande actualise sur ce périmètre l’ancienne exclusion de l’intégration.
+- **Assistant** — Vérifie le catalogue et les licences. Isole le contrôle des exports, le format des placements et le banc de comparaison sans copier les décors. Décrit les critères dans [la provenance de l’outil](../tools/game-development/scene-3d/PROVENANCE.md).
+- **Assistant** — Comparaison sur deux exports, quatre couples de vues et une mesure en mouvement, puis vérification de l’exemple indépendant. Correction d’une fuite si la série de vues est rejetée. Ajout du [skill de contrôle](../skills/scene-3d-qa/SKILL.md).
+- **Couverture** — Synthèse des échanges concernant le toolkit, sans horodatage individuel fiable. Les messages du travail graphique, les traces et les captures restent chez le consommateur.
+
 ## 26 décembre 2026 · Coiffures souples
 
 - **Propriétaire** — Demande des mèches plus libres et la réutilisation ou la création d’un outil pour les coiffures. Précise le suivi de la tête en rotation. La demande antérieure d’entretenir les outils communs et la documentation s’applique.

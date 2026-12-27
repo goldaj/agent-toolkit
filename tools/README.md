@@ -20,6 +20,8 @@ Les domaines sont des cibles de rangement, non des répertoires déjà peuplés.
 
 ## Capacités rangées
 
+- [game-development/scene-3d](game-development/scene-3d/README.md) contrôle les exports GLB et les placements, compare les vues et les temps de trame dans Godot.
+
 - [graphics-animation/live2d](graphics-animation/live2d/README.md) : deux scripts existants généralisés depuis Jade, sans modèle ni SDK, avec provenance et parité synthétique.
 
 - [game-development/balancing](game-development/balancing/README.md) : audit statique de cartes/decks, observations de parties et économie incrémentale. Trois outils issus de quatre jeux, sans moteur embarqué.

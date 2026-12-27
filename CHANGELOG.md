@@ -1,5 +1,9 @@
 # Changelog
 
+## Contrôle des scènes 3D — 27 décembre 2026
+
+Extraction de [deux outils](tools/game-development/scene-3d/README.md) et ajout du [guide d’usage](skills/scene-3d-qa/SKILL.md). Vérification des exports et de leur tampon MultiMesh, captures et mesures Godot. Neuf tests synthétiques, exemple graphique autonome et [preuves de parité](tools/game-development/scene-3d/PROVENANCE.md). Les contenus et règles de chaque jeu restent locaux. Le catalogue atteint 35 skills et 44 capacités, dont 36 locales.
+
 ## Préparation de la publication MIT — 27 décembre 2026
 
 - Autorisation de publication sous MIT des composants dont le propriétaire détient les droits ; notices d’origine conservées et périmètre des fournisseurs externes inchangé.
