@@ -494,3 +494,7 @@ python -B tools/game-development/scene-3d/coplanar_axis_probe.py modele.glb --me
 ## Profil topographique de régions explicites
 
 [Diagnostic facultatif de topographie](MESH_REGION_TOPOGRAPHY.md) : mesurer la plus haute intersection dans une tranche Y déclarée sur une grille XZ de centres de cellules, comparer la couverture, le relief et les hauteurs normalisées de régions nommées. Contrat et asset épinglés par SHA-256, aucune transformation implicite. Ne pas traiter une absence de hit comme un trou sans attendu documenté et preuve visuelle ; pas de gate artistique ou physique. Contrôles natifs et preuve rapprochée séparés.
+
+## Continuité échantillonnée de joints explicites
+
+[Diagnostic facultatif](MESH_SEAM_CONTINUITY.md) : rayons horizontaux finis sur chemin, normale, hauteurs et maillages explicitement déclarés ; exclusions motivées jamais comptées comme hits. Source/contrat épinglés par SHA-256. Un manque demande inspection, un hit n’établit ni continuité complète ni approbation visuelle. Contrôles natifs séparés.

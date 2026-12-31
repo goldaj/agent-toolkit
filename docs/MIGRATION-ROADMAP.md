@@ -101,3 +101,5 @@ Extension facultative scène 3D : diagnostics d'appui local et de position des v
 **31 décembre 2026 — Extraction complémentaire 3D.** [Primitives d’ornements et plateaux](../tools/game-development/scene-3d/ORNEMENTS_PLATEAUX.md) (API facultative, deux sources historiques, parité métrique), adoption consommateur seulement après recette indépendante. Aucun déplacement de source ni modification de moteur.
 
 **31 décembre 2026 — Topographie locale des surfaces 3D.** [Diagnostic facultatif](../tools/game-development/scene-3d/MESH_REGION_TOPOGRAPHY.md), complément des contrôles de support et de matériau ; douze tests synthétiques. Adoption par révision épinglée après recette locale, preuves visuelles et moteur indépendants, sans migration automatique.
+
+**31 décembre 2026 — Prévol de continuité de joints 3D.** [Diagnostic facultatif](../tools/game-development/scene-3d/MESH_SEAM_CONTINUITY.md) sur géométrie locale épinglée et rayons explicites ; dix tests neutres, adoption par révision approuvée après comparaison locale et contrôle visuel natif indépendant. Aucun changement de scène ni contrainte globale.

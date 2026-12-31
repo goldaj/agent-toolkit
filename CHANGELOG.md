@@ -1,5 +1,9 @@
 # Changelog
 
+## Continuité échantillonnée des joints 3D — 31 décembre 2026
+
+- Diagnostic local GLB épinglé, rayons horizontaux finis, exclusions motivées, contrôles et budgets explicites ; dix tests synthétiques. Aucun verdict esthétique, physique ou moteur.
+
 ## Diagnostic facultatif de répétitions exactes par zones - 31 décembre 2026
 
 - Comparaison de payloads de maillages statiques GLB au sein d'une scène, cache par accessor, zones et rôles déclarés, variantes géométriques dissociées, empreintes d'entrée et budgets. 25 tests synthétiques positifs/négatifs et CLI. Aucun verdict esthétique ni migration.

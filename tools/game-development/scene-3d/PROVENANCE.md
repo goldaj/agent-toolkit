@@ -126,3 +126,7 @@ Extension générique originale sous MIT sur base Agent Toolkit `8e546d0c3a994de
 ## Topographie locale des régions — 31 décembre 2026
 
 Noyau original MIT, généralisation facultative d’un diagnostic manuel de surfaces dans un consommateur 3D. Réutilise les noyaux triangulaires et de projection existants du toolkit, sur la base de develop 8e546d0c3a994dec3f8e4d529ccce4939c9cd40e. Douze tests synthétiques sur données neutres et parité locale exacte des six grilles et métriques entre prototype et version épinglée ; cas volontaire de fente sous-échantillonnée et d’ambiguïté de normalisation. Les données, identifiants, preuves visuelles et contrats privés restent dans le consommateur. Pas de score artistique, contrôle physique, shader ou moteur ; retour arrière par abandon de l’usage facultatif, sans modification de scène ni des anciens diagnostics.
+
+## Continuité échantillonnée des joints — 31 décembre 2026
+
+Noyau original MIT, généralisation facultative d’un contrôle manuel de joint sur consommateur 3D. Réutilise lecteur GLB, BVH et noyau rayon-triangle du toolkit sur base develop 025d933935ada570c252014a5599dd15c3773842. Prototype source SHA-256 61dbf5bcd676f29947987215e76bca2e9c5ca0967ca0218481b80f61295aa4fe, dix tests neutres et revue indépendante, témoins locaux comparatifs favorables ; paramètres, données et résultats privés restent dans le consommateur. Pas de score artistique, étanchéité, collision ni moteur ; retour arrière par abandon du diagnostic opt-in, sans modification de scène.
