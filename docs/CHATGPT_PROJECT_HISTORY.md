@@ -106,3 +106,5 @@ Suite du fil accessible après la première clôture. Les échanges techniques i
 - **Assistant** (résumé) - Généralisation du diagnostic facultatif d’appui entre occurrences, complément du contrôle intra-maillage. Contrat à transformations explicites, neuf tests synthétiques et parité des témoins sur deux scènes privées autorisées, sans transfert d’actifs ni avis artistique automatique.
 
 - **Assistant** (résumé) - Généralisation du prévol de suspensions de plafond d’un modèle 3D : recherche horizontale bornée, pas de modification automatique. Neuf tests synthétiques et parité sur 56 cas réels privés, sans transfert des actifs. Distinct du contact par-dessous et du contrôle physique natif.
+
+- **Assistant** (résumé) - Généralisation facultative d’une grille plane colorée avec sampler pur fourni, cache des coins, UV continu, huit tests et trois parités binaires privées après durcissement des domaines numériques. Aucun asset ou motif transféré, aucun verdict esthétique ni migration consommateur automatique.
