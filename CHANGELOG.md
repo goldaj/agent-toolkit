@@ -3,7 +3,7 @@
 ## Audit de collections d'intérieurs - 31 décembre 2026
 
 - [Contrôle complémentaire](tools/game-development/scene-3d/README.md#vérifier-la-variété-et-les-preuves-dune-collection-dintérieurs) : empreintes de triangles locaux, recouvrement des meubles primaires, identité déclarée de carte et porte, captures PNG et journaux d'essai empreintés. Le contrôle géométrique ne prouve ni variété visuelle, ni qualité, ni chargement de carte.
-- Nouveau module MIT indépendant ; neuf tests synthétiques et neuf tests du module historique. Lire les limites et [preuves](tools/game-development/scene-3d/PROVENANCE.md#extension-audit-dintérieurs--31-décembre-2026). Pas de modification du moteur ou de déploiement, adoption consommateur séparée.
+- Nouveau module MIT indépendant ; onze tests synthétiques et neuf tests du module historique. Lire les limites et [preuves](tools/game-development/scene-3d/PROVENANCE.md#extension-audit-dintérieurs--31-décembre-2026). Pas de modification du moteur ou de déploiement, adoption consommateur séparée.
 
 
 ## Contrôle des scènes 3D — 27 décembre 2026

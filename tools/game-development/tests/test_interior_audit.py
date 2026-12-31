@@ -11,7 +11,7 @@ import unittest
 import zlib
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scene-3d"))
-from interior_audit import GLB, audit
+from interior_audit import GLB, audit, compare_shapes
 import interior_audit
 
 TOOL = Path(interior_audit.__file__)
@@ -88,7 +88,8 @@ class InteriorAuditTests(unittest.TestCase):
     def test_valid(self):
         r = self.run_audit()
         self.assertTrue(r["ok"], r["issues"])
-        self.assertEqual(r["pairwise"][0]["primary_jaccard"], 0)
+        self.assertEqual(r["pairwise"], [])
+        self.assertEqual(r["disjoint_pairs"], 1)
         self.assertEqual(r["interiors"]["a"]["primary"][0]["triangles"], 1)
         self.assertEqual(r["interiors"]["a"]["views"][0]["dimensions"], [2, 2])
 
@@ -142,6 +143,29 @@ class InteriorAuditTests(unittest.TestCase):
         self.assertFalse(r["ok"])
         self.assertTrue(any("not_run" in s for s in r["issues"]))
         self.assertTrue(any("identical screenshot" in s for s in r["issues"]))
+
+    def test_large_disjoint_collection_has_no_pair_rows(self):
+        n = 19745
+        sets = {f"room{i:05d}": {f"mesh{i:05d}-1", f"mesh{i:05d}-2"} for i in range(n)}
+        result = compare_shapes(sets, 0.6)
+        self.assertEqual(result["pairs_total"], n * (n - 1) // 2)
+        self.assertEqual(result["disjoint_pairs"], result["pairs_total"])
+        self.assertEqual(result["pairwise"], [])
+        self.assertEqual(result["violating_pairs"], 0)
+
+    def test_sparse_overlap_counts_and_bounded_detail(self):
+        sets = {"a": {"x", "y"}, "b": {"x", "y"}, "c": {"y"}, "d": {"z"}}
+        result = compare_shapes(sets, 0.4, max_reported_pairs=1)
+        self.assertEqual(result["pairs_total"], 6)
+        self.assertEqual(result["pairs_with_overlap"], 3)
+        self.assertEqual(result["violating_pairs"], 3)
+        self.assertEqual(result["disjoint_pairs"], 3)
+        self.assertTrue(result["pairwise_truncated"])
+        self.assertTrue(result["violation_samples_truncated"])
+        self.assertEqual(result["max_primary_overlap_observed"], 1.0)
+        self.assertEqual(len(result["pairwise"]), 1)
+        self.assertEqual(len(result["violation_samples"]), 1)
+        self.assertEqual(compare_shapes(sets, 0.5)["violating_pairs"], 1)
 
     def test_stale_asset_sha_and_duplicate_check(self):
         m = deepcopy(self.manifest)

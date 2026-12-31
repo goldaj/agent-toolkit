@@ -6,7 +6,8 @@ from __future__ import annotations
 
 import argparse
 from hashlib import sha256
-from itertools import combinations
+from bisect import bisect_right
+from collections import Counter, defaultdict
 import json
 import math
 from pathlib import Path
@@ -134,6 +135,47 @@ def _png_size(path):
     return [width, height]
 
 
+def compare_shapes(shape_sets, threshold, max_reported_pairs=1000):
+    """Compare only pairs sharing a primary signature, using bounded report memory.
+
+    Counts are exact; only detail rows are capped. There is no iteration over
+    the disjoint pairs, which dominate collections with original furniture.
+    Worst-case cost remains quadratic when nearly every interior shares a shape.
+    """
+    ids = sorted(shape_sets)
+    inverted = defaultdict(list)
+    for key in ids:
+        for shape in shape_sets[key]:
+            inverted[shape].append(key)
+    pair_count = violation_count = 0
+    maximum = 0.0
+    rows, violation_samples = [], []
+    for a in ids:
+        shared = Counter()
+        for signature in shape_sets[a]:
+            keys = inverted[signature]
+            start = bisect_right(keys, a)
+            shared.update(keys[start:])
+        for b, common in sorted(shared.items()):
+            # All comparisons here have at least one shared primary shape.
+            score = common / (len(shape_sets[a]) + len(shape_sets[b]) - common)
+            pair_count += 1
+            maximum = max(maximum, score)
+            row = {"a": a, "b": b, "primary_jaccard": round(score, 6), "shared_primary_shapes": common}
+            if len(rows) < max_reported_pairs:
+                rows.append(row)
+            if score > threshold:
+                violation_count += 1
+                if len(violation_samples) < max_reported_pairs:
+                    violation_samples.append(row)
+    total = len(ids) * (len(ids) - 1) // 2
+    return {"pairs_total": total, "pairs_with_overlap": pair_count,
+            "disjoint_pairs": total - pair_count, "violating_pairs": violation_count,
+            "max_primary_overlap_observed": round(maximum, 6), "pairwise": rows,
+            "pairwise_truncated": len(rows) < pair_count, "violation_samples": violation_samples,
+            "violation_samples_truncated": len(violation_samples) < violation_count}
+
+
 def audit(asset_root, evidence_root, manifest):
     asset_root, evidence_root = Path(asset_root).resolve(), Path(evidence_root).resolve()
     contract = _mapping(manifest, "manifest")
@@ -145,6 +187,7 @@ def audit(asset_root, evidence_root, manifest):
     engine = _text(contract.get("engine"), "engine version/profile")
     revision = _text(contract.get("revision"), "tested scene revision")
     minimum = _integer(contract.get("min_primary_shapes", 2), "min_primary_shapes", 1)
+    max_pairs = _integer(contract.get("max_reported_pairs", 1000), "max_reported_pairs", 1)
     results, issues = {}, []
     seen_maps, seen_doors, seen_capture_hashes = set(), set(), set()
     shape_sets = {}
@@ -220,17 +263,11 @@ def audit(asset_root, evidence_root, manifest):
                         "asset_sha256": assets, "primary": primary, "shared": shared,
                         "views": captures, "passed_checks": sorted(passed)}
 
-    overlaps = []
-    for a, b in combinations(sorted(results), 2):
-        x, y = shape_sets[a], shape_sets[b]
-        common = x & y
-        score = len(common) / len(x | y) if x | y else 0
-        overlaps.append({"a": a, "b": b, "primary_jaccard": round(score, 6), "shared_primary_shapes": len(common)})
-        if score > threshold:
-            issues.append(f"{a}/{b}: primary shape overlap {score:.3f} > {threshold:.3f}")
+    compared = compare_shapes(shape_sets, threshold, max_pairs)
+    if compared["violating_pairs"]:
+        issues.append(f"{compared['violating_pairs']} primary shape pairs exceed overlap {threshold:.3f}; see violation_samples")
     return {"schema": SCHEMA, "engine": engine, "revision": revision, "ok": not issues, "issues": issues,
-            "interiors": results, "pairwise": overlaps}
-
+            "interiors": results, **compared}
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
