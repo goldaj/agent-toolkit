@@ -463,6 +463,14 @@ Axe vertical `--up y` (comme glTF) ou `--up z` (comme Blender) obligatoire; adap
 
 **Aucun seuil automatique.** Une silhouette identique peut masquer une cavité bouchée, mauvais assemblage, UV, normales, ombrage, occultation, déformation ou détails plus fins que le pixel. Aucun LOD généré, aucune simplification d'objet vedette par cet outil. Les relevés réels à angles et distances normales et rapprochées, les changements de lumière et la revue indépendante demeurent nécessaires, et le modèle source doit rester disponible. Un désaccord de silhouette invite à revoir la réduction plutôt qu'à changer le seuil. Garder les rapports du projet dans le projet.
 
+## Diagnostic facultatif des recouvrements coplanaires alignés
+
+[coplanar_axis_probe.py](COPLANAR_AXIS_PROBE.md) examine, dans un maillage sélectionné, des triangles presque situés sur un même plan d'axe local avec aire projetée commune positive. Il complète le diagnostic strict inter-lots, notamment sur des joints superposés et des artefacts sombres. Le total est **une somme par paires, non une union**. Les normales opposées restent signalées, les contacts de bord d'aire nulle non. Les jointures voulues sont légitimes; un budget dépassé refuse le diagnostic plutôt que de tronquer. Pas d'analyse des transformations d'instances, des rotations arbitraires ou du contexte shader; zéro alerte ne certifie pas l'absence de z-fighting ni la qualité. Contrôler le rendu natif, les coordonnées et le contact avant correction.
+
+```sh
+python -B tools/game-development/scene-3d/coplanar_axis_probe.py modele.glb --mesh meuble --out rapport-neuf.json
+```
+
 ## Primitives facultatives de tressage métrique
 
 [API du tressage volumétrique](TRESSAGE_ARTISANAL.md) : axes elliptiques, brins alternés et sections lissées, faces et UV via récepteur Python. Outil de construction (pas un diagnostic QA), sans Blender obligatoire. Les fonds, contacts, silhouettes, éclairage, collisions, LOD et la revue esthétique restent à la charge de l'auteur et du consommateur.

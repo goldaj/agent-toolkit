@@ -124,6 +124,7 @@
       "skill": "skills/scene-3d-art-review/SKILL.md",
       "entrypoints": [
         "tools/game-development/scene-3d/mesh_intersections.py",
+        "tools/game-development/scene-3d/coplanar_axis_probe.py",
         "tools/game-development/scene-3d/composition_diagnostic.py",
         "tools/game-development/scene-3d/semantic_layout.py",
         "tools/game-development/scene-3d/camera_diagnostic.py"
