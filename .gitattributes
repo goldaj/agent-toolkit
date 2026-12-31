@@ -4,3 +4,6 @@ skills/**/*.json text eol=lf
 tools/game-development/scene-3d/** text eol=lf
 tools/game-development/tests/test_scene_3d.py text eol=lf
 tools/game-development/tests/fixtures/wicker_v1_reference.py text eol=lf
+
+tools/game-development/tests/fixtures/medaillons_v1_reference.py text eol=lf
+tools/game-development/tests/fixtures/plateaux_v1_reference.py text eol=lf

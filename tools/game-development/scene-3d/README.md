@@ -482,3 +482,7 @@ python -B tools/game-development/scene-3d/coplanar_axis_probe.py modele.glb --me
 ## Panneaux à couleurs échantillonnées
 
 [API facultative `sampled_panel_grid.py`](SAMPLED_PANEL_GRID.md) : grille plane métrique, axes uniformes ou segmentés, UV et couleurs de coins continues. Le cache évite de répéter les appels d’un sampler pur, centre conservé, ordre exact des faces. Le motif, le récepteur, la matière, la résolution, le cadre et le rendu restent à la charge du consommateur. Tests indépendants sans moteur. Aucun asset ni diagnostic artistique.
+
+## Primitives facultatives d’ornements et plateaux
+
+[API métrique](ORNEMENTS_PLATEAUX.md) : reliefs fermés, jetons décoratifs, grille hexagonale et joints paramétrés. Adaptateur de faces, pas de GLB prêt à publier, ni mécanique jouable, ni qualité certifiée.
