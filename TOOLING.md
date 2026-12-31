@@ -68,3 +68,7 @@ Contrôle de cohérence local (Python 3.11+, bibliothèque standard) : `python s
 [Diagnostic de parcours par capsule](tools/game-development/scene-3d/README.md#diagnostic-de-parcours-par-capsule-facultatif) : prévol des surfaces de collision, stations et segments horizontaux (pas de navigation simulée).
 
 [Diagnostic des éventails géométriques étroits](tools/game-development/scene-3d/README.md#diagnostic-facultatif-des-éventails-géométriques-étroits) : prévol facultatif des apex éloignés de voisins regroupés (pas de verdict de qualité).
+
+[Profil des surfaces et matières GLB](tools/game-development/scene-3d/README.md#profil-facultatif-des-surfaces-et-matières-glb) : géométrie locale, attributs, matériaux déclarés et couche entière explicite uniquement si le projet la définit. Pas de certification.
+
+[Diagnostics facultatifs d'appui et de position des vues](tools/game-development/scene-3d/README.md#diagnostics-facultatifs-dappui-des-objets-et-de-position-des-vues) : écarts locaux entre composants et contrôle indépendant pied/tête/capsule de l'œil de caméra.
