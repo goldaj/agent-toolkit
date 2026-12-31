@@ -1,7 +1,7 @@
 # Agent Toolkit
 Agent Toolkit est un kit de compétences, d'outils et de pratiques réutilisables pour les agents IA, maintenu par Goldaj. Il aide à développer, auditer, tester, documenter et transmettre des projets de manière reproductible.
 
-**Licence MIT** · 35 skills · 44 capacités (36 locales et 8 externes) · 5 bundles exécutables · Python, JavaScript et GDScript · méthodologie GOLD-R&D.
+**Licence MIT** · 36 skills · 45 capacités (37 locales et 8 externes) · 5 bundles exécutables · Python, JavaScript et GDScript · méthodologie GOLD-R&D.
 
 Les outils locaux fonctionnent à partir de données explicitement fournies. Les références aux projets et fournisseurs externes servent à documenter la provenance et les intégrations ; leur accès n'est pas nécessaire pour installer ou tester le toolkit seul, et n'est pas accordé par ce dépôt.
 
@@ -69,6 +69,7 @@ Le code et la documentation éligibles de ce dépôt sont publiés sous [licence
 - [narrative-review](skills/narrative-review/SKILL.md) — Contrôler la cohérence narrative
 - [game-balancing](skills/game-balancing/SKILL.md) — Équilibrer un jeu
 - [scene-3d-qa](skills/scene-3d-qa/SKILL.md) — Vérifier une scène 3D
+- [scene-3d-art-review](skills/scene-3d-art-review/SKILL.md) - Revue artistique et contrôle ciblé des traversées.
 - [asset-management](skills/asset-management/SKILL.md) — Gérer les ressources créatives
 
 ## Production graphique, animation et mesure

@@ -109,14 +109,26 @@
       ]
     },
     {
+      "id": "scene-3d-art-review",
+      "domain": "game-development",
+      "status": "available",
+      "description": "Revue artistique multi-angle et détection ciblée des traversées inter-lots, avec preuves et limites. Aucun verdict esthétique automatique.",
+      "documentation": "tools/game-development/scene-3d/README.md",
+      "skill": "skills/scene-3d-art-review/SKILL.md",
+      "entrypoints": [
+        "tools/game-development/scene-3d/mesh_intersections.py"
+      ]
+    },
+    {
       "id": "python-game-source-qa",
       "domain": "game-development",
       "status": "available",
-      "description": "Contrôle syntaxique Python sans importer les jeux, extrait de Game Prototypes.",
+      "description": "Contrôle syntaxique Python sans importer les jeux, extrait de Game Prototypes. Diagnostic optionnel des littéraux d’arguments.",
       "documentation": "tools/game-development/source-qa/README.md",
       "skill": "skills/regression-testing/SKILL.md",
       "entrypoints": [
-        "tools/game-development/source-qa/validate_source.py"
+        "tools/game-development/source-qa/validate_source.py",
+        "tools/game-development/source-qa/literal_argument_lint.py"
       ]
     },
     {
