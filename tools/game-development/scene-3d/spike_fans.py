@@ -63,7 +63,7 @@ def audit(path,meshes=None,**kw):
     for n in sorted(selected):
         hits=suspicious_fans(decoded(g,n),**cfg)
         if hits:out[n]=hits
-    return {'schema':'mesh-spike-fan-advisory/1','sha256':digest(path),'scope':'Local baked mesh geometry; no node transforms or artistic verdict','meshes':sorted(selected),'thresholds':cfg,'mesh_hits':out,'count':sum(map(len,out.values()))}
+    return {'schema':'mesh-spike-fan-advisory/1','sha256':digest(path),'scope':'Local baked mesh geometry, single identity-transformed root occurrence required; no artistic verdict','meshes':sorted(selected),'thresholds':cfg,'mesh_hits':out,'count':sum(map(len,out.values()))}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('glb',type=pathlib.Path);p.add_argument('--mesh',action='append',help='exact mesh name, repeat for selection; default all');p.add_argument('--out',type=pathlib.Path)

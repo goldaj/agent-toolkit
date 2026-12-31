@@ -33,6 +33,9 @@ class Tests(unittest.TestCase):
       r=audit(p);self.assertEqual(r['count'],1);self.assertEqual(r['meshes'],['long','normal']);self.assertEqual(audit(p,['normal'])['count'],0)
       for bad in ([],['missing'],['long','long']):
         with self.assertRaises(ValueError):audit(p,bad)
+      p.write_bytes(fixture([('long',cone(.84,.018)),('normal',cone(.04,.018))],translated=True))
+      with self.assertRaises(ValueError):audit(p,['normal'])
+      self.assertEqual(audit(p,['long'])['count'],1)
       cmd=[sys.executable,str(pathlib.Path(__file__).resolve().parents[1]/'scene-3d/spike_fans.py'),str(p),'--mesh','long']
       proc=subprocess.run(cmd,capture_output=True,check=True);self.assertEqual(json.loads(proc.stdout)['count'],1)
 if __name__=='__main__':unittest.main()
