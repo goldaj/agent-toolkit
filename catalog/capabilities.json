@@ -112,11 +112,12 @@
       "id": "scene-3d-art-review",
       "domain": "game-development",
       "status": "available",
-      "description": "Revue artistique multi-angle et détection ciblée des traversées inter-lots, avec preuves et limites. Aucun verdict esthétique automatique.",
+      "description": "Revue artistique multi-angle et détection ciblée des traversées inter-lots, indices de composition planaire, avec preuves et limites. Aucun verdict esthétique automatique.",
       "documentation": "tools/game-development/scene-3d/README.md",
       "skill": "skills/scene-3d-art-review/SKILL.md",
       "entrypoints": [
-        "tools/game-development/scene-3d/mesh_intersections.py"
+        "tools/game-development/scene-3d/mesh_intersections.py",
+        "tools/game-development/scene-3d/composition_diagnostic.py"
       ]
     },
     {
