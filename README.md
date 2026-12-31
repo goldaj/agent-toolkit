@@ -68,7 +68,7 @@ Le code et la documentation éligibles de ce dépôt sont publiés sous [licence
 - [literature-review](skills/literature-review/SKILL.md) — Analyser la littérature
 - [narrative-review](skills/narrative-review/SKILL.md) — Contrôler la cohérence narrative
 - [game-balancing](skills/game-balancing/SKILL.md) — Équilibrer un jeu
-- [scene-3d-qa](skills/scene-3d-qa/SKILL.md) — Vérifier une scène 3D (diagnostic de silhouettes LOD facultatif)
+- [scene-3d-qa](skills/scene-3d-qa/SKILL.md) — Vérifier une scène 3D (diagnostics facultatifs de silhouettes LOD et d’appuis entre instances)
 - [scene-3d-art-review](skills/scene-3d-art-review/SKILL.md) - Revue artistique et contrôle ciblé des traversées.
 - [asset-management](skills/asset-management/SKILL.md) — Gérer les ressources créatives
 
