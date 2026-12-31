@@ -86,3 +86,5 @@ Contrôle de cohérence local (Python 3.11+, bibliothèque standard) : `python s
 [Continuité échantillonnée des joints 3D](tools/game-development/scene-3d/MESH_SEAM_CONTINUITY.md) : diagnostic borné de rayons horizontaux au droit de joints déclarés et exclusions motivées.
 
 [Écart vertical projeté entre surfaces triangulées](tools/game-development/scene-3d/MESH_PROJECTED_CLEARANCE.md) : extrema analytiques par recouvrement positif, ROI et faces déclarées, GLB épinglé ; aucun verdict physique ni artistique.
+
+[Controle par lot de contacts projetes](tools/game-development/scene-3d/MESH_CONTACT_BATCH.md) : paires support/dessous ou surface visible declarees, extrema analytiques et couverture conjointe echantillonnee. Aucun verdict automatique.
