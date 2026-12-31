@@ -56,3 +56,21 @@ les excluant explicitement d'après le moteur. Les indices ne distinguent
 pas automatiquement la face visible d'un meuble agrégé, ni sa qualité
 perçue. Les données, rapports et noms du consommateur restent chez lui ;
 aucune preuve native ni seuil esthétique n'est transféré.
+
+## Extension capsule et parcours échantillonné - 31 décembre 2026
+
+Noyau extrait d'un prototype de contrôle en amont et rendu indépendant
+du moteur, sur base e9757eb (MIT). Les coordonnées, dimensions et données
+du consommateur ne sont pas incluses. Protocole : une paroi à distance
+0,28 doit être signalée pour un rayon 0,31 ; une paroi à 0,32 est seulement
+dans la marge 0,34 ; déplacer le pied au-delà de cette marge doit
+supprimer le témoin. Une surface au-dessus de la tête dans la marge
+doit rester détectable. Vérifier supports ignorés, dégénérescences,
+transitions non échantillonnées, déterminisme et budgets.
+Six tests synthétiques indépendants. Une comparaison privée autorisée
+avant/après correction d'un repère natif occupé sur GLB identique
+a donné 0,275000572 unité du maillage de collision (<0,31), puis aucun
+triangle à portée 0,34 après déplacement. Cela ne démontre ni contrôle
+du moteur ni succès du cheminement global. Les rapports et leur provenance
+exacte restent chez le consommateur. Pas de remplacement des tests
+natifs, pas de gate automatique.
