@@ -21,6 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - run: python -m pip install -r tools/game-development/scene-3d/requirements-silhouette.txt
       - name: Catalog and synthetic tests
         run: |
           python scripts/validate-tool-catalog.py

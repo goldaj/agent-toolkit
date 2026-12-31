@@ -100,3 +100,5 @@ Suite du fil accessible après la première clôture. Les échanges techniques i
 - **Assistant** (résumé) - Diagnostic facultatif des vides et pans de mur, distinct des tests moteur et de la revue visuelle. Quatre nouveaux tests synthétiques sur données neutres ; aucun seuil esthétique automatique.
 
 - **Assistant** (résumé) - Généralisation séparée du prototype de placement par zones/variante et contraintes. Six tests neutres, aucun avis esthétique automatique ni données du projet consommateur.
+
+- **Assistant** (résumé) - Généralisation du diagnostic facultatif silhouette et réduction de triangles pour géométrie secondaire, avec dix tests synthétiques et 48 vues de parité locale. Aucun actif ou nom du consommateur transféré; aucun avis artistique ni simplification automatique.
