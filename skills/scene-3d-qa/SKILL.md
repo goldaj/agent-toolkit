@@ -1,6 +1,6 @@
 ---
 name: scene-3d-qa
-description: Contrôler un export Blender GLB et ses placements MultiMesh ou comparer visuellement une scène Godot 4 en mesurant ses trames. À employer pour diagnostiquer une perte de canal, un tampon corrompu, un changement de profil graphique, de LOD, d’éclairage ou de géométrie.
+description: Contrôler un export Blender GLB, ses placements MultiMesh, la diversité des modèles et preuves d’une série d’intérieurs, ou comparer les vues et mesurer le rendu Godot 4. À employer pour diagnostiquer une perte de canal, un tampon corrompu, un changement de profil graphique, de LOD, d’éclairage ou de géométrie.
 ---
 
 # Vérifier un rendu 3D
@@ -17,3 +17,7 @@ Lire le [mode d’emploi](../../tools/game-development/scene-3d/README.md) et le
 ## Restitution
 
 Indiquer quel export a été contrôlé, les variantes testées, les sorties comparables, les défauts restants et la prochaine vérification. Fournir des captures du moteur sans retouche. Tenir séparées les mesures sur écran, en stéréo simulée et en casque. Garder les contenus graphiques, journaux de partie et choix de direction artistique dans leur projet.
+
+## Collection d'intérieurs distincts
+
+Lire le [contrat d'audit d'intérieurs](../../tools/game-development/scene-3d/README.md#vérifier-la-variété-et-les-preuves-dune-collection-dintérieurs). Fixer le témoin visuel et les seuils de diversité avant production. Déclarer les meshes primaires des meubles identitaires dans chaque GLB, et les éléments communs séparément. Ne pas accepter une nouvelle identité parce que le modèle a simplement été renommé, recoloré ou mis à l'échelle. Lancer `interior_audit.py` avec les empreintes des assets, la version et le profil moteur, les preuves de parcours et les PNG non retouchés. Vérifier en jeu la carte réellement chargée, l'entrée et le retour, puis relire chaque vue à hauteur d'œil, en sens inverse, en déplacement et au changement de lumière. Garder les constats et corrections artistiques dans le projet. Un lot ne peut être considéré validé sur le seul audit géométrique ou un rendu Blender : il faut une preuve du moteur et une revue critique des volumes, matières, mobilier et cheminements.

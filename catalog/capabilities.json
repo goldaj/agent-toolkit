@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-31",
   "capabilities": [
     {
       "id": "image-layer-extraction",
@@ -99,12 +99,13 @@
       "id": "scene-3d-qa",
       "domain": "game-development",
       "status": "available",
-      "description": "Vérifier des GLB, encoder et contrôler les placements MultiMesh, comparer les vues et mesurer le rendu Godot.",
+      "description": "Vérifier des GLB, encoder et contrôler les placements MultiMesh, comparer les vues et mesurer le rendu Godot, contrôler la variété des maillages identitaires et les preuves locales.",
       "documentation": "tools/game-development/scene-3d/README.md",
       "skill": "skills/scene-3d-qa/SKILL.md",
       "entrypoints": [
         "tools/game-development/scene-3d/scene_assets.py",
-        "tools/game-development/scene-3d/bench.gd"
+        "tools/game-development/scene-3d/bench.gd",
+        "tools/game-development/scene-3d/interior_audit.py"
       ]
     },
     {

@@ -1,5 +1,10 @@
 # Index des échanges sur Agent Toolkit
 
+## 31 décembre 2026 · Intérieurs de qualité
+
+- **Propriétaire** - Demande d’industrialiser les nouvelles créations d’intérieurs distincts, avec des outils et skills réutilisables, contrôles de qualité et intégration après validation.
+- **Assistant** - Extension de la [QA 3D](../tools/game-development/scene-3d/README.md#vérifier-la-variété-et-les-preuves-dune-collection-dintérieurs) par signature des triangles locaux, preuves empreintées et critères de variété séparés du jugement artistique. Tests synthétiques autonomes ; adoption du consommateur distincte.
+
 ## 27 décembre 2026 · Outils de scène 3D
 
 - **Propriétaire** — Demande de ranger dans Agent Toolkit ce qui est généralisable pour les scènes 3D et de conserver les outils propres à l’univers, les données et le suivi de ses étages dans le projet. La demande actualise sur ce périmètre l’ancienne exclusion de l’intégration.

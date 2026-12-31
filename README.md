@@ -87,7 +87,7 @@ Le code et la documentation éligibles de ce dépôt sont publiés sous [licence
 
 ## Outils d'équilibrage généralisés
 
-- [scene-3d-qa](skills/scene-3d-qa/SKILL.md) — [Contrôler les GLB, les placements et le rendu Godot](tools/game-development/scene-3d/README.md).
+- [scene-3d-qa](skills/scene-3d-qa/SKILL.md) — [Contrôler les GLB, les placements, le rendu Godot et les preuves de diversité des intérieurs](tools/game-development/scene-3d/README.md).
 - [game-balancing](skills/game-balancing/SKILL.md) — [Trois outils locaux](tools/game-development/balancing/README.md) issus de Moonrail, Chess, Bestiaire et Idle Clicker. [Cartographie et backlog P1-B](docs/P1-B-GAME-BALANCING-AUDIT.md).
 
 - [Inventaire détaillé jeux, prototypes et idées](docs/P1-B-GAME-COVERAGE.md) — contrôle syntaxique Python et audit des fins accessibles en complément.

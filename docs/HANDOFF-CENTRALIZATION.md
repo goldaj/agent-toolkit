@@ -1,5 +1,7 @@
 # Passation Codex — centralisation des outils Goldaj
 
+**31 décembre · Audit d’intérieurs.** Le [contrôle complémentaire](../tools/game-development/scene-3d/README.md#vérifier-la-variété-et-les-preuves-dune-collection-dintérieurs) a une interface générique et aucune donnée de jeu. Aucun changement de comportement des deux outils historiques. Après intégration de cette contribution, l’adoption doit rester épinglée à une révision vérifiée et la preuve de parcours reste à la charge du consommateur.
+
 **27 décembre · Scènes 3D.** Le propriétaire demande explicitement le transfert des outils généraux d’Aincrad. Le [périmètre vérifié](../tools/game-development/scene-3d/PROVENANCE.md) porte sur les exports GLB, les placements et la comparaison de scènes Godot. Les anciennes exclusions restent historiques sur ce point précis. Les données, l’art, les profils et les livraisons du jeu restent locaux.
 
 **26 décembre · Coiffures.** Suivre [le guide du fournisseur](../skills/live2d-runtime-tooling/SKILL.md#coiffures-et-accessoires) pour sortir une trace avec ses cibles à la pose courante. L’option `--strands` du [comparateur](../skills/animation-quality-testing/SKILL.md) lit les couples racine et pointe. Vérifier la dispersion sur un passage animé. Le rendu et les poses restent privés chez le consommateur.
