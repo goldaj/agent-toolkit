@@ -165,6 +165,17 @@
       ]
     },
     {
+      "id": "mesh-region-topography",
+      "domain": "game-development",
+      "status": "available",
+      "description": "Diagnostic facultatif de topographie locale d’un maillage GLB immuable : couverture d’une tranche Y, relief et comparaison de régions explicites, sans verdict artistique ni physique.",
+      "documentation": "tools/game-development/scene-3d/MESH_REGION_TOPOGRAPHY.md",
+      "skill": "skills/scene-3d-art-review/SKILL.md",
+      "entrypoints": [
+        "tools/game-development/scene-3d/mesh_region_topography_pinned.py"
+      ]
+    },
+    {
       "id": "python-game-source-qa",
       "domain": "game-development",
       "status": "available",

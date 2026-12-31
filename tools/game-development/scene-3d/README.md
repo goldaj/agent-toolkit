@@ -486,3 +486,7 @@ python -B tools/game-development/scene-3d/coplanar_axis_probe.py modele.glb --me
 ## Primitives facultatives d’ornements et plateaux
 
 [API métrique](ORNEMENTS_PLATEAUX.md) : reliefs fermés, jetons décoratifs, grille hexagonale et joints paramétrés. Adaptateur de faces, pas de GLB prêt à publier, ni mécanique jouable, ni qualité certifiée.
+
+## Profil topographique de régions explicites
+
+[Diagnostic facultatif de topographie](MESH_REGION_TOPOGRAPHY.md) : mesurer la plus haute intersection dans une tranche Y déclarée sur une grille XZ de centres de cellules, comparer la couverture, le relief et les hauteurs normalisées de régions nommées. Contrat et asset épinglés par SHA-256, aucune transformation implicite. Ne pas traiter une absence de hit comme un trou sans attendu documenté et preuve visuelle ; pas de gate artistique ou physique. Contrôles natifs et preuve rapprochée séparés.
