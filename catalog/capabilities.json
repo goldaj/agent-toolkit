@@ -107,7 +107,8 @@
         "tools/game-development/scene-3d/bench.gd",
         "tools/game-development/scene-3d/interior_audit.py",
         "tools/game-development/scene-3d/capsule_route.py",
-        "tools/game-development/scene-3d/spike_fans.py"
+        "tools/game-development/scene-3d/spike_fans.py",
+        "tools/game-development/scene-3d/mesh_finish_profile.py"
       ]
     },
     {

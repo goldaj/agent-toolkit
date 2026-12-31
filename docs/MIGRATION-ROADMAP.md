@@ -93,3 +93,5 @@ désignés. Adoption consommateur par contrat unités/coordonnées, comparaison
 avant/après et confrontation aux preuves natives, aucune gate automatique.
 
 **Complément de prévol des éventails étroits, 31 décembre 2026 :** noyau GLB en coordonnées locales, sélection et seuils explicites, parité avant/après sur témoins et tests indépendants. Acquisition consommateur séparée, revue visuelle requise, aucune gate automatique.
+
+**Complément de profil des finitions GLB, 31 décembre 2026 :** noyau autonome, attribution explicite des maillages et canaux, revue proche native nécessaire. Les mesures de déclaration d'un matériau ne sont pas la preuve du shader effectivement utilisé.
