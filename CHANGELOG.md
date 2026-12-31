@@ -1,5 +1,9 @@
 # Changelog
 
+## Diagnostic facultatif de répétitions exactes par zones - 31 décembre 2026
+
+- Comparaison de payloads de maillages statiques GLB au sein d'une scène, cache par accessor, zones et rôles déclarés, variantes géométriques dissociées, empreintes d'entrée et budgets. 25 tests synthétiques positifs/négatifs et CLI. Aucun verdict esthétique ni migration.
+
 ## Topographie locale des surfaces 3D — 31 décembre 2026
 
 - Diagnostic GLB épinglé par SHA-256, ROI et tranche Y explicites, couverture, relief et comparaisons de profils ; douze tests synthétiques. Aucun score art, physique ou moteur.

@@ -487,6 +487,10 @@ python -B tools/game-development/scene-3d/coplanar_axis_probe.py modele.glb --me
 
 [API métrique](ORNEMENTS_PLATEAUX.md) : reliefs fermés, jetons décoratifs, grille hexagonale et joints paramétrés. Adaptateur de faces, pas de GLB prêt à publier, ni mécanique jouable, ni qualité certifiée.
 
+## Répétitions exactes de maillages par zones (facultatif)
+
+[Contrat `mesh_variation.py`](MESH_VARIATION.md) : compare les payloads GLB exacts d'occurrences déclarées, en distinguant réutilisation architecturale ou de stock intentionnellement déclarée, collections privées/objets vedettes à relire, et changements d'attributs à coordonnées/indices identiques. Aucun seuil de beauté, aucune inférence de symétrie ni de visibilité. Le diagnostic n'examine pas les composants dupliqués déjà fusionnés dans un même maillage. Il complète l'audit inter-intérieurs sans le remplacer. Tests synthétiques locaux, aucune migration.
+
 ## Profil topographique de régions explicites
 
 [Diagnostic facultatif de topographie](MESH_REGION_TOPOGRAPHY.md) : mesurer la plus haute intersection dans une tranche Y déclarée sur une grille XZ de centres de cellules, comparer la couverture, le relief et les hauteurs normalisées de régions nommées. Contrat et asset épinglés par SHA-256, aucune transformation implicite. Ne pas traiter une absence de hit comme un trou sans attendu documenté et preuve visuelle ; pas de gate artistique ou physique. Contrôles natifs et preuve rapprochée séparés.
