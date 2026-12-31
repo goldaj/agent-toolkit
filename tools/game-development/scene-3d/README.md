@@ -471,6 +471,10 @@ Axe vertical `--up y` (comme glTF) ou `--up z` (comme Blender) obligatoire; adap
 python -B tools/game-development/scene-3d/coplanar_axis_probe.py modele.glb --mesh meuble --out rapport-neuf.json
 ```
 
+## Primitives facultatives de tressage métrique
+
+[API du tressage volumétrique](TRESSAGE_ARTISANAL.md) : axes elliptiques, brins alternés et sections lissées, faces et UV via récepteur Python. Outil de construction (pas un diagnostic QA), sans Blender obligatoire. Les fonds, contacts, silhouettes, éclairage, collisions, LOD et la revue esthétique restent à la charge de l'auteur et du consommateur.
+
 ## Recherche facultative de pose de suspension
 
 `ceiling_mount_probe.py` propose un petit décalage horizontal d’une occurrence rigide de suspension au plafond, sur grille bornée, depuis les triangles GLB et les poses déclarées. Appui du vrai sommet du maillage sur un support désigné dans une bande d’enfoncement, contacts autorisés seulement dans la zone cap explicite et zéro traversée stricte hors raccord. Réutilise les noyaux de projection et intersection, ne déplace rien. [Contrat et limites](CEILING_MOUNT_PROBE.md) ; tests `python -B -m unittest discover -s tools/game-development/tests -p test_ceiling_mount_probe.py -v`.
