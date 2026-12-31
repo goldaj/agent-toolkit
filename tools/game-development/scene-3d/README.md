@@ -346,3 +346,71 @@ esthétique universel. Le statut 0 signifie diagnostic calculé seulement,
 Comparer aux images réelles, noter les faux positifs/négatifs et ne
 jamais en faire un verdict automatique. Retirer cet appel facultatif
 suffit pour revenir au workflow précédent.
+
+## Diagnostic de parcours par capsule (facultatif)
+
+`capsule_route.py` calcule la distance entre l'axe vertical d'une
+capsule et les triangles d'un ou plusieurs maillages physiques explicites,
+sans démarrer le moteur. Utile avant import pour localiser un dégagement
+insuffisant près d'un meuble, d'une cloison ou d'un garde-corps.
+
+```sh
+python -B tools/game-development/scene-3d/capsule_route.py scene.glb parcours.json
+```
+
+Contrat `capsule-route-diagnostic/1` (coordonnées XYZ des pieds, +Y vertical,
+unités cohérentes avec le GLB et le moteur) :
+
+```json
+{
+  "schema": "capsule-route-diagnostic/1",
+  "collision_meshes": ["Collision"],
+  "radius": 0.31, "height": 1.79, "probe_radius": 0.34,
+  "step": 0.05, "grid_cell": 0.55, "support_tolerance": 0.025,
+  "stations": [{"id":"table", "foot":[0,0,-2]}],
+  "route": [[0,0,0], [0,0,-2], [0,1,-2]]
+}
+```
+
+Les maillages doivent être des triangles GLB statiques avec une seule
+occurrence racine et transformation identité, comme pour le diagnostic
+inter-lots. Sélectionner les **volumes de collision réellement utilisés**,
+pas nécessairement la géométrie visible. Le rayon et la hauteur totale
+sont obligatoires (hauteur >= 2 rayon). La colonne de capsule va de
+pied+rayon à pied+hauteur-rayon. `probe_radius` est une marge facultative
+>= rayon (par défaut rayon), `step` le pas maximal d'échantillonnage
+horizontal (défaut rayon/6), `grid_cell` la cellule spatiale (défaut deux
+fois la marge). `support_tolerance` (défaut zéro) exclut explicitement
+les triangles dont le sommet le plus haut est au niveau du pied plus
+cette tolérance ; le rapport compte les candidats de support ignorés.
+Ce choix peut masquer un petit obstacle et doit correspondre à la
+politique du moteur. Ne jamais ignorer une rampe complète silencieusement.
+
+Le noyau détermine par intersection segment/triangle, distances des
+extrémités au triangle et distances segment/arêtes la plus petite
+distance à une surface, avec cas dégénérés et préfiltre AABB sur grille
+XZ. Les stations et sommets de parcours sont sondés. Les segments de
+même hauteur sont échantillonnés avec leurs extrémités ; les transitions
+de hauteur sont signalées non testées, jamais rabattues à plat.
+Les budgets sont 100 000 échantillons et 2 millions de références
+de grille, au-delà le contrat est refusé pour éviter un calcul démesuré.
+
+`within_capsule_radius` signale une surface strictement dans le rayon ;
+`at_radius_or_probe_margin` distingue contact limite/marge ;
+`no_surface_within_probe` signifie qu'aucune surface sélectionnée n'a
+été mesurée dans la marge (distance `null`, pas distance infinie ou
+valeur inventée). Le rapport fournit le triangle et point témoin pour
+chaque proximité, les paramètres, compteurs, et empreintes des fichiers.
+L'égalité au rayon est un contact possible, pas une preuve de passage.
+La sortie 0 signifie diagnostic effectué, 2 contrat invalide.
+
+Ce diagnostic ne prouve pas l'absence de pénétration dans un solid fermé
+si l'axe est déjà entièrement à l'intérieur sans surface proche ; il
+ignore les sollicitations dynamiques, glissement, appuis mobiles,
+escaliers, routage automatique, et les contacts entre échantillons.
+Une marche ou un appui voulu peut déclencher un signalement près d'une
+transition. Montrer les écarts, ne pas convertir les valeurs en verdict
+automatique. Conserver les tests natifs d'occupation de capsule,
+de cheminement et de retour, et la revue graphique. L'adaptateur du
+consommateur convertit les coordonnées, paramètres et collisions ; supprimer
+cet appel facultatif revient à l'ancien protocole sans changement de jeu.
