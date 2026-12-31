@@ -177,6 +177,17 @@
       ]
     },
     {
+      "id": "mesh-seam-continuity",
+      "domain": "game-development",
+      "status": "available",
+      "description": "Diagnostic facultatif de continuité apparente de joint sur GLB épinglé, rayons horizontaux finis et régions déclarées ; sans verdict physique ni artistique.",
+      "documentation": "tools/game-development/scene-3d/MESH_SEAM_CONTINUITY.md",
+      "skill": "skills/scene-3d-art-review/SKILL.md",
+      "entrypoints": [
+        "tools/game-development/scene-3d/mesh_seam_continuity.py"
+      ]
+    },
+    {
       "id": "python-game-source-qa",
       "domain": "game-development",
       "status": "available",
