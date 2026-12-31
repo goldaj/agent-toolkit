@@ -131,6 +131,17 @@
       ]
     },
     {
+      "id": "metric-wicker-geometry",
+      "domain": "game-development",
+      "status": "available",
+      "description": "Primitives Python métriques de brins tressés, tubes à normales et UV, profils variés; API sans moteur et sans verdict artistique.",
+      "documentation": "tools/game-development/scene-3d/TRESSAGE_ARTISANAL.md",
+      "skill": "skills/scene-3d-art-review/SKILL.md",
+      "entrypoints": [
+        "tools/game-development/scene-3d/tressage_artisanal.py"
+      ]
+    },
+    {
       "id": "python-game-source-qa",
       "domain": "game-development",
       "status": "available",

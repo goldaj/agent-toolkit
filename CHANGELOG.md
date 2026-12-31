@@ -1,5 +1,9 @@
 # Changelog
 
+## Primitives métriques de tressage volumétrique - 31 décembre 2026
+
+- API de construction indépendante du moteur, tubes lissés, axes elliptiques alternés, UV et palette; validation explicite des domaines et parité exacte de trois témoins V1 au même runtime et signatures quantifiées pour portabilité, cinq tests synthétiques. Pas de modification des recettes épinglées ni de décision artistique.
+
 ## Diagnostic facultatif des recouvrements coplanaires alignés - 31 décembre 2026
 
 - Analyse intra-maillage des aires projetées positives strictement locales aux axes, budget explicite et preuves synthétiques/CLI. Six tests, contrôles de parité locaux conservés chez les consommateurs. Aucun verdict esthétique ni remplacement du diagnostic inter-lots.

@@ -470,3 +470,7 @@ Axe vertical `--up y` (comme glTF) ou `--up z` (comme Blender) obligatoire; adap
 ```sh
 python -B tools/game-development/scene-3d/coplanar_axis_probe.py modele.glb --mesh meuble --out rapport-neuf.json
 ```
+
+## Primitives facultatives de tressage métrique
+
+[API du tressage volumétrique](TRESSAGE_ARTISANAL.md) : axes elliptiques, brins alternés et sections lissées, faces et UV via récepteur Python. Outil de construction (pas un diagnostic QA), sans Blender obligatoire. Les fonds, contacts, silhouettes, éclairage, collisions, LOD et la revue esthétique restent à la charge de l'auteur et du consommateur.
