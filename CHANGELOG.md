@@ -1,5 +1,9 @@
 # Changelog
 
+## Diagnostic des éventails étroits - 31 décembre 2026
+
+- Indices GLB des apex éloignés de voisins regroupés, seuils documentés, maillages sélectionnables et sortie empreintée. Neuf tests synthétiques et CLI. Aucun verdict esthétique ou physique automatique.
+
 ## Diagnostic de parcours par capsule - 31 décembre 2026
 
 - Calcul des distances axe de capsule/triangles GLB sélectionnés et échantillonnage des chemins horizontaux, witness et marge paramétrables, transitions non testées explicites. Six tests synthétiques indépendants; aucune certification de navigation native.

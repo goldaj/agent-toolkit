@@ -74,3 +74,7 @@ triangle à portée 0,34 après déplacement. Cela ne démontre ni contrôle
 du moteur ni succès du cheminement global. Les rapports et leur provenance
 exacte restent chez le consommateur. Pas de remplacement des tests
 natifs, pas de gate automatique.
+
+## Extension diagnostic des éventails étroits - 31 décembre 2026
+
+Prototype de prévol extrait et généralisé avec sélection par nom, paramètres finis/validés, ordre déterministe et suppression des faces dupliquées ; base fc49c2a, MIT. Protocole synthétique : un cône de rayon .018 et hauteur .84 doit lever une alerte, le rayon identique et hauteur .04 aucune ; longues tiges, disque, triangle isolé ou pointes sous seuil ne correspondent pas au motif. Neuf tests synthétiques et CLI, incluant entrée mal formée, ordre et doublons. Sur un cas privé autorisé avant/après correction d'une hauteur absolue en hauteur relative, mêmes sélections historiques ont produit 172 alertes sur sept maillages avant et zéro après, comparables au prototype d'origine. Les fichiers, noms, chemins et empreintes des données du consommateur restent chez lui ; les tests CI ne les lisent pas. Une alerte sur une pointe intentionnelle n'est pas un défaut ; aucun score, aucune certification ou gate automatique.

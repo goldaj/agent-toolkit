@@ -414,3 +414,12 @@ automatique. Conserver les tests natifs d'occupation de capsule,
 de cheminement et de retour, et la revue graphique. L'adaptateur du
 consommateur convertit les coordonnées, paramètres et collisions ; supprimer
 cet appel facultatif revient à l'ancien protocole sans changement de jeu.
+
+## Diagnostic facultatif des éventails géométriques étroits
+
+```sh
+python -B tools/game-development/scene-3d/spike_fans.py art.glb --mesh shop_jewels --out spikes.json
+python -B -m unittest discover -s tools/game-development/tests -p test_spike_fans.py -v
+```
+
+L'outil relève des sommets incident à au moins quatre triangles et quatre voisins soudés, dont chaque arête est longue par rapport au diamètre des voisins et dont les voisins occupent une bande mince transversalement à l'axe. Il détecte notamment une erreur de hauteur absolue injectée dans une série de petits objets. Les seuils (`--weld`, `--min-faces`, `--min-length`, `--diameter-ratio`, `--max-axial-ratio`) sont explicitement paramétrables dans les unités du maillage : 1e-5, 4, .18, 4, .30. Par défaut tous les maillages ; répéter `--mesh` pour sélectionner des noms exacts. La sortie JSON rapporte SHA-256 du GLB, seuils effectifs, sélection, base/apex, distances, ratios, incidence, nombre d'alertes ; aucun score esthétique, pas de verdict. Les faces topologiquement dupliquées après soudure sont ignorées et l'ordre des triangles n'influence pas les résultats. Un filament, une pointe décorative ou une forme conique intentionnelle peuvent déclencher une alerte ; les fautes hors de ce motif peuvent échapper. L'analyse est locale, sans transformation de nœud/instance, et ne remplace ni contrôle de rendu ni contrôle physique. La comparaison de diamètre peut être quadratique au voisinage d'un apex de degré extrême. Un résultat positif est une invitation à inspecter la recette ; zéro ne certifie pas la géométrie.
