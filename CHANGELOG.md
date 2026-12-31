@@ -1,5 +1,9 @@
 # Changelog
 
+## Diagnostic facultatif des silhouettes LOD - 31 décembre 2026
+
+- Deux maillages triangulés statiques dans le même repère, IoU multi-angle, boîtes englobantes et compteurs, SHA256 et version raster. Dix tests synthétiques et parité locale 48/48 vues avec le prototype. Aucun LOD généré ni verdict automatique.
+
 ## Diagnostics d’appui et de position des vues - 31 décembre 2026
 
 - Deux diagnostics facultatifs géométriques : rayons sous composants locaux et pied/tête/capsule de caméras à hauteur de joueur. Douze cas synthétiques de calcul et deux cas GLB/CLI. Aucune certification physique ou artistique automatique.
