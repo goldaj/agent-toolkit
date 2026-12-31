@@ -93,3 +93,8 @@ Suite du fil accessible après la première clôture. Les échanges techniques i
 
 - **Utilisateur** (verbatim) — « J'ai terminé de travailler avec Jade, tu peux l'intégrer maintenant »
 - **Assistant** (résumé) — Vérification des travaux récents et intégration des contrôles existants dans le seul dépôt applicatif de Jade, sur develop. [PR nº 82](https://github.com/goldaj/jade-vtuber/pull/82) fusionnée après six contrôles verts. Conservation des deux CI autonomes. Aucun changement de main chez Jade, redémarrage, offre Android ou intervention sur Aincrad ou le site de Laurent. [Détail et limites](HANDOFF-CENTRALIZATION.md#jade-sur-develop).
+
+## 31 décembre 2026 - revue des décors 3D
+
+- **Utilisateur** (résumé) - Demande une finition élevée des intérieurs, des contrôles graphiques avant validation et l'industrialisation des outils génériques réutilisables.
+- **Assistant** (résumé) - Diagnostic facultatif des vides et pans de mur, distinct des tests moteur et de la revue visuelle. Quatre nouveaux tests synthétiques sur données neutres ; aucun seuil esthétique automatique.
