@@ -103,3 +103,5 @@ Extension facultative scène 3D : diagnostics d'appui local et de position des v
 **31 décembre 2026 — Topographie locale des surfaces 3D.** [Diagnostic facultatif](../tools/game-development/scene-3d/MESH_REGION_TOPOGRAPHY.md), complément des contrôles de support et de matériau ; douze tests synthétiques. Adoption par révision épinglée après recette locale, preuves visuelles et moteur indépendants, sans migration automatique.
 
 **31 décembre 2026 — Prévol de continuité de joints 3D.** [Diagnostic facultatif](../tools/game-development/scene-3d/MESH_SEAM_CONTINUITY.md) sur géométrie locale épinglée et rayons explicites ; dix tests neutres, adoption par révision approuvée après comparaison locale et contrôle visuel natif indépendant. Aucun changement de scène ni contrainte globale.
+
+**31 décembre 2026 - Écart vertical projeté entre surfaces 3D.** [Diagnostic facultatif](../tools/game-development/scene-3d/MESH_PROJECTED_CLEARANCE.md) complémentaire de la topographie échantillonnée ; adoption consommateur par révision approuvée après contre-vérification du ROI, des surfaces explicitement choisies et des vues natives. Pas de migration ni approbation automatique.

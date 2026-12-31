@@ -498,3 +498,7 @@ python -B tools/game-development/scene-3d/coplanar_axis_probe.py modele.glb --me
 ## Continuité échantillonnée de joints explicites
 
 [Diagnostic facultatif](MESH_SEAM_CONTINUITY.md) : rayons horizontaux finis sur chemin, normale, hauteurs et maillages explicitement déclarés ; exclusions motivées jamais comptées comme hits. Source/contrat épinglés par SHA-256. Un manque demande inspection, un hit n’établit ni continuité complète ni approbation visuelle. Contrôles natifs séparés.
+
+## Écart vertical projeté entre deux surfaces déclarées
+
+[Diagnostic facultatif](MESH_PROJECTED_CLEARANCE.md) : extrema du différentiel affine sur les polygones d’intersection XZ des triangles et aire cumulée par paires. Contrat local Y-up, support/face du dessus ou dessous et ROI explicites, sans modification de modèle. Complète la topographie échantillonnée et les appuis. Une absence de recouvrement n’est pas une réussite ; examiner les omissions, la couverture et les images natives.
