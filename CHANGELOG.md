@@ -1,5 +1,9 @@
 # Changelog
 
+## Placement planaire sémantique - 31 décembre 2026
+
+- Propositions de placement reproductibles et bornées par rôle, zones, réservations, rotation, proximité aux parois et marges. Six tests synthétiques ; aucune certification 3D ni esthétique.
+
 ## Diagnostic de composition planaire - 31 décembre 2026
 
 - Préflight facultatif des vides et pans de mur nus ; indices déterministes par étage et pièce, seuils d'avis explicites, quatre tests synthétiques. Ne produit ni note esthétique ni validation automatique.

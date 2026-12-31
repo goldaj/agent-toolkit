@@ -34,3 +34,7 @@ Neuf tests synthétiques du diagnostic : traversée, séparation, tangence/copla
 ## Extension composition planaire – 31 décembre 2026
 
 Noyau original utilisant uniquement la bibliothèque standard. Contrat et tests isolés synthétiques, aucune donnée d'un projet consommateur. Protocole : comparer plan vide et plan enrichi à paramètres identiques, contrôler la séparation des niveaux, les unions et exclusions de grille, les projections de mur sans double compte, le refus de seuils et segments invalides. Quatre nouveaux tests. Mesures purement planaires, ne prouvant ni qualité artistique ni navigation.
+
+## Extension placement planaire sémantique – 31 décembre 2026
+
+Prototype original, généralisé sur contrat neutre ; contrôle de proximité paroi, budget des orientations, entrées strictes et erreurs JSON ajoutés. Six tests synthétiques indépendants : reproductibilité et variation, espace réservé et mutuel, proximité/orientation de paroi, entrées et témoins incorrects, budget et cas impossible. Aucun actif, nom de projet ni chemin local du prototype consommateur. Les empreintes déclarées ne sont pas recalculées : l'audit d'actifs reste séparé.

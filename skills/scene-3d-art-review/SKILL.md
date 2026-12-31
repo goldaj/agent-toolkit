@@ -15,6 +15,8 @@ Cette compétence structure la décision humaine/agentique, pas une notation aut
 
 Avant le rendu, le [diagnostic de composition planaire](../../tools/game-development/scene-3d/README.md#diagnostic-de-composition-planaire-préflight-facultatif) peut repérer des zones lointaines du mobilier ou de longs murs nus. Choisir les boîtes de mobilier, décor et ouvertures explicitement, comparer des témoins, conserver les faux négatifs ; aucun seuil ne remplace la revue.
 
+Avant la création, une [proposition sémantique planaire](../../tools/game-development/scene-3d/README.md#proposition-de-placement-planaire-sémantique-facultative) aide à diversifier dispositions et variantes en respectant les zones déclarées. Ne pas traiter la proposition comme un modèle, un test moteur ou un verdict artistique.
+
 ## Contrôles successifs
 
 1. **Composition et usage** : regarder les volumes depuis l'entrée, le contrechamp, les coins et le point focal, puis à hauteur d'œil sur le trajet. L'identité doit être reconnaissable sans étiquette: présence et variété de mobilier métier, vides intentionnels, cohérence d'échelle, matériaux, couleurs, éclairage, décoration différenciée. Comparer les meubles identitaires dans la collection; lire les signatures, mais détecter aussi les copies visuellement malgré signatures différentes.
