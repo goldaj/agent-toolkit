@@ -108,6 +108,7 @@
         "tools/game-development/scene-3d/interior_audit.py",
         "tools/game-development/scene-3d/capsule_route.py",
         "tools/game-development/scene-3d/spike_fans.py",
+        "tools/game-development/scene-3d/mesh_finish_profile.py",
         "tools/game-development/scene-3d/mesh_support_gap.py",
         "tools/game-development/scene-3d/view_feet_diagnostic.py"
       ]
