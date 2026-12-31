@@ -1,5 +1,9 @@
 # Changelog
 
+## Diagnostic géométrique de cadrage - 31 décembre 2026
+
+- Rayons déterministes sur triangles GLB placés explicitement, premier impact, dominance, proximité et cible faciale déclarée; huit tests synthétiques. Diagnostic facultatif, jamais un rendu ou verdict esthétique.
+
 ## Placement planaire sémantique - 31 décembre 2026
 
 - Propositions de placement reproductibles et bornées par rôle, zones, réservations, rotation, proximité aux parois et marges. Six tests synthétiques ; aucune certification 3D ni esthétique.

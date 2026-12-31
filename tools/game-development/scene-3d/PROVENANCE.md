@@ -38,3 +38,21 @@ Noyau original utilisant uniquement la bibliothèque standard. Contrat et tests 
 ## Extension placement planaire sémantique – 31 décembre 2026
 
 Prototype original, généralisé sur contrat neutre ; contrôle de proximité paroi, budget des orientations, entrées strictes et erreurs JSON ajoutés. Six tests synthétiques indépendants : reproductibilité et variation, espace réservé et mutuel, proximité/orientation de paroi, entrées et témoins incorrects, budget et cas impossible. Aucun actif, nom de projet ni chemin local du prototype consommateur. Les empreintes déclarées ne sont pas recalculées : l'audit d'actifs reste séparé.
+
+## Extension de diagnostic géométrique de cadrage - 31 décembre 2026
+
+Noyau original MIT sur la base c589a58, réutilisant le décodeur GLB et
+l'arbre AABB sans modifier les APIs historiques. Protocole préenregistré :
+une plaque au premier plan masque celle de derrière, le déplacement de la
+cible derrière une cloison annule sa fraction de rayons, une surface
+rapprochée augmente la fraction proche, l'orientation déclarée change
+de signe quand sa normale est retournée. Huit tests synthétiques isolés,
+dont entrée invalide, transformation rigide, rayon sans impact, bords,
+déterminisme, CLI/empreintes et absence de verdict artistique. Un lot
+localement autorisé de vues réelles avant/après a confirmé l'intérêt des
+fractions d'objets visibles et dominants en prévol; l'essai initial
+incluant les volumes de collision invisibles était trompeur, corrigé en
+les excluant explicitement d'après le moteur. Les indices ne distinguent
+pas automatiquement la face visible d'un meuble agrégé, ni sa qualité
+perçue. Les données, rapports et noms du consommateur restent chez lui ;
+aucune preuve native ni seuil esthétique n'est transféré.
