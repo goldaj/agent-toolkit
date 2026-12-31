@@ -72,3 +72,5 @@ Contrôle de cohérence local (Python 3.11+, bibliothèque standard) : `python s
 [Profil des surfaces et matières GLB](tools/game-development/scene-3d/README.md#profil-facultatif-des-surfaces-et-matières-glb) : géométrie locale, attributs, matériaux déclarés et couche entière explicite uniquement si le projet la définit. Pas de certification.
 
 [Diagnostics facultatifs d'appui et de position des vues](tools/game-development/scene-3d/README.md#diagnostics-facultatifs-dappui-des-objets-et-de-position-des-vues) : écarts locaux entre composants et contrôle indépendant pied/tête/capsule de l'œil de caméra.
+
+[Primitives métriques de tressage volumétrique](tools/game-development/scene-3d/TRESSAGE_ARTISANAL.md) : API de construction de tubes et d'axes variés, récepteur de faces fourni; pas de simulation physique ni QA.

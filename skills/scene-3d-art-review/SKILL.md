@@ -30,3 +30,5 @@ Avant le rendu, le [diagnostic géométrique de cadrage](../../tools/game-develo
 ## Dossier reproductible
 
 Garder localement/manifester les identifiant du commit et les SHA-256 du GLB, plan, captures originales, journaux moteur, contrats et rapports; indiquer moteur, pilote, profil, pose/FOV, résolution et preuves de marche. Les contenus propres au projet et images restreintes restent chez le consommateur. Les rapports doivent distinguer ce que le relecteur a observé, ce que le banc a testé, ce que le producteur a déclaré et ce qui n'a pas été testé. Comparer aux témoins et aux autres scènes, puis décrire précisément les faiblesses restantes. Le verdict indépendant ne vaut pas validation utilisateur ni garantie pour un autre matériel/profil.
+
+Pour fabriquer des paniers, claies ou autres objets tressés originaux, les [primitives de tressage métrique](../../tools/game-development/scene-3d/TRESSAGE_ARTISANAL.md) permettent de varier la structure et les matériaux en préservant les vrais brins. Choisir les profils, vérifier contacts/croisements, examiner les preuves proches et vues natives. Aucun remplacement automatique d'asset ni de verdict artistique.
