@@ -188,6 +188,17 @@
       ]
     },
     {
+      "id": "mesh-contact-batch",
+      "domain": "game-development",
+      "status": "available",
+      "description": "Diagnostic facultatif par lot de paires explicites support/textile : extrema analytiques, couverture conjointe echantillonnee et bande de contact declaree, sans verdict automatique.",
+      "documentation": "tools/game-development/scene-3d/MESH_CONTACT_BATCH.md",
+      "skill": "skills/scene-3d-qa/SKILL.md",
+      "entrypoints": [
+        "tools/game-development/scene-3d/mesh_contact_batch.py"
+      ]
+    },
+    {
       "id": "mesh-seam-continuity",
       "domain": "game-development",
       "status": "available",

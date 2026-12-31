@@ -114,3 +114,5 @@ Suite du fil accessible après la première clôture. Les échanges techniques i
 - **Assistant** (résumé) - Généralisation facultative d’un contrôle topographique local par régions explicites, comparaison de couverture et relief, douze tests neutres, parité exacte du prototype sur six relevés privés. Aucun actif, nom ou preuve du consommateur publié ; aucun verdict esthétique ni migration automatique.
 
 - **Assistant** (résumé) - Généralisation consultative d’un prévol de continuité apparente de joints supérieurs : dix tests neutres, comparaison locale avant/après et témoins conservés dans le consommateur. Aucun actif, nom, chemin ou preuve privée transféré, aucun verdict esthétique ni migration automatique.
+
+- **Assistant** (resume) - Generalisation facultative d'un lot de contacts projetes reutilisant les diagnostics analytique et topographique. Dix tests neutres, relecture independante et parite locale de seize comparaisons. Aucun actif ou preuve privee transfere, aucun verdict esthetique, physique ou migration automatique.
