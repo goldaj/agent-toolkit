@@ -1,5 +1,9 @@
 # Changelog
 
+## Diagnostic facultatif des appuis entre instances - 31 décembre 2026
+
+- Projections de semelles de maillages rigides translatés et tournés autour de Y sur des supports déclarés. Centre indépendant, témoins, couverture et écarts signés ; neuf tests synthétiques et parité locale intégrale sur deux scènes autorisées. Aucun verdict physique ou artistique automatique.
+
 ## Diagnostic facultatif des silhouettes LOD - 31 décembre 2026
 
 - Deux maillages triangulés statiques dans le même repère, IoU multi-angle, boîtes englobantes et compteurs, SHA256 et version raster. Dix tests synthétiques et parité locale 48/48 vues avec le prototype. Aucun LOD généré ni verdict automatique.
