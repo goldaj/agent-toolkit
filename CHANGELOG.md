@@ -1,5 +1,9 @@
 # Changelog
 
+## Topographie locale des surfaces 3D — 31 décembre 2026
+
+- Diagnostic GLB épinglé par SHA-256, ROI et tranche Y explicites, couverture, relief et comparaisons de profils ; douze tests synthétiques. Aucun score art, physique ou moteur.
+
 ## Primitives métriques d’ornements et plateaux — 31 décembre 2026
 
 - Deux noyaux historiques de construction géométrique sont extraits sans perte de sortie valide ; validation de domaine renforcée, cinq tests synthétiques de parité, orientation, espacements et signatures, aucune migration de scène.

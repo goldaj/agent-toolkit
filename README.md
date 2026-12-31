@@ -128,3 +128,5 @@ Le code et la documentation éligibles de ce dépôt sont publiés sous [licence
 - [data-provenance-audit](skills/data-provenance-audit/SKILL.md) — Auditer la provenance des données
 
 Validation structurelle : installer requirements-research.txt puis `python scripts/validate-experiment.py manifeste.json`. Ne lance aucune expérience.
+
+[Topographie locale facultative de régions GLB](tools/game-development/scene-3d/MESH_REGION_TOPOGRAPHY.md) : profil mesuré et comparatif de surfaces, sans verdict artistique.
