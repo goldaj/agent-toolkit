@@ -479,6 +479,10 @@ python -B tools/game-development/scene-3d/coplanar_axis_probe.py modele.glb --me
 
 `ceiling_mount_probe.py` propose un petit décalage horizontal d’une occurrence rigide de suspension au plafond, sur grille bornée, depuis les triangles GLB et les poses déclarées. Appui du vrai sommet du maillage sur un support désigné dans une bande d’enfoncement, contacts autorisés seulement dans la zone cap explicite et zéro traversée stricte hors raccord. Réutilise les noyaux de projection et intersection, ne déplace rien. [Contrat et limites](CEILING_MOUNT_PROBE.md) ; tests `python -B -m unittest discover -s tools/game-development/tests -p test_ceiling_mount_probe.py -v`.
 
+## Panneaux à couleurs échantillonnées
+
+[API facultative `sampled_panel_grid.py`](SAMPLED_PANEL_GRID.md) : grille plane métrique, axes uniformes ou segmentés, UV et couleurs de coins continues. Le cache évite de répéter les appels d’un sampler pur, centre conservé, ordre exact des faces. Le motif, le récepteur, la matière, la résolution, le cadre et le rendu restent à la charge du consommateur. Tests indépendants sans moteur. Aucun asset ni diagnostic artistique.
+
 ## Primitives facultatives d’ornements et plateaux
 
 [API métrique](ORNEMENTS_PLATEAUX.md) : reliefs fermés, jetons décoratifs, grille hexagonale et joints paramétrés. Adaptateur de faces, pas de GLB prêt à publier, ni mécanique jouable, ni qualité certifiée.

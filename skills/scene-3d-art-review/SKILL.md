@@ -35,4 +35,6 @@ En cas d'artefact sombre local à une jointure, le [diagnostic coplanaire align�
 
 Pour fabriquer des paniers, claies ou autres objets tressés originaux, les [primitives de tressage métrique](../../tools/game-development/scene-3d/TRESSAGE_ARTISANAL.md) permettent de varier la structure et les matériaux en préservant les vrais brins. Choisir les profils, vérifier contacts/croisements, examiner les preuves proches et vues natives. Aucun remplacement automatique d'asset ni de verdict artistique.
 
+Pour une toile, une signalétique ou un panneau coloré d’origine autorisée, [sampled_panel_grid.py](../../tools/game-development/scene-3d/SAMPLED_PANEL_GRID.md) émet une grille plane uniforme ou segmentée à UV métriques et couleurs de coins continues. Le cache préserve les échantillons directs d’un sampler pur; une résolution plus faible peut perdre les détails. Prévoir témoin et rendus rapprochés, vérifier les UV et le cadre/assemblage. Aucun asset, remplacement de texture, intégration ou verdict automatique.
+
 [Ornements et plateaux décoratifs](../../tools/game-development/scene-3d/ORNEMENTS_PLATEAUX.md) : primitives métriques facultatives pour motifs originaux, pions et joints. Préserver la singularité finale, les supports, les matériaux et les vues natives; aucun verdict artistique automatique.

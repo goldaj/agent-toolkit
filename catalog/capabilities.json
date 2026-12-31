@@ -154,6 +154,17 @@
       ]
     },
     {
+      "id": "metric-sampled-panel-geometry",
+      "domain": "game-development",
+      "status": "available",
+      "description": "Panneau plan à grille métrique uniforme ou segmentée, UV continus et cache de couleurs échantillonnées; API Python sans moteur, motif ou verdict artistique.",
+      "documentation": "tools/game-development/scene-3d/SAMPLED_PANEL_GRID.md",
+      "skill": "skills/scene-3d-art-review/SKILL.md",
+      "entrypoints": [
+        "tools/game-development/scene-3d/sampled_panel_grid.py"
+      ]
+    },
+    {
       "id": "python-game-source-qa",
       "domain": "game-development",
       "status": "available",
