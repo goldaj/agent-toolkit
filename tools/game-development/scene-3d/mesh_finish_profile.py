@@ -25,6 +25,21 @@ def attr(g,i,components):
     require(all(type(x) is int and x>=0 for x in (start,offset,stride,count,length)) and count>0 and stride>=f.size and start+length<=g.length and offset+(count-1)*stride+f.size<=length,'attribute outside embedded buffer')
     rows=[f.unpack_from(g.binary,start+offset+j*stride) for j in range(count)];require(all(math.isfinite(x) for row in rows for x in row),'nonfinite attribute');return rows
 
+def color_attr(g,i):
+    """Decode the legal tightly packed or strided glTF COLOR_n formats. Never infer texture or hue quality."""
+    a=accessor_info(g,i);require(a['type'] in ('VEC3','VEC4'),'unexpected color attribute type')
+    components=int(a['type'][-1]);ctype=a.get('componentType');norm=a.get('normalized',False)
+    if a.get('sparse'):return None,None
+    formats={5121:('B',255,'normalized_uint8_decoded'),5123:('H',65535,'normalized_uint16_decoded'),5126:('f',1,'float32_decoded')}
+    require(ctype in formats and (norm is True if ctype in (5121,5123) else norm is False),'invalid COLOR component/normalization')
+    fmt,den,label=formats[ctype];views=g.document['bufferViews'];vi=a['bufferView'];require(type(vi) is int and 0<=vi<len(views),'bad color view');v=views[vi]
+    if v.get('buffer')!=0 or v.get('extensions'):return None,None
+    f=struct.Struct('<'+fmt*components);start=v.get('byteOffset',0);offset=a.get('byteOffset',0);stride=v.get('byteStride',f.size);count=a['count'];length=v['byteLength']
+    require(all(type(x) is int and x>=0 for x in (start,offset,stride,count,length)) and count>0 and stride>=f.size and start+length<=g.length and offset+(count-1)*stride+f.size<=length,'color outside embedded buffer')
+    require(stride%struct.calcsize('<'+fmt)==0 and (start+offset)%struct.calcsize('<'+fmt)==0,'unaligned color storage')
+    raw=[f.unpack_from(g.binary,start+offset+j*stride) for j in range(count)];require(all(math.isfinite(x) for row in raw for x in row),'nonfinite color attribute')
+    return [tuple(x/den for x in q) for q in raw],label
+
 def texture_info(doc,slot):
     if slot is None:return None
     textures=doc.get('textures',[]);i=slot.get('index');require(type(i) is int and 0<=i<len(textures),'invalid texture reference')
@@ -58,6 +73,13 @@ def primitive(g,p,eps,layer_uv=None):
             vals=attr(g,i,3 if name=='NORMAL' else 4)
             if vals is not None:
                 lengths=[math.hypot(*v[:3]) for v in vals];info.update(value_diagnostic='float32_decoded',zero_vectors=sum(x==0 for x in lengths),nonunit_vectors=sum(abs(x-1)>.01 for x in lengths),vector_length=quantiles(lengths))
+        if name.startswith('COLOR_'):
+            vals,label=color_attr(g,i)
+            if vals is not None:
+                channels={}
+                for axis,channel in enumerate(('r','g','b','a')[:len(vals[0])]):
+                    samples=[v[axis] for v in vals];channels[channel]={'range':quantiles(samples), 'distinct_values':len(set(samples)), 'outside_unit_interval':sum(not 0<=v<=1 for v in samples)}
+                info.update(value_diagnostic=label,color_channels=channels)
         if name.startswith('TEXCOORD_'):
             vals=attr(g,i,2)
             if vals is not None:
