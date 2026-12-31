@@ -22,7 +22,7 @@ Les cinq bundles restent autoportants dans `skills/` pour préserver leur distri
 
 ## Outils classés sous tools/
 
-[scene-3d-art-review](skills/scene-3d-art-review/SKILL.md) - Rendu multi-angle, revue indépendante et [diagnostic ciblé des traversées inter-lots](tools/game-development/scene-3d/README.md#diagnostic-de-traversées-entre-lots). [Lint optionnel de littéraux](tools/game-development/source-qa/README.md#diagnostic-des-littéraux-darguments). [Indices de composition planaire](tools/game-development/scene-3d/README.md#diagnostic-de-composition-planaire-préflight-facultatif). Pas de verdict automatisé.
+[scene-3d-art-review](skills/scene-3d-art-review/SKILL.md) - Rendu multi-angle, revue indépendante et [diagnostic ciblé des traversées inter-lots](tools/game-development/scene-3d/README.md#diagnostic-de-traversées-entre-lots). [Lint optionnel de littéraux](tools/game-development/source-qa/README.md#diagnostic-des-littéraux-darguments). [Indices de composition planaire](tools/game-development/scene-3d/README.md#diagnostic-de-composition-planaire-préflight-facultatif). [Proposition de placement planaire](tools/game-development/scene-3d/README.md#proposition-de-placement-planaire-sémantique-facultative). Pas de verdict automatisé.
 
 Graphisme / Live2D : [live2d-generic-tooling](tools/graphics-animation/live2d/README.md) — deux outils existants de Jade généralisés (export motion3 + validation structurelle modèle3), code Python autonome et profil neutre. [Skill](skills/live2d-runtime-tooling/SKILL.md) · [Provenance](tools/graphics-animation/live2d/PROVENANCE.md) · [cartographie et idées à valider ultérieurement](docs/P1-A-LIVE2D-AUDIT.md).
 

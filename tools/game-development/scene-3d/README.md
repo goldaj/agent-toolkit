@@ -229,3 +229,45 @@ dont les indicateurs sont faibles. Conserver les faux négatifs et corriger
 la sélection des boîtes si elle ne représente pas ce qui est visible.
 La révision du noyau et le SHA-256 du contrat rendent la mesure reproductible.
 Retirer cet appel optionnel suffit pour revenir au workflow précédent.
+
+
+## Proposition de placement planaire sémantique (facultative)
+
+`semantic_layout.py` génère un **projet de placement** de modules à partir
+de boîtes englobantes déclarées, affectées à des zones fonctionnelles. Il ne
+modélise pas les meubles, ne prouve pas qu'un joueur peut circuler et ne décide
+pas de la qualité artistique. Les dimensions réelles et les empreintes des
+maillages doivent être vérifiées séparément avec les outils de scène.
+La graine modifie les variantes et la disposition, pas les couleurs seules.
+
+```sh
+python -B tools/game-development/scene-3d/semantic_layout.py contrat.json --seed 13
+```
+
+Contrat "semantic-layout/1" : `room` rectangle [xmin,zmin,xmax,zmax],
+`reserved` rectangles à garder libres (portes, volées, circulation),
+`zones` dictionnaire de rectangles, `modules` liste d'objets
+avec id, role, zone et variants (chacun mesh, footprint [largeur,profondeur],
+orientations optionnelles parmi 0,1,2,3 quarts de tour entiers distincts,
+geometry_sha256 facultatif mais complet et distinct au sein des variantes
+lorsqu'il est déclaré). `wall:true` exige une proximité à la paroi
+`wall_max_distance` (0,60 unité par défaut ou clearance si plus grande)
+et une orientation tournée vers l'intérieur depuis la paroi la plus proche.
+Déclarer clearance (0,15 par défaut), grid_step (0,50),
+et adapter ces valeurs à l'unité du projet. Les zones et réservations
+doivent rester dans la pièce. Les sorties coordonnées et rotation ne
+remplacent pas l'adaptateur de scène.
+
+Le calcul énumère la grille et orientations (budget total 150 000 candidats,
+128 modules maximum), filtre par limites et distances, puis classe à proximité
+du centre de zone avec perturbation déterministe de la graine et garde 225
+candidats par module. La recherche par retour arrière est limitée à 30 000
+visites ; un échec signifie uniquement « aucune proposition trouvée dans
+ces limites », pas une preuve d'impossibilité. Des variantes peuvent rester
+non choisies. Code 0 = proposition produite, 2 = entrée invalide ou recherche
+sans solution. Rapport JSON avec empreinte SHA du contrat, paramètres,
+visites, placement et signature déterministe. Une signature différente ne
+prouve pas une différence perceptuelle. Aucun export de modèle, rendu, test
+de collision 3D ou cheminement. Vérifier les dimensions et les témoins
+géométriques indépendamment des chaînes déclarées, puis tester le moteur,
+inspecter les vues jour/soir et relire le décor.

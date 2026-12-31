@@ -98,3 +98,5 @@ Suite du fil accessible après la première clôture. Les échanges techniques i
 
 - **Utilisateur** (résumé) - Demande une finition élevée des intérieurs, des contrôles graphiques avant validation et l'industrialisation des outils génériques réutilisables.
 - **Assistant** (résumé) - Diagnostic facultatif des vides et pans de mur, distinct des tests moteur et de la revue visuelle. Quatre nouveaux tests synthétiques sur données neutres ; aucun seuil esthétique automatique.
+
+- **Assistant** (résumé) - Généralisation séparée du prototype de placement par zones/variante et contraintes. Six tests neutres, aucun avis esthétique automatique ni données du projet consommateur.
