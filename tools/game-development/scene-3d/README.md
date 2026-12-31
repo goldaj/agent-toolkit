@@ -1,6 +1,6 @@
 # Contrôler une scène 3D
 
-Cette capacité réunit deux opérations indépendantes. La première contrôle les maillages et leurs placements après export. La seconde compare les rendus et les temps de trame de Godot. Le [skill](../../../skills/scene-3d-qa/SKILL.md) explique quand les employer. [Historique, licences et essais comparatifs](PROVENANCE.md).
+Cette capacité réunit trois opérations indépendantes, dont un audit complémentaire de diversité et de preuves des intérieurs. La première contrôle les maillages et leurs placements après export. La seconde compare les rendus et les temps de trame de Godot ; la troisième vérifie les empreintes des meubles, les identités et preuves déclarées des intérieurs. Le [skill](../../../skills/scene-3d-qa/SKILL.md) explique quand les employer. [Historique, licences et essais comparatifs](PROVENANCE.md).
 
 ## Examiner des exports
 
@@ -69,3 +69,63 @@ La CI exécute les tests Python avec le seul dépôt. Les prises de vue et la me
 ## Références techniques
 
 [Conteneur glTF 2.0](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#glb-file-format-specification), [MultiMesh](https://docs.godotengine.org/en/stable/classes/class_multimesh.html), [chargement de Script](https://docs.godotengine.org/en/stable/classes/class_script.html), [mesures de RenderingServer](https://docs.godotengine.org/en/stable/classes/class_renderingserver.html#class-renderingserver-method-viewport-set-measure-render-time).
+
+## Vérifier la variété et les preuves d'une collection d'intérieurs
+
+L'audit complémentaire `interior_audit.py` est indépendant du moteur et du format de la carte. Il ne remplace ni les validations GLB existantes, ni la visite, ni l'appréciation artistique. Il sert à détecter une maison dupliquée sous un nom différent, une preuve périmée ou un dossier incomplet avant intégration.
+
+```sh
+python -B tools/game-development/scene-3d/interior_audit.py manifeste.json --asset-root projet --evidence-root essais
+python -B -m unittest discover -s tools/game-development/tests -p test_interior_audit.py -v
+```
+
+Utiliser une racine d'assets explicite et une autre racine locale pour les preuves (journaux, PNG). Les chemins relatifs POSIX sont vérifiés dans la racine concernée, y compris les liens symboliques. Le manifeste ne contient pas de secrets. Garder les captures et journaux hors du dépôt public si les règles du projet l'exigent.
+
+Exemple de structure (les chaînes SHA doivent être remplacées par les vraies empreintes SHA-256 ; la fixture synthétique exécutable est dans les tests) :
+
+```json
+{
+  "schema": "interior-audit/1",
+  "revision": "révision testée du projet",
+  "engine": "moteur + version, profil graphique effectif",
+  "min_primary_shapes": 2,
+  "max_primary_overlap": 0.6,
+  "required_views": ["entry", "reverse"],
+  "required_checks": ["walk", "collision", "lighting", "art-review"],
+  "interiors": [{
+    "id": "room-001", "map_id": "room-map-001", "door_id": "door-001",
+    "use": "atelier d'artisan", "layout": "comptoir latéral et établi profond",
+    "palette": ["#7a4231", "#c5b080"], "atmosphere": "lumière chaude de côté",
+    "provenance": "création originale et références documentées dans le projet",
+    "asset_sha256": {"rooms/atelier.glb": "<SHA-256>"},
+    "furniture": [
+      {"asset": "rooms/atelier.glb", "mesh": "Counter", "role": "primary"},
+      {"asset": "rooms/atelier.glb", "mesh": "Workbench", "role": "primary"},
+      {"asset": "rooms/atelier.glb", "mesh": "Mug", "role": "shared"}
+    ],
+    "views": [
+      {"role": "entry", "path": "001-entry.png", "sha256": "<SHA-256>"},
+      {"role": "reverse", "path": "001-reverse.png", "sha256": "<SHA-256>"}
+    ],
+    "checks": [
+      {"name": "walk", "status": "pass", "notes": "Entrée, trajet et sortie par le moteur", "path": "001-walk.log", "sha256": "<SHA-256>"},
+      {"name": "collision", "status": "pass", "notes": "Appuis, portes, zones étroites", "path": "001-walk.log", "sha256": "<SHA-256>"},
+      {"name": "lighting", "status": "pass", "notes": "Jour, soirée, contrechamp", "path": "001-review.md", "sha256": "<SHA-256>"},
+      {"name": "art-review", "status": "pass", "notes": "Comparaison critique au témoin avec défauts et corrections", "path": "001-review.md", "sha256": "<SHA-256>"}
+    ]
+  }]
+}
+```
+
+### Contrat de mesure
+
+- Les identifiants de carte et de porte déclarés doivent être distincts. **Ce n'est pas un test de changement de scène ni une mesure de collision** : le moteur et l'adaptateur consommateur doivent vérifier le chargement, l'aller/retour, les appuis et les identifiants effectifs. Les validations de parcours et de direction artistique sont attestées par les journaux fournis et relus, jamais calculées par cet outil.
+- Chaque meuble identitaire est désigné par son nom de mesh dans un GLB ; l'empreinte du fichier entier est comparée à celle déclarée avant le contrôle. Le calcul décode les primitives triangulées statiques, les positions flottantes et les indices GLB embarqués ; l'empreinte canonique trie faces et sommets quantifiés à 1e-5 de l'étendue maximale. La translation, l'échelle uniforme, l'ordre, le sens de parcours des faces, les noms et la couleur ne changent pas la signature, à la précision de stockage et aux limites des cases de quantification près. Une géométrie identique exportée avec un autre ordre de sommets ou simplement recolorée ne compte donc pas comme nouveau mobilier primaire. Les mesures de dimensions locales et le nombre de triangles sont également conservés.
+- Les formes primaires distinctes sont comparées par Jaccard sur chaque paire d'intérieurs (intersection / union). Les props réellement communs peuvent être déclarés `shared`, mais cette sélection doit être relue avec les fichiers et les vues. Fixer `min_primary_shapes` et `max_primary_overlap` **avant** les mesures, en accord avec l'ambition du projet. Le code 1 signale un nombre de formes insuffisant, trop de recouvrement, une vue requise absente, une capture identique, ou un contrôle non passé. Le code 2 signale un contrat ou fichier invalide ; 0 signifie la conformité au contrat seulement. Sortie JSON déterministe.
+- La signature n'est pas une distance perceptuelle ni une preuve d'originalité : retriangulation, transformation non uniforme, rotation de la géométrie, symétries, bruit ou retouches minimes peuvent changer la signature. Les transformations des nœuds, textures, matériaux, UV, animation, et formes compressées/sparse ne sont pas interprétés. L'audit refuse les accesseurs POSITION/indices non pris en charge au lieu de les ignorer. Des modèles différents peuvent aussi paraître identiques à l'œil. Un audit passant ne démontre ni l'absence de répétition visible, ni la richesse du décor.
+- Les captures doivent être des PNG distincts, non retouchés et pris par le moteur dans le profil réellement testé. Le contrôle automatique ne lit que l'en-tête IHDR (dimensions) et valide les empreintes des fichiers. Les preuves peuvent être des journaux ou notes de revue ; leur contenu est à relire. Le test doit démontrer l'accessibilité du décor depuis le vrai point d'entrée ; une scène isolée peut servir de diagnostic mais ne remplace pas le trajet complet.
+- La structure du plan, le style, les critères minimaux de qualité par pièce, le cadrage et la reprise de la caméra relèvent du consommateur. Confronter entrée, contrechamp, regard latéral (au minimum deux vues obligatoires), lumière fixe et en mouvement. Contrôler silhouette et vides, matières, détails au contact, ombres cohérentes, densité des objets et mobilier propre à l'usage, voies de déplacement. Garder les jugements de composition et les anomalies à corriger séparés des scores géométriques. Tester de nouveau après correction, conserver les échecs avant de déclarer la maison livrée.
+
+### Reproductibilité et limites
+
+Le noyau est une extension originale du module `scene-3d`, sans modification de l'API historique de `scene_assets.py` ni de `bench.gd`. Protocole : deux fixtures géométriques indépendantes, une copie renommée/recolorée/agrandie/déplacée et réindexée comme cas négatif, même enveloppe pour deux triangles différents comme cas positif, preuves et identifiants volontairement altérés. Attendus fixés : copie détectée, deux formes différentes distinguées, entrée invalide refusée. Les tests ne dépendent d'aucun autre dépôt. Voir le [registre de preuve](PROVENANCE.md#extension-audit-dintérieurs--31-décembre-2026). Un consommateur qui adopte l'outil doit épingler une révision vérifiée, sans mise à jour implicite ; retirer l'appel complémentaire suffit au retour à l'ancien mode.
