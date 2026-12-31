@@ -8,6 +8,10 @@
 
 - Analyse intra-maillage des aires projetées positives strictement locales aux axes, budget explicite et preuves synthétiques/CLI. Six tests, contrôles de parité locaux conservés chez les consommateurs. Aucun verdict esthétique ni remplacement du diagnostic inter-lots.
 
+## Diagnostic facultatif des suspensions - 31 décembre 2026
+
+- Recherche bornée d’une translation horizontale de pose, appui du capuchon attesté par échantillons, support explicitement choisi et traversées strictes circonscrites à sa zone d’ancrage. Neuf tests synthétiques et 56 rejoués privés ; aucun déplacement automatique des objets.
+
 ## Diagnostic facultatif des appuis entre instances - 31 décembre 2026
 
 - Projections de semelles de maillages rigides translatés et tournés autour de Y sur des supports déclarés. Centre indépendant, témoins, couverture et écarts signés ; neuf tests synthétiques et parité locale intégrale sur deux scènes autorisées. Aucun verdict physique ou artistique automatique.
