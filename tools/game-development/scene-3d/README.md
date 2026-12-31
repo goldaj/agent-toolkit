@@ -130,3 +130,33 @@ Exemple de structure (les chaînes SHA doivent être remplacées par les vraies 
 ### Reproductibilité et limites
 
 Le noyau est une extension originale du module `scene-3d`, sans modification de l'API historique de `scene_assets.py` ni de `bench.gd`. Protocole : deux fixtures géométriques indépendantes, une copie renommée/recolorée/agrandie/déplacée et réindexée comme cas négatif, même enveloppe pour deux triangles différents comme cas positif, preuves et identifiants volontairement altérés. Attendus fixés : copie détectée, deux formes différentes distinguées, entrée invalide refusée. Les tests ne dépendent d'aucun autre dépôt. Voir le [registre de preuve](PROVENANCE.md#extension-audit-dintérieurs--31-décembre-2026). Un consommateur qui adopte l'outil doit épingler une révision vérifiée, sans mise à jour implicite ; retirer l'appel complémentaire suffit au retour à l'ancien mode.
+
+## Diagnostic de traversées entre lots
+
+`mesh_intersections.py` cherche des surfaces de triangles qui se traversent strictement, par exemple un meuble entrant dans une poutre. Il ne rend pas les scènes et ne donne aucun verdict esthétique. Le GLB doit contenir une occurrence racine unique par lot, avec transformation incorporée aux sommets et primitives statiques; les nœuds animés, instanciés, transformés ou imbriqués ne sont pas interprétés.
+
+```sh
+python -B tools/game-development/scene-3d/mesh_intersections.py modele.glb contrat.json
+```
+
+Contrat synthétique :
+
+```json
+{
+  "schema": "mesh-intersections/1",
+  "weld": 0.00001,
+  "max_samples": 100,
+  "pairs": [{
+    "a": "Furniture",
+    "b": "Structure",
+    "region": [[0, 0, 0], [5, 3, 5]],
+    "allowed": [{"region": [[1, 0, 1], [1.5, 0.2, 1.5]], "reason": "Ancrage volontaire documenté"}]
+  }]
+}
+```
+
+Les unités sont celles des positions exportées (mètres si le projet les utilise). Les paires et éventuelles régions doivent être fixées selon le contrat du projet. Les régions sont des AABB fermées dans le repère commun. Une soudure quantifiée identifie les composants connexes par case de coordonnées mais les triangles originaux ne sont pas déformés. Un préfiltre AABB sur les composants, puis un arbre AABB de triangles, évitent la comparaison directe de toutes les faces. Le test segment-triangle non coplanaire examine les deux directions avec tolérance relative; chaque paire traversante est comptée une fois. Les contacts d'arête ou de sommet, les faces coplanaires, la contenance sans traversée et les petits écarts de quantification ne sont pas certifiés. La liste de points témoins est bornée, les totaux ne sont pas tronqués. Dans une région, seules les traversées détectées dans cette région sont prises en compte. Une paire est classée autorisée seulement si tous ses points témoins détectés dans la région appartiennent à une ou plusieurs exceptions déclarées; les raisons et comptes restent dans le rapport. Une exclusion est un jugement documenté, pas une preuve d'absence de contact.
+
+Codes : 0 = aucune traversée inexpliquée détectée dans le périmètre, 1 = traversée à examiner, 2 = contrat/fichier non pris en charge ou invalide. Un code 1 peut signaler une fixation, un emboîtement voulu ou une interaction visuellement invisible; examiner les coordonnées, le modèle et une vue du moteur avant arbitrage. Un code 0 ne prouve ni absence d'intersection globale, ni collisions du moteur, ni qualité artistique. En cas d'ambiguïté utiliser une coupe, une mesure de distance, des tests moteur et une revue indépendante. Épingler la révision du noyau et enregistrer le SHA-256 du GLB et du contrat. Pour revenir en arrière supprimer l'appel optionnel, sans modifier la fabrication.
+
+Voir aussi le [skill de revue artistique 3D](../../../skills/scene-3d-art-review/SKILL.md) et le [lint source par argument](../source-qa/README.md#diagnostic-des-littéraux-darguments).

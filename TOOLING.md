@@ -1,6 +1,6 @@
 # Catalogue des capacités Goldaj
 
-Point d'entrée fonctionnel : partir d'un besoin, choisir une compétence ou un outil, lire sa documentation et vérifier son statut. [README](README.md) recense l'ensemble des 35 skills ; [catalog/capabilities.json](catalog/capabilities.json) indexe les outils exécutables, fournisseurs externes et candidats de migration.
+Point d'entrée fonctionnel : partir d'un besoin, choisir une compétence ou un outil, lire sa documentation et vérifier son statut. [README](README.md) recense l'ensemble des 36 skills ; [catalog/capabilities.json](catalog/capabilities.json) indexe les outils exécutables, fournisseurs externes et candidats de migration.
 
 ## Statuts
 
@@ -21,6 +21,8 @@ Point d'entrée fonctionnel : partir d'un besoin, choisir une compétence ou un 
 Les cinq bundles restent autoportants dans `skills/` pour préserver leur distribution, interfaces, tests et qualité. [Preuves historiques et limites](docs/PORTABLE-SKILLS.md). Le [validateur GOLD-R&D](scripts/validate-experiment.py) et les contrôles du catalogue sont des outils transversaux de maintenance ; les lire avant usage. Les futures capacités métier indépendantes seront classées sous [tools/](tools/README.md) et reliées aux skills, sans dupliquer les implémentations.
 
 ## Outils classés sous tools/
+
+[scene-3d-art-review](skills/scene-3d-art-review/SKILL.md) - Rendu multi-angle, revue indépendante et [diagnostic ciblé des traversées inter-lots](tools/game-development/scene-3d/README.md#diagnostic-de-traversées-entre-lots). [Lint optionnel de littéraux](tools/game-development/source-qa/README.md#diagnostic-des-littéraux-darguments). Pas de verdict automatisé.
 
 Graphisme / Live2D : [live2d-generic-tooling](tools/graphics-animation/live2d/README.md) — deux outils existants de Jade généralisés (export motion3 + validation structurelle modèle3), code Python autonome et profil neutre. [Skill](skills/live2d-runtime-tooling/SKILL.md) · [Provenance](tools/graphics-animation/live2d/PROVENANCE.md) · [cartographie et idées à valider ultérieurement](docs/P1-A-LIVE2D-AUDIT.md).
 

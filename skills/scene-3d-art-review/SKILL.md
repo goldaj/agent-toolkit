@@ -1,0 +1,26 @@
+---
+name: scene-3d-art-review
+description: Revisiter des scènes 3D jouables et leurs assets avant livraison, comparer la composition à un témoin, détecter raccords et intersections involontaires, examiner des rendus multi-angle et consigner un verdict artistique indépendant avec preuves et limites.
+---
+
+# Revue artistique de scènes 3D
+
+Cette compétence structure la décision humaine/agentique, pas une notation automatique. Elle complète [scene-3d-qa](../scene-3d-qa/SKILL.md), les tests fonctionnels du consommateur et la méthode GOLD-R&D. Aucun seuil géométrique ne garantit la beauté.
+
+## Fixer le contrat avant les mesures
+
+- Identifier le commit, le GLB et ses empreintes, le plan, la provenance/licence des assets, l'usage des pièces, les contraintes d'échelle et le niveau de finition témoin. Identifier ce qui relève de l'héritage, de l'invention ou de la référence attestée. Ne pas modifier des lieux ou décors hors périmètre.
+- Choisir une scène de référence effectivement livrée et comparable (même profil/échelle/FOV). Fixer les vues requises, points de contact, critères bloquants et limites. Réserver un verdict indépendant de la création.
+- Conserver les preuves d'une version rejetée et les exacts artefacts corrigés pour ne pas comparer des versions différentes.
+
+## Contrôles successifs
+
+1. **Composition et usage** : regarder les volumes depuis l'entrée, le contrechamp, les coins et le point focal, puis à hauteur d'œil sur le trajet. L'identité doit être reconnaissable sans étiquette: présence et variété de mobilier métier, vides intentionnels, cohérence d'échelle, matériaux, couleurs, éclairage, décoration différenciée. Comparer les meubles identitaires dans la collection; lire les signatures, mais détecter aussi les copies visuellement malgré signatures différentes.
+2. **Détails natifs** : examiner au moins une vue par objet principal, assemblages des éléments mobiles ou statiques, contacts supports/sol, proportions, raccords physiques (ex. conduite, appui, suspension), occultation des fenêtres, matériaux, ombres de contact, géométrie écrasée/texture. Une planche contact sert à couvrir chaque vue; un doute est vérifié à résolution native, avec autre angle ou coupe.
+3. **Interférences** : un recouvrement en projection ne prouve pas une intersection. Vérifier l'API et les unités de fabrication, lancer le [diagnostic inter-lots](../../tools/game-development/scene-3d/README.md#diagnostic-de-traversées-entre-lots) avec paires/régions choisies, puis examiner les coordonnées et le rendu. Documenter les contacts volontaires (ancrages, mortaises, surfaces de pose) dans une région précise. Ne pas considérer les exclusions ou un zéro comme garantie globale. Lancer les tests du moteur pour collisions, chemins et appuis séparément.
+4. **Lumière et interface** : comparer éclairages utiles (jour/soir ou équivalents) avec profil fixé; vérifier lisibilité, textures et effets, portes réellement accessibles, changement de scène, retour, carte, prompts et états résiduels. Une vue masquée ou camera dans un mur est une preuve invalide, non une preuve de défaut du décor.
+5. **Décision** : enregistrer PASS, RETOUCHE ou NON TESTÉ par critère. En cas de défaut bloquant, noter l'image exacte, la localisation, le comportement observé, test discriminant et correction minimum. Rejouer après correction en gardant les critères fixes. Ne jamais assimiler une preuve de compilateur, une capture décorative ou une mesure de géométrie à une validation artistique.
+
+## Dossier reproductible
+
+Garder localement/manifester les identifiant du commit et les SHA-256 du GLB, plan, captures originales, journaux moteur, contrats et rapports; indiquer moteur, pilote, profil, pose/FOV, résolution et preuves de marche. Les contenus propres au projet et images restreintes restent chez le consommateur. Les rapports doivent distinguer ce que le relecteur a observé, ce que le banc a testé, ce que le producteur a déclaré et ce qui n'a pas été testé. Comparer aux témoins et aux autres scènes, puis décrire précisément les faiblesses restantes. Le verdict indépendant ne vaut pas validation utilisateur ni garantie pour un autre matériel/profil.
