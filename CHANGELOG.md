@@ -1,5 +1,9 @@
 # Changelog
 
+## Primitives métriques d’ornements et plateaux — 31 décembre 2026
+
+- Deux noyaux historiques de construction géométrique sont extraits sans perte de sortie valide ; validation de domaine renforcée, cinq tests synthétiques de parité, orientation, espacements et signatures, aucune migration de scène.
+
 ## Primitives métriques de tressage volumétrique - 31 décembre 2026
 
 - API de construction indépendante du moteur, tubes lissés, axes elliptiques alternés, UV et palette; validation explicite des domaines et parité exacte de trois témoins V1 au même runtime et signatures quantifiées pour portabilité, cinq tests synthétiques. Pas de modification des recettes épinglées ni de décision artistique.

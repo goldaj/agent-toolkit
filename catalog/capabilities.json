@@ -143,6 +143,17 @@
       ]
     },
     {
+      "id": "ornamental-board-geometry",
+      "domain": "game-development",
+      "status": "available",
+      "description": "Primitives Python métriques d’ornements à relief, pions décoratifs et grilles hexagonales jointives ; API sans moteur ni verdict artistique.",
+      "documentation": "tools/game-development/scene-3d/ORNEMENTS_PLATEAUX.md",
+      "skill": "skills/scene-3d-art-review/SKILL.md",
+      "entrypoints": [
+        "tools/game-development/scene-3d/ornements_plateaux.py"
+      ]
+    },
+    {
       "id": "python-game-source-qa",
       "domain": "game-development",
       "status": "available",

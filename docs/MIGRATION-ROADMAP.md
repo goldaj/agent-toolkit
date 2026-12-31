@@ -97,3 +97,5 @@ avant/après et confrontation aux preuves natives, aucune gate automatique.
 **Complément de profil des finitions GLB, 31 décembre 2026 :** noyau autonome, attribution explicite des maillages et canaux, revue proche native nécessaire. Les mesures de déclaration d'un matériau ne sont pas la preuve du shader effectivement utilisé.
 
 Extension facultative scène 3D : diagnostics d'appui local et de position des vues ajoutés aux côtés des contrôles de parcours et cadrage. Adoption consommateur par révision épinglée, comparaison des alertes et revue native distincte ; ancien workflow conservé.
+
+**31 décembre 2026 — Extraction complémentaire 3D.** [Primitives d’ornements et plateaux](../tools/game-development/scene-3d/ORNEMENTS_PLATEAUX.md) (API facultative, deux sources historiques, parité métrique), adoption consommateur seulement après recette indépendante. Aucun déplacement de source ni modification de moteur.
