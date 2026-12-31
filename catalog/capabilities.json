@@ -112,7 +112,8 @@
         "tools/game-development/scene-3d/mesh_support_gap.py",
         "tools/game-development/scene-3d/view_feet_diagnostic.py",
         "tools/game-development/scene-3d/mesh_silhouette_lod.py",
-        "tools/game-development/scene-3d/instance_support_gap.py"
+        "tools/game-development/scene-3d/instance_support_gap.py",
+        "tools/game-development/scene-3d/ceiling_mount_probe.py"
       ]
     },
     {
@@ -124,9 +125,21 @@
       "skill": "skills/scene-3d-art-review/SKILL.md",
       "entrypoints": [
         "tools/game-development/scene-3d/mesh_intersections.py",
+        "tools/game-development/scene-3d/coplanar_axis_probe.py",
         "tools/game-development/scene-3d/composition_diagnostic.py",
         "tools/game-development/scene-3d/semantic_layout.py",
         "tools/game-development/scene-3d/camera_diagnostic.py"
+      ]
+    },
+    {
+      "id": "metric-wicker-geometry",
+      "domain": "game-development",
+      "status": "available",
+      "description": "Primitives Python métriques de brins tressés, tubes à normales et UV, profils variés; API sans moteur et sans verdict artistique.",
+      "documentation": "tools/game-development/scene-3d/TRESSAGE_ARTISANAL.md",
+      "skill": "skills/scene-3d-art-review/SKILL.md",
+      "entrypoints": [
+        "tools/game-development/scene-3d/tressage_artisanal.py"
       ]
     },
     {

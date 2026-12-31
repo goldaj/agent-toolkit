@@ -104,3 +104,5 @@ Suite du fil accessible après la première clôture. Les échanges techniques i
 - **Assistant** (résumé) - Généralisation du diagnostic facultatif silhouette et réduction de triangles pour géométrie secondaire, avec dix tests synthétiques et 48 vues de parité locale. Aucun actif ou nom du consommateur transféré; aucun avis artistique ni simplification automatique.
 
 - **Assistant** (résumé) - Généralisation du diagnostic facultatif d’appui entre occurrences, complément du contrôle intra-maillage. Contrat à transformations explicites, neuf tests synthétiques et parité des témoins sur deux scènes privées autorisées, sans transfert d’actifs ni avis artistique automatique.
+
+- **Assistant** (résumé) - Généralisation du prévol de suspensions de plafond d’un modèle 3D : recherche horizontale bornée, pas de modification automatique. Neuf tests synthétiques et parité sur 56 cas réels privés, sans transfert des actifs. Distinct du contact par-dessous et du contrôle physique natif.

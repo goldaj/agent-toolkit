@@ -26,7 +26,7 @@ Les cinq bundles restent autoportants dans `skills/` pour préserver leur distri
 
 Graphisme / Live2D : [live2d-generic-tooling](tools/graphics-animation/live2d/README.md) — deux outils existants de Jade généralisés (export motion3 + validation structurelle modèle3), code Python autonome et profil neutre. [Skill](skills/live2d-runtime-tooling/SKILL.md) · [Provenance](tools/graphics-animation/live2d/PROVENANCE.md) · [cartographie et idées à valider ultérieurement](docs/P1-A-LIVE2D-AUDIT.md).
 
-[scene-3d-qa](skills/scene-3d-qa/SKILL.md) — [Contrôler les GLB, les placements, le rendu Godot et les preuves de diversité des intérieurs](tools/game-development/scene-3d/README.md). Prises de vue et mesures séparées, tests Python sans moteur. [Origine et comparaisons](tools/game-development/scene-3d/PROVENANCE.md). Comparaison facultative de silhouettes sur géométrie secondaire LOD (`mesh_silhouette_lod.py`, Pillow) et diagnostic d’appui entre instances explicites (`instance_support_gap.py`), sans verdict automatique.
+[scene-3d-qa](skills/scene-3d-qa/SKILL.md) — [Contrôler les GLB, les placements, le rendu Godot et les preuves de diversité des intérieurs](tools/game-development/scene-3d/README.md). Prises de vue et mesures séparées, tests Python sans moteur. [Origine et comparaisons](tools/game-development/scene-3d/PROVENANCE.md). Comparaison facultative de silhouettes sur géométrie secondaire LOD (`mesh_silhouette_lod.py`, Pillow) et diagnostic d’appui entre instances explicites (`instance_support_gap.py`) et recherche bornée de déplacement horizontal d’une suspension (`ceiling_mount_probe.py`), sans verdict automatique.
 
 Jeux : [game-balance-tooling](tools/game-development/balancing/README.md) — audit de cartes et decks, agrégation de parties et économie incrémentale, généralisés à partir de quatre jeux. [Skill](skills/game-balancing/SKILL.md) · [Provenance](tools/game-development/balancing/PROVENANCE.md) · [cartographie et backlog P1-B](docs/P1-B-GAME-BALANCING-AUDIT.md).
 
@@ -72,3 +72,7 @@ Contrôle de cohérence local (Python 3.11+, bibliothèque standard) : `python s
 [Profil des surfaces et matières GLB](tools/game-development/scene-3d/README.md#profil-facultatif-des-surfaces-et-matières-glb) : géométrie locale, attributs, matériaux déclarés et couche entière explicite uniquement si le projet la définit. Pas de certification.
 
 [Diagnostics facultatifs d'appui et de position des vues](tools/game-development/scene-3d/README.md#diagnostics-facultatifs-dappui-des-objets-et-de-position-des-vues) : écarts locaux entre composants et contrôle indépendant pied/tête/capsule de l'œil de caméra.
+
+[Diagnostic facultatif des recouvrements coplanaires alignés](tools/game-development/scene-3d/COPLANAR_AXIS_PROBE.md) : aire projetée positive par paires, jointures et artefacts à vérifier en rendu. Pas de gate automatique.
+
+[Primitives métriques de tressage volumétrique](tools/game-development/scene-3d/TRESSAGE_ARTISANAL.md) : API de construction de tubes et d'axes variés, récepteur de faces fourni; pas de simulation physique ni QA.
