@@ -80,3 +80,5 @@ Contrôle de cohérence local (Python 3.11+, bibliothèque standard) : `python s
 [Panneaux à couleurs échantillonnées](tools/game-development/scene-3d/SAMPLED_PANEL_GRID.md) : primitive Python de construction d’un panneau plan, grille segmentée et cache des couleurs de coins, sampler et récepteur fournis. Rendu, support, motif et intégration restent au consommateur.
 
 [Primitives métriques d’ornements et de plateaux](tools/game-development/scene-3d/ORNEMENTS_PLATEAUX.md) : API de construction facultative de reliefs, palets et joints géométriques, distincte des outils QA.
+
+[Topographie locale des régions GLB](tools/game-development/scene-3d/MESH_REGION_TOPOGRAPHY.md) : tranche verticale explicite, couverture et relief, diagnostic borné sur un GLB épinglé.
