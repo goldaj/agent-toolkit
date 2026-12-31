@@ -1,5 +1,9 @@
 # Changelog
 
+## Lot facultatif de contacts projetes 3D - 31 decembre 2026
+
+- Orchestration de paires support/dessous ou face visible explicites : noyaux analytiques et topographiques existants, bornes signees, temoins et couverture conjointe echantillonnee. Dix tests synthetiques et parite locale de seize comparaisons; aucun verdict automatique ni migration.
+
 ## Écart vertical projeté entre surfaces 3D - 31 décembre 2026
 
 - Diagnostic facultatif par intersections positives XZ des triangles et extrema du différentiel affine, sélection locale explicite, empreintes et budgets, tests synthétiques positifs et négatifs. Aucun modèle généré, verdict physique/artistique ou migration.

@@ -134,3 +134,5 @@ Validation structurelle : installer requirements-research.txt puis `python scrip
 [Contrôle facultatif de continuité de joints](tools/game-development/scene-3d/MESH_SEAM_CONTINUITY.md) : rayons horizontaux finis sur régions GLB explicitement déclarées, sans verdict physique ou artistique.
 
 [Écart vertical projeté entre surfaces triangulées](tools/game-development/scene-3d/MESH_PROJECTED_CLEARANCE.md) : extrema analytiques par recouvrement positif, ROI et faces déclarées, GLB épinglé ; aucun verdict physique ni artistique.
+
+[Controle par lot de contacts projetes](tools/game-development/scene-3d/MESH_CONTACT_BATCH.md) : paires support/dessous ou surface visible declarees, extrema analytiques et couverture conjointe echantillonnee. Aucun verdict automatique.
