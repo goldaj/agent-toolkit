@@ -1,5 +1,9 @@
 # Changelog
 
+## Diagnostics d’appui et de position des vues - 31 décembre 2026
+
+- Deux diagnostics facultatifs géométriques : rayons sous composants locaux et pied/tête/capsule de caméras à hauteur de joueur. Douze cas synthétiques de calcul et deux cas GLB/CLI. Aucune certification physique ou artistique automatique.
+
 ## Profil des surfaces et matériaux GLB - 31 décembre 2026
 
 - Attributs float32, aires de triangles, profils UV et matériaux déclarés par primitive et histogramme optionnel de couches explicites. Huit tests synthétiques/CLI. Pas de certification des finitions ou apparence moteur.
