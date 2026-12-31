@@ -102,3 +102,5 @@ Suite du fil accessible après la première clôture. Les échanges techniques i
 - **Assistant** (résumé) - Généralisation séparée du prototype de placement par zones/variante et contraintes. Six tests neutres, aucun avis esthétique automatique ni données du projet consommateur.
 
 - **Assistant** (résumé) - Généralisation du diagnostic facultatif silhouette et réduction de triangles pour géométrie secondaire, avec dix tests synthétiques et 48 vues de parité locale. Aucun actif ou nom du consommateur transféré; aucun avis artistique ni simplification automatique.
+
+- **Assistant** (résumé) - Généralisation du diagnostic facultatif d’appui entre occurrences, complément du contrôle intra-maillage. Contrat à transformations explicites, neuf tests synthétiques et parité des témoins sur deux scènes privées autorisées, sans transfert d’actifs ni avis artistique automatique.
