@@ -69,7 +69,7 @@ Le code et la documentation éligibles de ce dépôt sont publiés sous [licence
 - [narrative-review](skills/narrative-review/SKILL.md) — Contrôler la cohérence narrative
 - [game-balancing](skills/game-balancing/SKILL.md) — Équilibrer un jeu
 - [scene-3d-qa](skills/scene-3d-qa/SKILL.md) — Vérifier une scène 3D (diagnostics facultatifs de silhouettes LOD, d’appuis et de suspensions entre instances)
-- [scene-3d-art-review](skills/scene-3d-art-review/SKILL.md) - Revue artistique et contrôle ciblé des traversées. [Diagnostic coplanaire aligné](tools/game-development/scene-3d/COPLANAR_AXIS_PROBE.md), facultatif. [Primitives de tressage volumétrique](tools/game-development/scene-3d/TRESSAGE_ARTISANAL.md), API de construction optionnelle. [Panneaux à couleurs échantillonnées](tools/game-development/scene-3d/SAMPLED_PANEL_GRID.md), grille/UV continus.
+- [scene-3d-art-review](skills/scene-3d-art-review/SKILL.md) - Revue artistique et contrôle ciblé des traversées. [Diagnostic coplanaire aligné](tools/game-development/scene-3d/COPLANAR_AXIS_PROBE.md), facultatif. [Primitives de tressage volumétrique](tools/game-development/scene-3d/TRESSAGE_ARTISANAL.md), API de construction optionnelle. [Ornements et plateaux décoratifs](tools/game-development/scene-3d/ORNEMENTS_PLATEAUX.md), primitives métriques facultatives. [Panneaux à couleurs échantillonnées](tools/game-development/scene-3d/SAMPLED_PANEL_GRID.md), grille/UV continus.
 - [asset-management](skills/asset-management/SKILL.md) — Gérer les ressources créatives
 
 ## Production graphique, animation et mesure

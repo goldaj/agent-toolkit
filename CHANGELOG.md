@@ -1,5 +1,9 @@
 # Changelog
 
+## Primitives métriques d’ornements et plateaux — 31 décembre 2026
+
+- Deux noyaux historiques de construction géométrique sont extraits sans perte de sortie valide ; validation de domaine renforcée, cinq tests synthétiques de parité, orientation, espacements et signatures, aucune migration de scène.
+
 ## Panneaux échantillonnés à couleurs continues - 31 décembre 2026
 
 - Primitive métrique facultative à grille uniforme ou segmentée, cache des coins, UV continus, sampler pur fourni, budget et refus des axes collapsés. Huit tests synthétiques et trois parités binaires privées sur des échantillonnages directs; aucune texture ni certification artistique.
