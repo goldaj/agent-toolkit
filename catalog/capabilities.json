@@ -177,6 +177,17 @@
       ]
     },
     {
+      "id": "mesh-projected-clearance",
+      "domain": "game-development",
+      "status": "available",
+      "description": "Diagnostic facultatif d'écart vertical entre surfaces triangulées déclarées, extrema et aires par recouvrement XZ positif, GLB épinglé, sans verdict physique ni artistique.",
+      "documentation": "tools/game-development/scene-3d/MESH_PROJECTED_CLEARANCE.md",
+      "skill": "skills/scene-3d-qa/SKILL.md",
+      "entrypoints": [
+        "tools/game-development/scene-3d/mesh_projected_clearance.py"
+      ]
+    },
+    {
       "id": "mesh-seam-continuity",
       "domain": "game-development",
       "status": "available",

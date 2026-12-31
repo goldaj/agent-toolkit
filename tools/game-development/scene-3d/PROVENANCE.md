@@ -130,3 +130,7 @@ Noyau original MIT, généralisation facultative d’un diagnostic manuel de sur
 ## Continuité échantillonnée des joints — 31 décembre 2026
 
 Noyau original MIT, généralisation facultative d’un contrôle manuel de joint sur consommateur 3D. Réutilise lecteur GLB, BVH et noyau rayon-triangle du toolkit sur base develop 025d933935ada570c252014a5599dd15c3773842. Prototype source SHA-256 61dbf5bcd676f29947987215e76bca2e9c5ca0967ca0218481b80f61295aa4fe, dix tests neutres et revue indépendante, témoins locaux comparatifs favorables ; paramètres, données et résultats privés restent dans le consommateur. Pas de score artistique, étanchéité, collision ni moteur ; retour arrière par abandon du diagnostic opt-in, sans modification de scène.
+
+## Écart vertical projeté entre surfaces - 31 décembre 2026
+
+Noyau original MIT, généralisation facultative d’un contrôle manuel de pénétration locale, base Agent Toolkit ccb2c9808140f52f61a4af037d98e40405419c5b. Réutilise lecteur GLB, composantes soudées et arbre AABB existants sans les modifier. Dix-neuf tests synthétiques locaux et revue indépendante, oracle rationnel neutre sur 300 cas, dont bande étroite entre centres d’une grille, intersection d’arêtes créant l’extremum, et surfaces superposées. Preuves sur consommateur autorisé conservées localement chez le consommateur ; aucun actif, nom, chemin, mesure de modèle privé ni rapport transféré. Ne remplace pas topographie échantillonnée, contact, collision ou revue artistique. Retour arrière par retrait de l’appel facultatif ; aucun changement de scène ni export.
