@@ -113,7 +113,8 @@
         "tools/game-development/scene-3d/view_feet_diagnostic.py",
         "tools/game-development/scene-3d/mesh_silhouette_lod.py",
         "tools/game-development/scene-3d/instance_support_gap.py",
-        "tools/game-development/scene-3d/ceiling_mount_probe.py"
+        "tools/game-development/scene-3d/ceiling_mount_probe.py",
+        "tools/game-development/scene-3d/mesh_variation.py"
       ]
     },
     {

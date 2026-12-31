@@ -2,6 +2,8 @@
 
 ## 31 décembre 2026 · Intérieurs de qualité
 
+- **Assistant** - Diagnostic facultatif des répétitions de payloads entre zones, avec motifs de réutilisation déclarés et cas adversariaux synthétiques. Le résultat ne préjuge pas de la revue visuelle ; les scènes et preuves restent chez leurs producteurs.
+
 - **Propriétaire** - Demande d’industrialiser les nouvelles créations d’intérieurs distincts, avec des outils et skills réutilisables, contrôles de qualité et intégration après validation.
 - **Assistant** - Extension de la [QA 3D](../tools/game-development/scene-3d/README.md#vérifier-la-variété-et-les-preuves-dune-collection-dintérieurs) par signature des triangles locaux, preuves empreintées et critères de variété séparés du jugement artistique. Tests synthétiques autonomes ; adoption du consommateur distincte.
 
