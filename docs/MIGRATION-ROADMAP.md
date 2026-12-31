@@ -91,3 +91,5 @@ Un lot se termine sur develop, est validé en tests et revue, publié sur main, 
 détachable, avec distances sur triangles de collision explicitement
 désignés. Adoption consommateur par contrat unités/coordonnées, comparaison
 avant/après et confrontation aux preuves natives, aucune gate automatique.
+
+**Complément de prévol des éventails étroits, 31 décembre 2026 :** noyau GLB en coordonnées locales, sélection et seuils explicites, parité avant/après sur témoins et tests indépendants. Acquisition consommateur séparée, revue visuelle requise, aucune gate automatique.
