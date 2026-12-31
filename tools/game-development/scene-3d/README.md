@@ -271,3 +271,78 @@ prouve pas une différence perceptuelle. Aucun export de modèle, rendu, test
 de collision 3D ou cheminement. Vérifier les dimensions et les témoins
 géométriques indépendamment des chaînes déclarées, puis tester le moteur,
 inspecter les vues jour/soir et relire le décor.
+
+## Diagnostic géométrique de cadrage (facultatif)
+
+`camera_diagnostic.py` échantillonne des rayons dans le champ d'une caméra
+sur les triangles GLB explicitement placés. Un arbre AABB par maillage
+réutilisé permet de tester les occurrences rigides sans dupliquer les
+triangles de chaque exemplaire. Ce contrôle ne remplace ni rendu ni revue.
+
+```sh
+python -B tools/game-development/scene-3d/camera_diagnostic.py salle.glb vues.json
+```
+
+Contrat `camera-diagnostic/1` :
+
+```json
+{
+  "schema": "camera-diagnostic/1",
+  "grid": [33, 19], "near": 0.05, "far": 100, "close_distance": 0.60,
+  "objects": [
+    {"id": "mur", "mesh": "Wall", "role": "architecture"},
+    {"id": "table", "mesh": "Table", "role": "mobilier",
+     "translation": [0, 0, -3], "yaw": 0,
+     "front": {"point": [0, 1, 0], "normal": [0, 0, 1]}}
+  ],
+  "excluded_meshes": [
+    {"mesh": "Collision", "reason": "Volume physique invisible dans le moteur"}
+  ],
+  "views": [
+    {"id": "entree", "eye": [0, 1.65, 0], "target": [0, 1, -3],
+     "fov_vertical_deg": 68, "aspect": 1.7777778, "focus_ids": ["table"]}
+  ]
+}
+```
+
+Toutes les occurrences ont un identifiant unique; chaque maillage GLB
+doit être placé ou exclu explicitement avec une raison (notamment les
+volumes de collision invisibles, qui faussent gravement les occultations).
+Ne pas omettre silencieusement les fenêtres, décors ou accessoires.
+Position et axe vertical du moteur doivent être adaptés par le projet.
+Le noyau suppose `+Y` vertical, regard cible, FOV vertical et rotation
+rigide en radians autour de +Y, sens main droite; la pose avance
+x'=c*x+s*z, z'=-s*x+c*z. Aucun parent transformé, skin, animation,
+mise à l'échelle, caméra orthographique, shader dynamique ou matériau
+transparent simulé. `up` facultatif vaut [0,1,0]. `front` facultatif
+déclare une ancre et normale locales, pas une face inférée.
+Les dimensions impaires 3..81 incluent le rayon central, le budget
+occurrences × vues × rayons est plafonné à 50 millions. Les distances
+utilisent les unités d'entrée; la portée est mesurée le long des rayons,
+pas une réplique exacte du clipping du moteur.
+
+Le rapport décrit les fractions de rayons par objet, rôle, index de
+matériau GLB, fraction proche, distance centre/minimum/médiane des impacts,
+objet dominant, une grille des premiers objets touchés, fraction de
+rayons frappant une cible déclarée et cosinus d'orientation vers une face
+explicitement déclarée. Toutes les fractions ont pour dénominateur
+le nombre total de rayons. Les rayons sans impact restent visibles;
+les égalités sont départagées par identifiant puis ordre géométrique.
+Une normale déclarée permet une mesure avant/arrière mais ne certifie
+ni la visibilité de cette face ni la validité de l'ancre.
+
+Utiliser à paramètres identiques pour comparer des vues réellement
+prévues avant/après correction, détecter les surfaces proches ou
+dominantes, et cibler la revue d'un grand pan nu ou d'un objet masqué.
+Les regroupements de maillages peuvent fusionner des objets visuels,
+les catégories sont fournies par le projet; les couleurs de sommets,
+textures, transparence, culling, lumière, UI, overrides et effets du
+moteur ne sont pas analysés. De petits détails peuvent échapper à la
+grille. Une caméra proche peut être un gros plan voulu; un fort taux
+d'architecture peut être pertinent dans un corridor. Un objet visible
+ne prouve pas qu'il montre sa face utile. Aucune valeur n'est un seuil
+esthétique universel. Le statut 0 signifie diagnostic calculé seulement,
+2 contrat invalide; les empreintes des fichiers permettent une reprise.
+Comparer aux images réelles, noter les faux positifs/négatifs et ne
+jamais en faire un verdict automatique. Retirer cet appel facultatif
+suffit pour revenir au workflow précédent.

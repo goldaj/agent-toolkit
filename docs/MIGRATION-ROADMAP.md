@@ -84,3 +84,5 @@ Un lot se termine sur develop, est validé en tests et revue, publié sur main, 
 [0.11.3](P2-A-MOBILE-QA-AUDIT.md#parité-pwa-du-26-décembre-2026) corrige l’extraction JS embarquée avant adoption PWA.
 
 **Clôture des cinq vagues et des registres.** Les [résultats du 26 décembre](HANDOFF-CENTRALIZATION.md#reprendre-ici) couvrent 25 consommateurs après [intégration de Jade](HANDOFF-CENTRALIZATION.md#jade-sur-develop), deux projets documentaires et les relevés en lecture seule. La mise en commun de séries de données, l’effacement d’outils historiques et les validations de terrain restent des décisions distinctes. Les comparaisons de provenance sont [locales et facultatives](CI-AUTONOMY.md).
+
+**Complément de prévol de cadrage 31 décembre 2026 :** noyau autonome, détachable et sans dépendance de consommateur. L'adoption doit documenter la conversion des poses/caméras, les exclusions de volumes invisibles et les écarts avec les preuves moteur et images ; aucune porte de validation esthétique automatique.
