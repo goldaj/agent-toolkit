@@ -76,3 +76,5 @@ Contrôle de cohérence local (Python 3.11+, bibliothèque standard) : `python s
 [Diagnostic facultatif des recouvrements coplanaires alignés](tools/game-development/scene-3d/COPLANAR_AXIS_PROBE.md) : aire projetée positive par paires, jointures et artefacts à vérifier en rendu. Pas de gate automatique.
 
 [Primitives métriques de tressage volumétrique](tools/game-development/scene-3d/TRESSAGE_ARTISANAL.md) : API de construction de tubes et d'axes variés, récepteur de faces fourni; pas de simulation physique ni QA.
+
+[Panneaux à couleurs échantillonnées](tools/game-development/scene-3d/SAMPLED_PANEL_GRID.md) : primitive Python de construction d’un panneau plan, grille segmentée et cache des couleurs de coins, sampler et récepteur fournis. Rendu, support, motif et intégration restent au consommateur.
