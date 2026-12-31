@@ -130,3 +130,5 @@ Le code et la documentation éligibles de ce dépôt sont publiés sous [licence
 Validation structurelle : installer requirements-research.txt puis `python scripts/validate-experiment.py manifeste.json`. Ne lance aucune expérience.
 
 [Topographie locale facultative de régions GLB](tools/game-development/scene-3d/MESH_REGION_TOPOGRAPHY.md) : profil mesuré et comparatif de surfaces, sans verdict artistique.
+
+[Contrôle facultatif de continuité de joints](tools/game-development/scene-3d/MESH_SEAM_CONTINUITY.md) : rayons horizontaux finis sur régions GLB explicitement déclarées, sans verdict physique ou artistique.

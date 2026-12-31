@@ -82,3 +82,5 @@ Contrôle de cohérence local (Python 3.11+, bibliothèque standard) : `python s
 [Primitives métriques d’ornements et de plateaux](tools/game-development/scene-3d/ORNEMENTS_PLATEAUX.md) : API de construction facultative de reliefs, palets et joints géométriques, distincte des outils QA.
 
 [Topographie locale des régions GLB](tools/game-development/scene-3d/MESH_REGION_TOPOGRAPHY.md) : tranche verticale explicite, couverture et relief, diagnostic borné sur un GLB épinglé.
+
+[Continuité échantillonnée des joints 3D](tools/game-development/scene-3d/MESH_SEAM_CONTINUITY.md) : diagnostic borné de rayons horizontaux au droit de joints déclarés et exclusions motivées.
