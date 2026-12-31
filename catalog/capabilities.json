@@ -99,13 +99,14 @@
       "id": "scene-3d-qa",
       "domain": "game-development",
       "status": "available",
-      "description": "Vérifier des GLB, encoder et contrôler les placements MultiMesh, comparer les vues et mesurer le rendu Godot, contrôler la variété des maillages identitaires et les preuves locales.",
+      "description": "Vérifier des GLB, encoder et contrôler les placements MultiMesh, comparer les vues et mesurer le rendu Godot, contrôler la variété des maillages identitaires et les preuves locales, diagnostiquer les distances capsule-surfaces des trajets.",
       "documentation": "tools/game-development/scene-3d/README.md",
       "skill": "skills/scene-3d-qa/SKILL.md",
       "entrypoints": [
         "tools/game-development/scene-3d/scene_assets.py",
         "tools/game-development/scene-3d/bench.gd",
-        "tools/game-development/scene-3d/interior_audit.py"
+        "tools/game-development/scene-3d/interior_audit.py",
+        "tools/game-development/scene-3d/capsule_route.py"
       ]
     },
     {

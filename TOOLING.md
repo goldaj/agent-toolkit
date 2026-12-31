@@ -64,3 +64,5 @@ Voir [les étapes, sources et critères de validation](docs/MIGRATION-ROADMAP.md
 - [Prompts d'agents](prompts/README.md)
 
 Contrôle de cohérence local (Python 3.11+, bibliothèque standard) : `python scripts/validate-tool-catalog.py`. Ce contrôle ne lance aucun outil métier et ne prouve pas sa qualité fonctionnelle.
+
+[Diagnostic de parcours par capsule](tools/game-development/scene-3d/README.md#diagnostic-de-parcours-par-capsule-facultatif) : prévol des surfaces de collision, stations et segments horizontaux (pas de navigation simulée).

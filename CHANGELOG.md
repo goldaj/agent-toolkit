@@ -1,5 +1,9 @@
 # Changelog
 
+## Diagnostic de parcours par capsule - 31 décembre 2026
+
+- Calcul des distances axe de capsule/triangles GLB sélectionnés et échantillonnage des chemins horizontaux, witness et marge paramétrables, transitions non testées explicites. Six tests synthétiques indépendants; aucune certification de navigation native.
+
 ## Diagnostic géométrique de cadrage - 31 décembre 2026
 
 - Rayons déterministes sur triangles GLB placés explicitement, premier impact, dominance, proximité et cible faciale déclarée; huit tests synthétiques. Diagnostic facultatif, jamais un rendu ou verdict esthétique.
