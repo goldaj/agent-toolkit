@@ -1,5 +1,9 @@
 # Changelog
 
+## Diagnostics d’appui et de position des vues - 31 décembre 2026
+
+- Deux diagnostics facultatifs géométriques : rayons sous composants locaux et pied/tête/capsule de caméras à hauteur de joueur. Douze cas synthétiques de calcul et deux cas GLB/CLI. Aucune certification physique ou artistique automatique.
+
 ## Diagnostic des éventails étroits - 31 décembre 2026
 
 - Indices GLB des apex éloignés de voisins regroupés, seuils documentés, maillages sélectionnables et sortie empreintée. Neuf tests synthétiques et CLI. Aucun verdict esthétique ou physique automatique.
