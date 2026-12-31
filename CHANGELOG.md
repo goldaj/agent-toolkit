@@ -1,5 +1,9 @@
 # Changelog
 
+## Écart vertical projeté entre surfaces 3D - 31 décembre 2026
+
+- Diagnostic facultatif par intersections positives XZ des triangles et extrema du différentiel affine, sélection locale explicite, empreintes et budgets, tests synthétiques positifs et négatifs. Aucun modèle généré, verdict physique/artistique ou migration.
+
 ## Continuité échantillonnée des joints 3D — 31 décembre 2026
 
 - Diagnostic local GLB épinglé, rayons horizontaux finis, exclusions motivées, contrôles et budgets explicites ; dix tests synthétiques. Aucun verdict esthétique, physique ou moteur.

@@ -132,3 +132,5 @@ Validation structurelle : installer requirements-research.txt puis `python scrip
 [Topographie locale facultative de régions GLB](tools/game-development/scene-3d/MESH_REGION_TOPOGRAPHY.md) : profil mesuré et comparatif de surfaces, sans verdict artistique.
 
 [Contrôle facultatif de continuité de joints](tools/game-development/scene-3d/MESH_SEAM_CONTINUITY.md) : rayons horizontaux finis sur régions GLB explicitement déclarées, sans verdict physique ou artistique.
+
+[Écart vertical projeté entre surfaces triangulées](tools/game-development/scene-3d/MESH_PROJECTED_CLEARANCE.md) : extrema analytiques par recouvrement positif, ROI et faces déclarées, GLB épinglé ; aucun verdict physique ni artistique.
