@@ -1,5 +1,9 @@
 # Changelog
 
+## Revue artistique et traversées entre lots - 31 décembre 2026
+
+- Nouveau diagnostic GLB de traversées strictes, préfiltre AABB, exceptions localisées et documentées, preuves SHA-256 ; lint optionnel des arguments numériques Python. 9 + 3 tests synthétiques. Le [skill de revue indépendante](skills/scene-3d-art-review/SKILL.md) formalise la comparaison multi-angle sans verdict esthétique automatique. Voir [preuves et limites](tools/game-development/scene-3d/PROVENANCE.md). Adoption consommateur séparée.
+
 ## Audit de collections d'intérieurs - 31 décembre 2026
 
 - [Contrôle complémentaire](tools/game-development/scene-3d/README.md#vérifier-la-variété-et-les-preuves-dune-collection-dintérieurs) : empreintes de triangles locaux, recouvrement des meubles primaires, identité déclarée de carte et porte, captures PNG et journaux d'essai empreintés. Le contrôle géométrique ne prouve ni variété visuelle, ni qualité, ni chargement de carte.
