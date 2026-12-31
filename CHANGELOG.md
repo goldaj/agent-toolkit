@@ -1,5 +1,9 @@
 # Changelog
 
+## Diagnostic de composition planaire - 31 décembre 2026
+
+- Préflight facultatif des vides et pans de mur nus ; indices déterministes par étage et pièce, seuils d'avis explicites, quatre tests synthétiques. Ne produit ni note esthétique ni validation automatique.
+
 ## Revue artistique et traversées entre lots - 31 décembre 2026
 
 - Nouveau diagnostic GLB de traversées strictes, préfiltre AABB, exceptions localisées et documentées, preuves SHA-256 ; lint optionnel des arguments numériques Python. 9 + 3 tests synthétiques. Le [skill de revue indépendante](skills/scene-3d-art-review/SKILL.md) formalise la comparaison multi-angle sans verdict esthétique automatique. Voir [preuves et limites](tools/game-development/scene-3d/PROVENANCE.md). Adoption consommateur séparée.

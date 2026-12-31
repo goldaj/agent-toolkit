@@ -13,6 +13,8 @@ Cette compétence structure la décision humaine/agentique, pas une notation aut
 - Choisir une scène de référence effectivement livrée et comparable (même profil/échelle/FOV). Fixer les vues requises, points de contact, critères bloquants et limites. Réserver un verdict indépendant de la création.
 - Conserver les preuves d'une version rejetée et les exacts artefacts corrigés pour ne pas comparer des versions différentes.
 
+Avant le rendu, le [diagnostic de composition planaire](../../tools/game-development/scene-3d/README.md#diagnostic-de-composition-planaire-préflight-facultatif) peut repérer des zones lointaines du mobilier ou de longs murs nus. Choisir les boîtes de mobilier, décor et ouvertures explicitement, comparer des témoins, conserver les faux négatifs ; aucun seuil ne remplace la revue.
+
 ## Contrôles successifs
 
 1. **Composition et usage** : regarder les volumes depuis l'entrée, le contrechamp, les coins et le point focal, puis à hauteur d'œil sur le trajet. L'identité doit être reconnaissable sans étiquette: présence et variété de mobilier métier, vides intentionnels, cohérence d'échelle, matériaux, couleurs, éclairage, décoration différenciée. Comparer les meubles identitaires dans la collection; lire les signatures, mais détecter aussi les copies visuellement malgré signatures différentes.

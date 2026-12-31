@@ -160,3 +160,72 @@ Les unités sont celles des positions exportées (mètres si le projet les utili
 Codes : 0 = aucune traversée inexpliquée détectée dans le périmètre, 1 = traversée à examiner, 2 = contrat/fichier non pris en charge ou invalide. Un code 1 peut signaler une fixation, un emboîtement voulu ou une interaction visuellement invisible; examiner les coordonnées, le modèle et une vue du moteur avant arbitrage. Un code 0 ne prouve ni absence d'intersection globale, ni collisions du moteur, ni qualité artistique. En cas d'ambiguïté utiliser une coupe, une mesure de distance, des tests moteur et une revue indépendante. Épingler la révision du noyau et enregistrer le SHA-256 du GLB et du contrat. Pour revenir en arrière supprimer l'appel optionnel, sans modifier la fabrication.
 
 Voir aussi le [skill de revue artistique 3D](../../../skills/scene-3d-art-review/SKILL.md) et le [lint source par argument](../source-qa/README.md#diagnostic-des-littéraux-darguments).
+
+## Diagnostic de composition planaire (préflight facultatif)
+
+`composition_diagnostic.py` donne des indices reproductibles de manque de mobilier
+ou de longs segments de mur sans élément **avant** de lancer le moteur. Il ne rend
+pas les scènes, ne certifie pas les collisions, et ne juge jamais la beauté.
+Le consommateur convertit son plan explicite (pièces, mobilier, décor mural,
+ouvertures) dans le repère horizontal commun et lui donne les boîtes de chaque étage.
+Ne pas confondre murs, objets purement structurels et mobilier ; documenter les
+exclusions de circulation voulues, et les ouvertures ou pans volontairement nus.
+
+```sh
+python -B tools/game-development/scene-3d/composition_diagnostic.py contrat.json
+```
+
+```json
+{
+  "schema": "composition-diagnostic/1",
+  "grid_step": 0.5,
+  "far_distance": 2.0,
+  "wall_near": 0.25,
+  "warn_far_fraction": 0.45,
+  "warn_wall_run": 3.0,
+  "levels": [{
+    "id": "level-0",
+    "rooms": [{"id": "living", "purpose": "domestic", "bounds": [[0,0,10,5]],
+               "exclude": [[4.5,0,5.5,5]]}],
+    "walls": [{"id": "south", "segment": [0,0,10,0]}],
+    "objects": [
+      {"role": "furniture", "bounds": [1,1,3,2]},
+      {"role": "wall-decor", "bounds": [6,0,8,0.1]},
+      {"role": "opening", "bounds": [4.5,0,5.5,0.1]}
+    ]
+  }]
+}
+```
+
+Les rectangles ont l'ordre min-x, min-z, max-x, max-z et des dimensions
+strictement positives. Les segments de mur doivent être parallèles à X ou Z.
+Une pièce peut être une union de rectangles avec zones à exclure (échantillons
+hors sol, vides, circulation). La grille est ancrée à l'origine mondiale aux
+centres de cellules ; doublons de grille éliminés pour chaque pièce. Le coût des
+échantillons candidats est plafonné par `max_grid_samples` (200 000 par défaut).
+Le plus proche rectangle de mobilier du niveau donne fraction occupée, fraction
+de points au-delà de `far_distance`, 95e percentile et maximum de distance.
+Sans mobilier, la fraction lointaine vaut 1 et les distances restent nulles.
+Ce calcul traverse éventuellement murs ou obstacles ; aucune garantie de chemin.
+
+Pour un mur, on projette sur son axe les boîtes adjacentes à moins de
+`wall_near` unités (distance orthogonale à la ligne), on tronque les
+intervalles à la longueur déclarée et on calcule une union sans double compte.
+Le rapport conserve séparément mobilier, décor mural, ouvertures et longueur
+du plus long intervalle non couvert. Les fractions des catégories peuvent se
+recouvrir : ne pas les additionner. Ce n'est pas une surface visuelle : une
+boîte englobante peut masquer un espace, l'élévation, les matières, la
+géométrie creuse et le cadrage ne sont pas représentés.
+
+Les seuils d'avis sont facultatifs, fixés avant mesure et par type de pièce
+dans le contrat du projet (les valeurs d'exemple ne sont pas des normes).
+Le statut 0 signifie diagnostic calculé, même si des avertissements existent.
+Le statut 2 signifie contrat invalide. Les avis n'interdisent ni ne permettent
+une livraison ; une grande nef, un corridor ou un atelier de danse peuvent
+légitimement être vides. Les mesures ne distinguent pas un beau décor d'objets
+jetés aléatoirement. Confronter les avertissements aux vues engine jour/soir,
+au témoin artistique et à la revue indépendante ; regarder aussi les pièces
+dont les indicateurs sont faibles. Conserver les faux négatifs et corriger
+la sélection des boîtes si elle ne représente pas ce qui est visible.
+La révision du noyau et le SHA-256 du contrat rendent la mesure reproductible.
+Retirer cet appel optionnel suffit pour revenir au workflow précédent.
